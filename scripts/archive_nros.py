@@ -199,7 +199,10 @@ def main() -> int:
                 continue
         try:
             if MAX_ASSET_BYTES > 0:
-                size = probe_size(str(package["download_url"]))
+                try:
+                    size = probe_size(str(package["download_url"]))
+                except Exception:  # noqa: BLE001 - some hosts reject HEAD
+                    size = 0
                 if size > MAX_ASSET_BYTES:
                     skipped_large.append({
                         "name": str(package.get("name") or ""),
