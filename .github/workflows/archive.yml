@@ -1,0 +1,39 @@
+name: Archive NROs
+
+on:
+  schedule:
+    - cron: "25 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sw2store-nro-archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Mirror catalog .nro files into release assets
+        run: python scripts/archive_nros.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CATALOG_URL: https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/catalog.json
+      - name: Commit manifest and mirror catalog
+        run: |
+          git config user.name "sw2store-bot"
+          git config user.email "sw2store-bot@users.noreply.github.com"
+          git add manifest.json catalog.json
+          if git diff --cached --quiet; then
+            echo "Archive manifest unchanged."
+          else
+            git commit -m "chore: refresh NRO archive manifest"
+            git push
+          fi
