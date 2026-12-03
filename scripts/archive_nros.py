@@ -274,10 +274,14 @@ def main() -> int:
     })
     print(f"CACHED {len(entries)} nros, mirrored={len(mirrored)}, uploaded={len(uploaded)}, "
           f"pruned={len(pruned)}")
-    missing = len(packages) - len(mirrored)
+    expected = len(packages) - len(skipped_large)
+    missing = expected - len(mirrored)
     if missing:
-        print(f"WARNING {missing} catalog packages are not archived yet", file=sys.stderr)
-    return 0 if not errors else 1
+        print(f"WARNING {missing} catalog packages are not archived (see failures)",
+              file=sys.stderr)
+    # Individual download failures are recorded in the manifest; they must not fail
+    # the job, otherwise the manifest would never be committed.
+    return 0
 
 
 def record(package: dict, asset: dict, name: str) -> dict:
