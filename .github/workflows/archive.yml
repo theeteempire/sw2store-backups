@@ -26,6 +26,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CATALOG_URL: https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/catalog.json
+          SW2_MAX_ASSET_BYTES: "33554432"      # 32 MiB per file; larger apps stay upstream-only
+          SW2_KEEP_VERSIONS: "2"               # newest two versions per app
+          SW2_MAX_ARCHIVE_BYTES: "2147483648"  # 2 GiB total
+          SW2_MAX_ARCHIVE_ASSETS: "400"
       - name: Commit manifest and mirror catalog
         run: |
           git config user.name "sw2store-bot"

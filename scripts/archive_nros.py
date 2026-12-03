@@ -10,12 +10,17 @@ Retention: when the archive grows past the configured cap, the oldest versions
 that are not part of the current catalog are deleted first, then the oldest
 remaining current versions. Nothing is deleted before reaching the cap.
 
+Retention: only the newest two versions of each app are kept; older versions are
+deleted on the next sync, and the size cap only shrinks things further.
+
 Environment:
   GITHUB_TOKEN          token with contents:write on this repository (required)
   ARCHIVE_REPO          owner/repo that stores the assets (default: the workflow repo)
   CATALOG_URL           catalog.json to mirror
-  SW2_MAX_ARCHIVE_BYTES maximum total asset bytes (default 4 GiB)
-  SW2_MAX_ARCHIVE_ASSETS maximum asset count (default 900)
+  SW2_MAX_ASSET_BYTES   skip assets larger than this (default 64 MiB, 0 = no limit)
+  SW2_MAX_ARCHIVE_BYTES maximum total asset bytes (default 2 GiB)
+  SW2_MAX_ARCHIVE_ASSETS maximum asset count (default 400)
+  SW2_KEEP_VERSIONS     versions kept per app (default 2)
 """
 from __future__ import annotations
 
@@ -42,8 +47,10 @@ REPO = os.environ.get("ARCHIVE_REPO") or os.environ.get("GITHUB_REPOSITORY", "")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 TAG = os.environ.get("ARCHIVE_TAG", "nro-archive")
 RELEASE_NAME = "SW2 Store – NRO archive"
-MAX_BYTES = int(os.environ.get("SW2_MAX_ARCHIVE_BYTES", str(4 * 1024 * 1024 * 1024)))
-MAX_ASSETS = int(os.environ.get("SW2_MAX_ARCHIVE_ASSETS", "900"))
+MAX_ASSET_BYTES = int(os.environ.get("SW2_MAX_ASSET_BYTES", str(32 * 1024 * 1024)))
+MAX_BYTES = int(os.environ.get("SW2_MAX_ARCHIVE_BYTES", str(2 * 1024 * 1024 * 1024)))
+MAX_ASSETS = int(os.environ.get("SW2_MAX_ARCHIVE_ASSETS", "400"))
+KEEP_VERSIONS = max(1, int(os.environ.get("SW2_KEEP_VERSIONS", "2")))
 API = "https://api.github.com"
 UPLOAD_HOST = "uploads.github.com"
 CHUNK = 1 << 20
@@ -110,9 +117,10 @@ def ensure_release() -> dict:
     body = {
         "tag_name": TAG,
         "name": RELEASE_NAME,
-        "body": ("Cached .nro files from the SW2 Store catalog. Every version is kept here "
-                 "so installs keep working if an upstream release is deleted or blocked. "
-                 "See manifest.json and the mirror catalog.json in the repository root."),
+        "body": ("Cached .nro files from the SW2 Store catalog. The newest two versions of "
+                 "each app are kept so installs keep working if an upstream release is "
+                 "deleted or blocked. See manifest.json and the mirror catalog.json in "
+                 "the repository root."),
         "draft": False,
         "prerelease": False,
     }
@@ -177,6 +185,7 @@ def main() -> int:
     entries = manifest.get("nros") if isinstance(manifest.get("nros"), dict) else {}
     errors: list[str] = []
     uploaded: list[str] = []
+    skipped_large: list[dict] = []
 
     for package in packages:
         name = asset_name(package)
@@ -189,6 +198,16 @@ def main() -> int:
                 entries[name] = record(package, existing, name)
                 continue
         try:
+            if MAX_ASSET_BYTES > 0:
+                size = probe_size(str(package["download_url"]))
+                if size > MAX_ASSET_BYTES:
+                    skipped_large.append({
+                        "name": str(package.get("name") or ""),
+                        "version": str(package.get("version") or ""),
+                        "size": size,
+                    })
+                    print(f"SKIP-LARGE {package.get('name')} {size} bytes")
+                    continue
             payload, size = download(str(package["download_url"]))
             digest = hashlib.sha256(payload).hexdigest()
             if expected and digest != expected:
@@ -230,10 +249,13 @@ def main() -> int:
         "release_url": f"https://github.com/{REPO}/releases/tag/{TAG}",
         "max_bytes": MAX_BYTES,
         "max_assets": MAX_ASSETS,
+        "max_asset_bytes": MAX_ASSET_BYTES,
+        "keep_versions": KEEP_VERSIONS,
         "total_bytes": sum(int(e.get("size") or 0) for e in entries.values()),
         "cached_count": len(entries),
         "catalog_count": len(packages),
         "uploaded_now": uploaded,
+        "skipped_large": skipped_large,
         "pruned": [a.get("name") for a in pruned],
         "failures": errors,
         "nros": dict(sorted(entries.items())),
@@ -270,25 +292,58 @@ def record(package: dict, asset: dict, name: str) -> dict:
     }
 
 
+def probe_size(url: str) -> int:
+    request = urllib.request.Request(url, method="HEAD", headers=UA)
+    with urllib.request.urlopen(request, timeout=90) as response:
+        return int(response.headers.get("Content-Length") or 0)
+
+
 def total_bytes(items: list[dict]) -> int:
     return sum(int(item.get("size") or 0) for item in items)
 
 
+def delete_asset(asset: dict) -> None:
+    api("DELETE", f"{API}/repos/{REPO}/releases/assets/{int(asset['id'])}")
+
+
 def prune(assets: list[dict], protected: set[str]) -> list[dict]:
-    """Delete oldest assets once the archive passes a cap. Current versions go last."""
-    assets = sorted(assets, key=lambda a: str(a.get("created_at") or ""))
+    """Keep only the newest KEEP_VERSIONS versions per app, then honour the size cap.
+
+    Current catalog versions are deleted last; older versions go first.
+    """
     removed: list[dict] = []
-    limit = MAX_BYTES
-    while assets and (total_bytes(assets) > limit or len(assets) > MAX_ASSETS):
-        victim = next((a for a in assets if str(a.get("name")) not in protected), None)
+    groups: dict[str, dict[str, list[dict]]] = {}
+    for asset in assets:
+        parts = str(asset.get("name") or "").split("__")
+        app = parts[0] or "unknown"
+        version = parts[1] if len(parts) > 1 else ""
+        groups.setdefault(app, {}).setdefault(version, []).append(asset)
+
+    for app, versions in groups.items():
+        ordered = sorted(
+            versions.items(),
+            key=lambda item: max(str(a.get("created_at") or "") for a in item[1]),
+            reverse=True,
+        )
+        for version, group in ordered[KEEP_VERSIONS:]:
+            for asset in group:
+                delete_asset(asset)
+                removed.append(asset)
+                print(f"PRUNED old version {app} {version} -> {asset.get('name')}")
+
+    removed_ids = {id(a) for a in removed}
+    remaining = [a for a in assets if id(a) not in removed_ids]
+    while remaining and (total_bytes(remaining) > MAX_BYTES or len(remaining) > MAX_ASSETS):
+        remaining.sort(key=lambda a: str(a.get("created_at") or ""))
+        victim = next((a for a in remaining if str(a.get("name")) not in protected), None)
         if victim is None:
             print("WARNING: archive is over its cap and only current versions are left",
                   file=sys.stderr)
             break
-        assets.remove(victim)
-        api("DELETE", f"{API}/repos/{REPO}/releases/assets/{int(victim['id'])}")
+        delete_asset(victim)
+        remaining.remove(victim)
         removed.append(victim)
-        print(f"PRUNED {victim.get('name')} ({victim.get('size')} bytes)")
+        print(f"PRUNED over cap {victim.get('name')} ({victim.get('size')} bytes)")
     return removed
 
 
