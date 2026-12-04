@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:46:28Z",
+  "updated_at": "2026-12-04T19:19:35Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,15 +8,12 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 885821543,
-  "cached_count": 54,
+  "total_bytes": 928443618,
+  "cached_count": 56,
   "catalog_count": 80,
   "uploaded_now": [
-    "kaijam__1.1.0__KaiJam.nro",
-    "sw2nes__2.18.0__sw2nes.nro",
-    "sw2snes__1.6.0__sw2snes.nro",
-    "kaiphotos__1.1.0__KaiPhotos.nro",
-    "Kai-MTP__3.0.0__kai-mtp.nro"
+    "Checkpoint-hen__5.3.0-switch2-3__Checkpoint-hen.nro",
+    "uninstalled-melonds-nx2__1.1__melonDS-NX2.nro"
   ],
   "skipped_large": [
     {
@@ -66,8 +63,8 @@
     },
     {
       "name": "Vita3K-NX2",
-      "version": "1.4.3",
-      "size": 81120144
+      "version": "1.4.4",
+      "size": 81394624
     },
     {
       "name": "bad-apple-switch",
@@ -193,6 +190,18 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Checkpoint-hen__5.3.0-switch2-2__Checkpoint-hen.nro",
       "created_at": "2026-12-03T18:21:05Z",
       "download_count": 1
+    },
+    "Checkpoint-hen__5.3.0-switch2-3__Checkpoint-hen.nro": {
+      "asset_name": "Checkpoint-hen__5.3.0-switch2-3__Checkpoint-hen.nro",
+      "name": "Checkpoint-hen",
+      "version": "5.3.0-switch2-3",
+      "sha256": "29ce2ebe25d5c2e2abfff034c35ea1d3b89cfd49c9e955face32e4945b51633b",
+      "size": 21403221,
+      "published": 1796391229,
+      "source_url": "https://github.com/wowilookgood/Checkpoint/releases/download/v5.3.0-switch2-3/Checkpoint-hen.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Checkpoint-hen__5.3.0-switch2-3__Checkpoint-hen.nro",
+      "created_at": "2026-12-04T19:19:23Z",
+      "download_count": 0
     },
     "Donut__1.0__Donut.nro": {
       "asset_name": "Donut__1.0__Donut.nro",
@@ -805,6 +814,18 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__1.0-beta__melonDS-NX2.nro",
       "created_at": "2026-12-03T18:21:41Z",
       "download_count": 1
+    },
+    "uninstalled-melonds-nx2__1.1__melonDS-NX2.nro": {
+      "asset_name": "uninstalled-melonds-nx2__1.1__melonDS-NX2.nro",
+      "name": "uninstalled-melonds-nx2",
+      "version": "1.1",
+      "sha256": "2ffd0259d0dd15602b24cda6305780bede76bb48a8ef2198b5f8c5b82b54adee",
+      "size": 21218854,
+      "published": 1796400916,
+      "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.1/melonDS-NX2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__1.1__melonDS-NX2.nro",
+      "created_at": "2026-12-04T19:19:27Z",
+      "download_count": 0
     },
     "uninstalled-mzmnx__nx-v1.4__mzmnx.nro": {
       "asset_name": "uninstalled-mzmnx__nx-v1.4__mzmnx.nro",
