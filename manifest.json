@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:19:35Z",
+  "updated_at": "2026-12-05T01:57:57Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,12 +8,11 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 928443618,
-  "cached_count": 56,
-  "catalog_count": 80,
+  "total_bytes": 948949417,
+  "cached_count": 57,
+  "catalog_count": 81,
   "uploaded_now": [
-    "Checkpoint-hen__5.3.0-switch2-3__Checkpoint-hen.nro",
-    "uninstalled-melonds-nx2__1.1__melonDS-NX2.nro"
+    "n-launcher__0.0.33__n-launcher.nro"
   ],
   "skipped_large": [
     {
@@ -138,6 +137,11 @@
     },
     {
       "name": "nx2-brerun",
+      "version": "0.9.5",
+      "size": 49082284
+    },
+    {
+      "name": "nx2-brerun-iz2s",
       "version": "0.9.5",
       "size": 49082284
     },
@@ -658,6 +662,18 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.31__n-launcher.nro",
       "created_at": "2026-12-03T18:21:16Z",
       "download_count": 1
+    },
+    "n-launcher__0.0.33__n-launcher.nro": {
+      "asset_name": "n-launcher__0.0.33__n-launcher.nro",
+      "name": "n-launcher",
+      "version": "0.0.33",
+      "sha256": "81012822bc74b30c59a8bee8f7a72a59b02094f5547b39e119939543fa894961",
+      "size": 20505799,
+      "published": 1796423794,
+      "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.33/n-launcher.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.33__n-launcher.nro",
+      "created_at": "2026-12-05T01:57:49Z",
+      "download_count": 0
     },
     "nces-switch2__release__nces-switch2.nro": {
       "asset_name": "nces-switch2__release__nces-switch2.nro",
