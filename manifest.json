@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:40:40Z",
+  "updated_at": "2026-12-06T19:26:59Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,12 +8,11 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 951773298,
+  "total_bytes": 951789682,
   "cached_count": 60,
   "catalog_count": 82,
   "uploaded_now": [
-    "sw2nes__2.18.1__sw2nes.nro",
-    "sw2snes__1.6.1__sw2snes.nro"
+    "n-launcher__0.0.38__n-launcher.nro"
   ],
   "skipped_large": [
     {
@@ -163,8 +162,7 @@
     }
   ],
   "pruned": [
-    "sw2nes__2.17.0__sw2nes.nro",
-    "sw2snes__1.5.0__sw2snes.nro"
+    "n-launcher__0.0.33__n-launcher.nro"
   ],
   "failures": [
     "uninstalled-ouncedash: HTTPError: HTTP Error 404: Not Found"
@@ -662,18 +660,6 @@
       "created_at": "2026-12-03T18:21:29Z",
       "download_count": 1
     },
-    "n-launcher__0.0.33__n-launcher.nro": {
-      "asset_name": "n-launcher__0.0.33__n-launcher.nro",
-      "name": "n-launcher",
-      "version": "0.0.33",
-      "sha256": "81012822bc74b30c59a8bee8f7a72a59b02094f5547b39e119939543fa894961",
-      "size": 20505799,
-      "published": 1796423794,
-      "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.33/n-launcher.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.33__n-launcher.nro",
-      "created_at": "2026-12-05T01:57:49Z",
-      "download_count": 0
-    },
     "n-launcher__0.0.36__n-launcher.nro": {
       "asset_name": "n-launcher__0.0.36__n-launcher.nro",
       "name": "n-launcher",
@@ -684,6 +670,18 @@
       "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.36/n-launcher.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.36__n-launcher.nro",
       "created_at": "2026-12-06T01:50:16Z",
+      "download_count": 0
+    },
+    "n-launcher__0.0.38__n-launcher.nro": {
+      "asset_name": "n-launcher__0.0.38__n-launcher.nro",
+      "name": "n-launcher",
+      "version": "0.0.38",
+      "sha256": "1257eb25542e7f8794e71ea61d4509fde430639571625be1a800fe91189fffdb",
+      "size": 20522183,
+      "published": 1796559708,
+      "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.38/n-launcher.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.38__n-launcher.nro",
+      "created_at": "2026-12-06T19:26:49Z",
       "download_count": 0
     },
     "nces-switch2__release__nces-switch2.nro": {
