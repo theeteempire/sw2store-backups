@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:26:37Z",
+  "updated_at": "2026-12-06T01:50:34Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,10 +8,15 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 948949417,
-  "cached_count": 57,
-  "catalog_count": 81,
-  "uploaded_now": [],
+  "total_bytes": 951690578,
+  "cached_count": 60,
+  "catalog_count": 82,
+  "uploaded_now": [
+    "brewstore__1.4.1__brewstore.nro",
+    "n-launcher__0.0.36__n-launcher.nro",
+    "sw2store__2.15__sw2store.nro",
+    "sw2-nro-forwarder__1.1.1__sw2-nro-forwarder.nro"
+  ],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -139,11 +144,6 @@
       "size": 49082284
     },
     {
-      "name": "nx2-brerun-iz2s",
-      "version": "0.9.5",
-      "size": 49082284
-    },
-    {
       "name": "nxengine",
       "version": "2.6.5-oz",
       "size": 58013138
@@ -164,7 +164,9 @@
       "size": 45079301
     }
   ],
-  "pruned": [],
+  "pruned": [
+    "n-launcher__0.0.31__n-launcher.nro"
+  ],
   "failures": [
     "uninstalled-ouncedash: HTTPError: HTTP Error 404: Not Found"
   ],
@@ -445,6 +447,18 @@
       "created_at": "2026-12-03T18:21:04Z",
       "download_count": 1
     },
+    "brewstore__1.4.1__brewstore.nro": {
+      "asset_name": "brewstore__1.4.1__brewstore.nro",
+      "name": "brewstore",
+      "version": "1.4.1",
+      "sha256": "d9ad323740e1fb9132cdc2a94af92a0adc4f3cbca4cddd7ebe7aa1599772fbb2",
+      "size": 1020966,
+      "published": 1796475214,
+      "source_url": "https://github.com/HerXayah/brewstore/releases/download/1.4.1/brewstore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.4.1__brewstore.nro",
+      "created_at": "2026-12-06T01:50:14Z",
+      "download_count": 0
+    },
     "dekopon-v0.9.1__0.9.1__dekopon.nro": {
       "asset_name": "dekopon-v0.9.1__0.9.1__dekopon.nro",
       "name": "dekopon-v0.9.1",
@@ -649,18 +663,6 @@
       "created_at": "2026-12-03T18:21:29Z",
       "download_count": 1
     },
-    "n-launcher__0.0.31__n-launcher.nro": {
-      "asset_name": "n-launcher__0.0.31__n-launcher.nro",
-      "name": "n-launcher",
-      "version": "0.0.31",
-      "sha256": "a1b7743ac045c75ad4cbdb6482dd2a4e74c76b603d0ee0f30ea591f920de84fc",
-      "size": 20436167,
-      "published": 1796260121,
-      "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.31/n-launcher.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.31__n-launcher.nro",
-      "created_at": "2026-12-03T18:21:16Z",
-      "download_count": 1
-    },
     "n-launcher__0.0.33__n-launcher.nro": {
       "asset_name": "n-launcher__0.0.33__n-launcher.nro",
       "name": "n-launcher",
@@ -671,6 +673,18 @@
       "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.33/n-launcher.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.33__n-launcher.nro",
       "created_at": "2026-12-05T01:57:49Z",
+      "download_count": 0
+    },
+    "n-launcher__0.0.36__n-launcher.nro": {
+      "asset_name": "n-launcher__0.0.36__n-launcher.nro",
+      "name": "n-launcher",
+      "version": "0.0.36",
+      "sha256": "7fa8361bf1104601383820ecb48d4ea73217c1b5cba9e0bfaa97e0026a99e988",
+      "size": 20518087,
+      "published": 1796503220,
+      "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.36/n-launcher.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.36__n-launcher.nro",
+      "created_at": "2026-12-06T01:50:16Z",
       "download_count": 0
     },
     "nces-switch2__release__nces-switch2.nro": {
@@ -733,6 +747,18 @@
       "created_at": "2026-12-03T18:22:05Z",
       "download_count": 1
     },
+    "sw2-nro-forwarder__1.1.1__sw2-nro-forwarder.nro": {
+      "asset_name": "sw2-nro-forwarder__1.1.1__sw2-nro-forwarder.nro",
+      "name": "sw2-nro-forwarder",
+      "version": "1.1.1",
+      "sha256": "d6e4e0692fd8fa86517065f5affc52b93e33311e4c01fc9abb1c8883f87354e7",
+      "size": 597176,
+      "published": 1796516578,
+      "source_url": "https://github.com/ImDella/sw2-nro-forwarder/releases/download/v1.1.1/sw2-nro-forwarder.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sw2-nro-forwarder__1.1.1__sw2-nro-forwarder.nro",
+      "created_at": "2026-12-06T01:50:21Z",
+      "download_count": 0
+    },
     "sw2nes__2.17.0__sw2nes.nro": {
       "asset_name": "sw2nes__2.17.0__sw2nes.nro",
       "name": "sw2nes",
@@ -779,6 +805,18 @@
       "source_url": "https://github.com/Rodpad/SW2SNES/releases/download/v1.6.0/sw2snes.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sw2snes__1.6.0__sw2snes.nro",
       "created_at": "2026-12-04T09:46:17Z",
+      "download_count": 0
+    },
+    "sw2store__2.15__sw2store.nro": {
+      "asset_name": "sw2store__2.15__sw2store.nro",
+      "name": "sw2store",
+      "version": "2.15",
+      "sha256": "f4bf39744d152761c9839c4a46f04cf639444d07b356f4892797d13c6cbe28be",
+      "size": 1041099,
+      "published": 1796515470,
+      "source_url": "https://github.com/theeteempire/sw2store/releases/download/v2.15/sw2store.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sw2store__2.15__sw2store.nro",
+      "created_at": "2026-12-06T01:50:19Z",
       "download_count": 0
     },
     "toronja-switch2__0.9.37__toronja-switch2.nro": {
