@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T01:50:34Z",
+  "updated_at": "2026-12-06T10:40:40Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,14 +8,12 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 951690578,
+  "total_bytes": 951773298,
   "cached_count": 60,
   "catalog_count": 82,
   "uploaded_now": [
-    "brewstore__1.4.1__brewstore.nro",
-    "n-launcher__0.0.36__n-launcher.nro",
-    "sw2store__2.15__sw2store.nro",
-    "sw2-nro-forwarder__1.1.1__sw2-nro-forwarder.nro"
+    "sw2nes__2.18.1__sw2nes.nro",
+    "sw2snes__1.6.1__sw2snes.nro"
   ],
   "skipped_large": [
     {
@@ -60,8 +58,8 @@
     },
     {
       "name": "sw2ps2",
-      "version": "1.8.0",
-      "size": 54924317
+      "version": "1.8.1",
+      "size": 54998045
     },
     {
       "name": "Vita3K-NX2",
@@ -75,8 +73,8 @@
     },
     {
       "name": "KaiTube-beta0.0.2",
-      "version": "0.0.2-beta",
-      "size": 47938914
+      "version": "1.0.0",
+      "size": 45817702
     },
     {
       "name": "nx2-torrent-player",
@@ -165,7 +163,8 @@
     }
   ],
   "pruned": [
-    "n-launcher__0.0.31__n-launcher.nro"
+    "sw2nes__2.17.0__sw2nes.nro",
+    "sw2snes__1.5.0__sw2snes.nro"
   ],
   "failures": [
     "uninstalled-ouncedash: HTTPError: HTTP Error 404: Not Found"
@@ -759,18 +758,6 @@
       "created_at": "2026-12-06T01:50:21Z",
       "download_count": 0
     },
-    "sw2nes__2.17.0__sw2nes.nro": {
-      "asset_name": "sw2nes__2.17.0__sw2nes.nro",
-      "name": "sw2nes",
-      "version": "2.17.0",
-      "sha256": "093acc7d96bb1fb9b477fca8fdd1ba69afa116ecde18e793afe371eb7b91e456",
-      "size": 23378150,
-      "published": 1796167777,
-      "source_url": "https://github.com/Rodpad/SW2NES/releases/download/v2.17.0/sw2nes.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sw2nes__2.17.0__sw2nes.nro",
-      "created_at": "2026-12-03T18:21:34Z",
-      "download_count": 0
-    },
     "sw2nes__2.18.0__sw2nes.nro": {
       "asset_name": "sw2nes__2.18.0__sw2nes.nro",
       "name": "sw2nes",
@@ -783,16 +770,16 @@
       "created_at": "2026-12-04T09:46:15Z",
       "download_count": 0
     },
-    "sw2snes__1.5.0__sw2snes.nro": {
-      "asset_name": "sw2snes__1.5.0__sw2snes.nro",
-      "name": "sw2snes",
-      "version": "1.5.0",
-      "sha256": "4476715fbe30cee0576a4f67a64c9db80515a23201542f13e75a217c8dd93d95",
-      "size": 23082312,
-      "published": 1796167781,
-      "source_url": "https://github.com/Rodpad/SW2SNES/releases/download/v1.5.0/sw2snes.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sw2snes__1.5.0__sw2snes.nro",
-      "created_at": "2026-12-03T18:21:37Z",
+    "sw2nes__2.18.1__sw2nes.nro": {
+      "asset_name": "sw2nes__2.18.1__sw2nes.nro",
+      "name": "sw2nes",
+      "version": "2.18.1",
+      "sha256": "7b89c4019daf0b582fe6b9fbe540d521beed07b2cad48ca77e716e89b349e197",
+      "size": 23419510,
+      "published": 1796550440,
+      "source_url": "https://github.com/Rodpad/SW2NES/releases/download/v2.18.1/sw2nes.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sw2nes__2.18.1__sw2nes.nro",
+      "created_at": "2026-12-06T10:40:28Z",
       "download_count": 0
     },
     "sw2snes__1.6.0__sw2snes.nro": {
@@ -805,6 +792,18 @@
       "source_url": "https://github.com/Rodpad/SW2SNES/releases/download/v1.6.0/sw2snes.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sw2snes__1.6.0__sw2snes.nro",
       "created_at": "2026-12-04T09:46:17Z",
+      "download_count": 0
+    },
+    "sw2snes__1.6.1__sw2snes.nro": {
+      "asset_name": "sw2snes__1.6.1__sw2snes.nro",
+      "name": "sw2snes",
+      "version": "1.6.1",
+      "sha256": "1a54efd58bdda2438ec7dacde8524908b66b751973c8944917ba782edc932d15",
+      "size": 23123672,
+      "published": 1796550440,
+      "source_url": "https://github.com/Rodpad/SW2SNES/releases/download/v1.6.1/sw2snes.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sw2snes__1.6.1__sw2snes.nro",
+      "created_at": "2026-12-06T10:40:32Z",
       "download_count": 0
     },
     "sw2store__2.15__sw2store.nro": {
