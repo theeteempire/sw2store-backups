@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T01:58:19Z",
+  "updated_at": "2026-12-07T11:52:40Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,11 +8,11 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 952740747,
-  "cached_count": 61,
+  "total_bytes": 953695908,
+  "cached_count": 62,
   "catalog_count": 82,
   "uploaded_now": [
-    "allnrostore__3.0.2__allnrostore.nro"
+    "allnrostore__3.0.3__allnrostore.nro"
   ],
   "skipped_large": [
     {
@@ -428,6 +428,18 @@
       "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v3.0.2/allnrostore.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__3.0.2__allnrostore.nro",
       "created_at": "2026-12-07T01:58:05Z",
+      "download_count": 0
+    },
+    "allnrostore__3.0.3__allnrostore.nro": {
+      "asset_name": "allnrostore__3.0.3__allnrostore.nro",
+      "name": "allnrostore",
+      "version": "3.0.3",
+      "sha256": "d8eb943fbeda56eda5cb4d36fbe555f83d736b6b90575293ff134ad698e3b1e8",
+      "size": 955161,
+      "published": 1796609980,
+      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v3.0.3/allnrostore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__3.0.3__allnrostore.nro",
+      "created_at": "2026-12-07T11:52:29Z",
       "download_count": 0
     },
     "blacklist-tool-switch2__1.1.0__blacklist-tool-switch2.nro": {
