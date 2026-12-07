@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T19:26:59Z",
+  "updated_at": "2026-12-07T01:58:19Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,11 +8,11 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 951789682,
-  "cached_count": 60,
+  "total_bytes": 952740747,
+  "cached_count": 61,
   "catalog_count": 82,
   "uploaded_now": [
-    "n-launcher__0.0.38__n-launcher.nro"
+    "allnrostore__3.0.2__allnrostore.nro"
   ],
   "skipped_large": [
     {
@@ -161,9 +161,7 @@
       "size": 45079301
     }
   ],
-  "pruned": [
-    "n-launcher__0.0.33__n-launcher.nro"
-  ],
+  "pruned": [],
   "failures": [
     "uninstalled-ouncedash: HTTPError: HTTP Error 404: Not Found"
   ],
@@ -419,6 +417,18 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/akira__1.0.5__akira.nro",
       "created_at": "2026-12-03T18:21:55Z",
       "download_count": 1
+    },
+    "allnrostore__3.0.2__allnrostore.nro": {
+      "asset_name": "allnrostore__3.0.2__allnrostore.nro",
+      "name": "allnrostore",
+      "version": "3.0.2",
+      "sha256": "f11341e981dd7093388fd5fa461c0e996c0e697c47b6463a27f45e71e1218e64",
+      "size": 951065,
+      "published": 1796608036,
+      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v3.0.2/allnrostore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__3.0.2__allnrostore.nro",
+      "created_at": "2026-12-07T01:58:05Z",
+      "download_count": 0
     },
     "blacklist-tool-switch2__1.1.0__blacklist-tool-switch2.nro": {
       "asset_name": "blacklist-tool-switch2__1.1.0__blacklist-tool-switch2.nro",
