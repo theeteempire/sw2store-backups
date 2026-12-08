@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T11:52:40Z",
+  "updated_at": "2026-12-08T02:26:08Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,11 +8,12 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 953695908,
+  "total_bytes": 953712292,
   "cached_count": 62,
   "catalog_count": 82,
   "uploaded_now": [
-    "allnrostore__3.0.3__allnrostore.nro"
+    "allnrostore__3.0.4__allnrostore.nro",
+    "n-launcher__0.0.43__n-launcher.nro"
   ],
   "skipped_large": [
     {
@@ -72,8 +73,8 @@
     },
     {
       "name": "KaiTube-beta0.0.2",
-      "version": "1.0.0",
-      "size": 45817702
+      "version": "1.1.0",
+      "size": 46332206
     },
     {
       "name": "nx2-torrent-player",
@@ -137,8 +138,8 @@
     },
     {
       "name": "nx2-brerun",
-      "version": "0.9.5",
-      "size": 49082284
+      "version": "0.99",
+      "size": 49258412
     },
     {
       "name": "nxengine",
@@ -161,7 +162,10 @@
       "size": 45079301
     }
   ],
-  "pruned": [],
+  "pruned": [
+    "allnrostore__3.0.2__allnrostore.nro",
+    "n-launcher__0.0.36__n-launcher.nro"
+  ],
   "failures": [
     "uninstalled-ouncedash: HTTPError: HTTP Error 404: Not Found"
   ],
@@ -418,18 +422,6 @@
       "created_at": "2026-12-03T18:21:55Z",
       "download_count": 1
     },
-    "allnrostore__3.0.2__allnrostore.nro": {
-      "asset_name": "allnrostore__3.0.2__allnrostore.nro",
-      "name": "allnrostore",
-      "version": "3.0.2",
-      "sha256": "f11341e981dd7093388fd5fa461c0e996c0e697c47b6463a27f45e71e1218e64",
-      "size": 951065,
-      "published": 1796608036,
-      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v3.0.2/allnrostore.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__3.0.2__allnrostore.nro",
-      "created_at": "2026-12-07T01:58:05Z",
-      "download_count": 0
-    },
     "allnrostore__3.0.3__allnrostore.nro": {
       "asset_name": "allnrostore__3.0.3__allnrostore.nro",
       "name": "allnrostore",
@@ -440,6 +432,18 @@
       "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v3.0.3/allnrostore.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__3.0.3__allnrostore.nro",
       "created_at": "2026-12-07T11:52:29Z",
+      "download_count": 0
+    },
+    "allnrostore__3.0.4__allnrostore.nro": {
+      "asset_name": "allnrostore__3.0.4__allnrostore.nro",
+      "name": "allnrostore",
+      "version": "3.0.4",
+      "sha256": "1fc6d065b450c299e47657e08a4151023b1d5d471cd01c8cec28efc9a3e927f0",
+      "size": 955161,
+      "published": 1796662675,
+      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v3.0.4/allnrostore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__3.0.4__allnrostore.nro",
+      "created_at": "2026-12-08T02:25:48Z",
       "download_count": 0
     },
     "blacklist-tool-switch2__1.1.0__blacklist-tool-switch2.nro": {
@@ -682,18 +686,6 @@
       "created_at": "2026-12-03T18:21:29Z",
       "download_count": 1
     },
-    "n-launcher__0.0.36__n-launcher.nro": {
-      "asset_name": "n-launcher__0.0.36__n-launcher.nro",
-      "name": "n-launcher",
-      "version": "0.0.36",
-      "sha256": "7fa8361bf1104601383820ecb48d4ea73217c1b5cba9e0bfaa97e0026a99e988",
-      "size": 20518087,
-      "published": 1796503220,
-      "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.36/n-launcher.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.36__n-launcher.nro",
-      "created_at": "2026-12-06T01:50:16Z",
-      "download_count": 0
-    },
     "n-launcher__0.0.38__n-launcher.nro": {
       "asset_name": "n-launcher__0.0.38__n-launcher.nro",
       "name": "n-launcher",
@@ -704,6 +696,18 @@
       "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.38/n-launcher.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.38__n-launcher.nro",
       "created_at": "2026-12-06T19:26:49Z",
+      "download_count": 0
+    },
+    "n-launcher__0.0.43__n-launcher.nro": {
+      "asset_name": "n-launcher__0.0.43__n-launcher.nro",
+      "name": "n-launcher",
+      "version": "0.0.43",
+      "sha256": "1fc5f9525b08d829023c395ed19dea20612a45bd9c3c3661dd3f0728a286158b",
+      "size": 20530375,
+      "published": 1796681963,
+      "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.43/n-launcher.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.43__n-launcher.nro",
+      "created_at": "2026-12-08T02:25:50Z",
       "download_count": 0
     },
     "nces-switch2__release__nces-switch2.nro": {
