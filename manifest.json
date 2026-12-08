@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T02:26:08Z",
+  "updated_at": "2026-12-08T14:45:17Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,12 +8,12 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 953712292,
+  "total_bytes": 953828170,
   "cached_count": 62,
   "catalog_count": 82,
   "uploaded_now": [
-    "allnrostore__3.0.4__allnrostore.nro",
-    "n-launcher__0.0.43__n-launcher.nro"
+    "allnrostore__3.5__allnrostore.nro",
+    "brewstore__1.5.0__brewstore.nro"
   ],
   "skipped_large": [
     {
@@ -163,8 +163,8 @@
     }
   ],
   "pruned": [
-    "allnrostore__3.0.2__allnrostore.nro",
-    "n-launcher__0.0.36__n-launcher.nro"
+    "allnrostore__3.0.3__allnrostore.nro",
+    "brewstore__1.4.0__brewstore.nro"
   ],
   "failures": [
     "uninstalled-ouncedash: HTTPError: HTTP Error 404: Not Found"
@@ -422,18 +422,6 @@
       "created_at": "2026-12-03T18:21:55Z",
       "download_count": 1
     },
-    "allnrostore__3.0.3__allnrostore.nro": {
-      "asset_name": "allnrostore__3.0.3__allnrostore.nro",
-      "name": "allnrostore",
-      "version": "3.0.3",
-      "sha256": "d8eb943fbeda56eda5cb4d36fbe555f83d736b6b90575293ff134ad698e3b1e8",
-      "size": 955161,
-      "published": 1796609980,
-      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v3.0.3/allnrostore.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__3.0.3__allnrostore.nro",
-      "created_at": "2026-12-07T11:52:29Z",
-      "download_count": 0
-    },
     "allnrostore__3.0.4__allnrostore.nro": {
       "asset_name": "allnrostore__3.0.4__allnrostore.nro",
       "name": "allnrostore",
@@ -444,6 +432,18 @@
       "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v3.0.4/allnrostore.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__3.0.4__allnrostore.nro",
       "created_at": "2026-12-08T02:25:48Z",
+      "download_count": 0
+    },
+    "allnrostore__3.5__allnrostore.nro": {
+      "asset_name": "allnrostore__3.5__allnrostore.nro",
+      "name": "allnrostore",
+      "version": "3.5",
+      "sha256": "f2b7d4d57d548788c8d9386d25a49315dbc47f4e47913f1d279a4f895f14a706",
+      "size": 1038271,
+      "published": 1796688132,
+      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v3.5/allnrostore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__3.5__allnrostore.nro",
+      "created_at": "2026-12-08T14:44:57Z",
       "download_count": 0
     },
     "blacklist-tool-switch2__1.1.0__blacklist-tool-switch2.nro": {
@@ -458,18 +458,6 @@
       "created_at": "2026-12-03T18:21:02Z",
       "download_count": 1
     },
-    "brewstore__1.4.0__brewstore.nro": {
-      "asset_name": "brewstore__1.4.0__brewstore.nro",
-      "name": "brewstore",
-      "version": "1.4.0",
-      "sha256": "8a76c768d0ddb31cfbbf087a9034581d3cf83d2698bb0bb7cc49428905075dcd",
-      "size": 1004582,
-      "published": 1796172239,
-      "source_url": "https://github.com/HerXayah/brewstore/releases/download/1.4.0/brewstore.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.4.0__brewstore.nro",
-      "created_at": "2026-12-03T18:21:04Z",
-      "download_count": 1
-    },
     "brewstore__1.4.1__brewstore.nro": {
       "asset_name": "brewstore__1.4.1__brewstore.nro",
       "name": "brewstore",
@@ -480,6 +468,18 @@
       "source_url": "https://github.com/HerXayah/brewstore/releases/download/1.4.1/brewstore.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.4.1__brewstore.nro",
       "created_at": "2026-12-06T01:50:14Z",
+      "download_count": 0
+    },
+    "brewstore__1.5.0__brewstore.nro": {
+      "asset_name": "brewstore__1.5.0__brewstore.nro",
+      "name": "brewstore",
+      "version": "1.5.0",
+      "sha256": "4d5806db8f052c04b5bd7af5af497aceaaf0450b3e642522f3c16c9fc550cb5c",
+      "size": 1037350,
+      "published": 1796684700,
+      "source_url": "https://github.com/HerXayah/brewstore/releases/download/1.5.0/brewstore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.5.0__brewstore.nro",
+      "created_at": "2026-12-08T14:44:59Z",
       "download_count": 0
     },
     "dekopon-v0.9.1__0.9.1__dekopon.nro": {
