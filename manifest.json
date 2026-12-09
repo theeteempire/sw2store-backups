@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T01:22:56Z",
+  "updated_at": "2026-12-09T13:21:01Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -11,10 +11,7 @@
   "total_bytes": 954180426,
   "cached_count": 62,
   "catalog_count": 82,
-  "uploaded_now": [
-    "brewstore__1.5.2__brewstore.nro",
-    "uninstalled-melonds-nx2__1.2__melonDS-NX2.nro"
-  ],
+  "uploaded_now": [],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -53,18 +50,28 @@
     },
     {
       "name": "psp2i",
-      "version": "0.9.92",
-      "size": 112347888
+      "version": "0.9.93",
+      "size": 112384752
+    },
+    {
+      "name": "sw2nes",
+      "version": "2.18.2",
+      "size": 44150862
     },
     {
       "name": "sw2ps2",
-      "version": "1.8.1",
-      "size": 54998045
+      "version": "1.8.2",
+      "size": 75685365
+    },
+    {
+      "name": "sw2snes",
+      "version": "1.6.2",
+      "size": 43838656
     },
     {
       "name": "Vita3K-NX2",
-      "version": "1.5.0",
-      "size": 89058240
+      "version": "1.5.1",
+      "size": 89173616
     },
     {
       "name": "bad-apple-switch",
@@ -162,10 +169,7 @@
       "size": 45079301
     }
   ],
-  "pruned": [
-    "brewstore__1.4.1__brewstore.nro",
-    "uninstalled-melonds-nx2__1.0-beta__melonDS-NX2.nro"
-  ],
+  "pruned": [],
   "failures": [
     "uninstalled-ouncedash: HTTPError: HTTP Error 404: Not Found"
   ],
