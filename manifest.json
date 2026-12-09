@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T14:45:17Z",
+  "updated_at": "2026-12-09T01:22:56Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,12 +8,12 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 953828170,
+  "total_bytes": 954180426,
   "cached_count": 62,
   "catalog_count": 82,
   "uploaded_now": [
-    "allnrostore__3.5__allnrostore.nro",
-    "brewstore__1.5.0__brewstore.nro"
+    "brewstore__1.5.2__brewstore.nro",
+    "uninstalled-melonds-nx2__1.2__melonDS-NX2.nro"
   ],
   "skipped_large": [
     {
@@ -63,8 +63,8 @@
     },
     {
       "name": "Vita3K-NX2",
-      "version": "1.4.4",
-      "size": 81394624
+      "version": "1.5.0",
+      "size": 89058240
     },
     {
       "name": "bad-apple-switch",
@@ -163,8 +163,8 @@
     }
   ],
   "pruned": [
-    "allnrostore__3.0.3__allnrostore.nro",
-    "brewstore__1.4.0__brewstore.nro"
+    "brewstore__1.4.1__brewstore.nro",
+    "uninstalled-melonds-nx2__1.0-beta__melonDS-NX2.nro"
   ],
   "failures": [
     "uninstalled-ouncedash: HTTPError: HTTP Error 404: Not Found"
@@ -458,18 +458,6 @@
       "created_at": "2026-12-03T18:21:02Z",
       "download_count": 1
     },
-    "brewstore__1.4.1__brewstore.nro": {
-      "asset_name": "brewstore__1.4.1__brewstore.nro",
-      "name": "brewstore",
-      "version": "1.4.1",
-      "sha256": "d9ad323740e1fb9132cdc2a94af92a0adc4f3cbca4cddd7ebe7aa1599772fbb2",
-      "size": 1020966,
-      "published": 1796475214,
-      "source_url": "https://github.com/HerXayah/brewstore/releases/download/1.4.1/brewstore.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.4.1__brewstore.nro",
-      "created_at": "2026-12-06T01:50:14Z",
-      "download_count": 0
-    },
     "brewstore__1.5.0__brewstore.nro": {
       "asset_name": "brewstore__1.5.0__brewstore.nro",
       "name": "brewstore",
@@ -480,6 +468,18 @@
       "source_url": "https://github.com/HerXayah/brewstore/releases/download/1.5.0/brewstore.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.5.0__brewstore.nro",
       "created_at": "2026-12-08T14:44:59Z",
+      "download_count": 0
+    },
+    "brewstore__1.5.2__brewstore.nro": {
+      "asset_name": "brewstore__1.5.2__brewstore.nro",
+      "name": "brewstore",
+      "version": "1.5.2",
+      "sha256": "be0a142aa170cf6c7eb2852ba4196ab69afe66e833c9595859d1c0b26234422a",
+      "size": 1045542,
+      "published": 1796751701,
+      "source_url": "https://github.com/HerXayah/brewstore/releases/download/1.5.2/brewstore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.5.2__brewstore.nro",
+      "created_at": "2026-12-09T01:22:45Z",
       "download_count": 0
     },
     "dekopon-v0.9.1__0.9.1__dekopon.nro": {
@@ -878,18 +878,6 @@
       "created_at": "2026-12-03T18:22:25Z",
       "download_count": 1
     },
-    "uninstalled-melonds-nx2__1.0-beta__melonDS-NX2.nro": {
-      "asset_name": "uninstalled-melonds-nx2__1.0-beta__melonDS-NX2.nro",
-      "name": "uninstalled-melonds-nx2",
-      "version": "1.0-beta",
-      "sha256": "15dec1c3d0e760b8ac0d7b4b883c7987e78a85465dedaf821ccaa7c99402b81d",
-      "size": 20903462,
-      "published": 0,
-      "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.0-beta/melonDS-NX2.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__1.0-beta__melonDS-NX2.nro",
-      "created_at": "2026-12-03T18:21:41Z",
-      "download_count": 1
-    },
     "uninstalled-melonds-nx2__1.1__melonDS-NX2.nro": {
       "asset_name": "uninstalled-melonds-nx2__1.1__melonDS-NX2.nro",
       "name": "uninstalled-melonds-nx2",
@@ -900,6 +888,18 @@
       "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.1/melonDS-NX2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__1.1__melonDS-NX2.nro",
       "created_at": "2026-12-04T19:19:27Z",
+      "download_count": 0
+    },
+    "uninstalled-melonds-nx2__1.2__melonDS-NX2.nro": {
+      "asset_name": "uninstalled-melonds-nx2__1.2__melonDS-NX2.nro",
+      "name": "uninstalled-melonds-nx2",
+      "version": "1.2",
+      "sha256": "946e8b13bc836229c53102037745234832c676c1c2b4ae31a519b0a30fe2e6f8",
+      "size": 21231142,
+      "published": 1796742652,
+      "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.2/melonDS-NX2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__1.2__melonDS-NX2.nro",
+      "created_at": "2026-12-09T01:22:49Z",
       "download_count": 0
     },
     "uninstalled-mzmnx__nx-v1.4__mzmnx.nro": {
