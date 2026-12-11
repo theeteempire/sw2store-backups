@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T20:02:43Z",
+  "updated_at": "2026-12-11T10:30:18Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,12 +8,13 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 999868587,
-  "cached_count": 65,
-  "catalog_count": 83,
+  "total_bytes": 1042508094,
+  "cached_count": 67,
+  "catalog_count": 84,
   "uploaded_now": [
-    "n-launcher__0.0.45__n-launcher.nro",
-    "SW2Transfer__2.1.0__sw2transfer.nro"
+    "SW2Transfer__2.2.1__sw2transfer.nro",
+    "akira__1.0.8__akira.nro",
+    "Sons_of_Sparta_NX2__0.1.1__sons-of-sparta-nx2.nro"
   ],
   "skipped_large": [
     {
@@ -173,7 +174,7 @@
     }
   ],
   "pruned": [
-    "n-launcher__0.0.43__n-launcher.nro"
+    "SW2Transfer__2.0.2__sw2transfer.nro"
   ],
   "failures": [
     "uninstalled-ouncedash: HTTPError: HTTP Error 404: Not Found"
@@ -189,7 +190,7 @@
       "source_url": "https://github.com/RobinVRL/Beatsaber-NSW/releases/download/v0.3.0/BeatsaberNS2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/BeatsaberNS2__0.3.0__BeatsaberNS2.nro",
       "created_at": "2026-12-03T18:22:08Z",
-      "download_count": 1
+      "download_count": 2
     },
     "Checkpoint-hen__5.3.0-switch2-2__Checkpoint-hen.nro": {
       "asset_name": "Checkpoint-hen__5.3.0-switch2-2__Checkpoint-hen.nro",
@@ -213,7 +214,7 @@
       "source_url": "https://github.com/wowilookgood/Checkpoint/releases/download/v5.3.0-switch2-3/Checkpoint-hen.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Checkpoint-hen__5.3.0-switch2-3__Checkpoint-hen.nro",
       "created_at": "2026-12-04T19:19:23Z",
-      "download_count": 0
+      "download_count": 1
     },
     "Donut__1.0__Donut.nro": {
       "asset_name": "Donut__1.0__Donut.nro",
@@ -225,7 +226,7 @@
       "source_url": "https://github.com/Rix565/ouncedonut/releases/download/v1.0/Donut.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Donut__1.0__Donut.nro",
       "created_at": "2026-12-03T18:22:32Z",
-      "download_count": 1
+      "download_count": 2
     },
     "InternalSpeaker__1.0.0-ounce__switch_internal_speakers_nro.nro": {
       "asset_name": "InternalSpeaker__1.0.0-ounce__switch_internal_speakers_nro.nro",
@@ -237,7 +238,7 @@
       "source_url": "https://github.com/souldbminerr/switch_internal_speakers_nro/releases/download/v1.0.0-ounce/switch_internal_speakers_nro.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/InternalSpeaker__1.0.0-ounce__switch_internal_speakers_nro.nro",
       "created_at": "2026-12-03T18:21:08Z",
-      "download_count": 1
+      "download_count": 2
     },
     "Kai-MTP__3.0.0__kai-mtp.nro": {
       "asset_name": "Kai-MTP__3.0.0__kai-mtp.nro",
@@ -249,7 +250,7 @@
       "source_url": "https://github.com/Sank-kab/Kai-MTP/releases/download/v3.0.0/kai-mtp.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Kai-MTP__3.0.0__kai-mtp.nro",
       "created_at": "2026-12-04T09:46:26Z",
-      "download_count": 0
+      "download_count": 1
     },
     "KaiKart-0.4.1__0.5.0__KaiKart-0.5.0.nro": {
       "asset_name": "KaiKart-0.4.1__0.5.0__KaiKart-0.5.0.nro",
@@ -261,7 +262,7 @@
       "source_url": "https://github.com/6rimson/KaiKart/releases/download/v0.5.0/KaiKart-0.5.0.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiKart-0.4.1__0.5.0__KaiKart-0.5.0.nro",
       "created_at": "2026-12-03T18:22:17Z",
-      "download_count": 1
+      "download_count": 2
     },
     "KaiPlayer__1.8.0__KaiPlayer.nro": {
       "asset_name": "KaiPlayer__1.8.0__KaiPlayer.nro",
@@ -273,7 +274,7 @@
       "source_url": "https://github.com/mizuiroame/kaiplayer/releases/download/v1.8.0/KaiPlayer.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiPlayer__1.8.0__KaiPlayer.nro",
       "created_at": "2026-12-03T18:21:44Z",
-      "download_count": 1
+      "download_count": 2
     },
     "KaiRadio__1.7.0__KaiRadio.nro": {
       "asset_name": "KaiRadio__1.7.0__KaiRadio.nro",
@@ -285,7 +286,7 @@
       "source_url": "https://github.com/mizuiroame/kairadio/releases/download/v1.7.0/KaiRadio.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiRadio__1.7.0__KaiRadio.nro",
       "created_at": "2026-12-03T18:21:46Z",
-      "download_count": 1
+      "download_count": 2
     },
     "KaiReader__1.3.0__KaiReader.nro": {
       "asset_name": "KaiReader__1.3.0__KaiReader.nro",
@@ -297,7 +298,7 @@
       "source_url": "https://github.com/mizuiroame/kaireader/releases/download/v1.3.0/KaiReader.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiReader__1.3.0__KaiReader.nro",
       "created_at": "2026-12-03T18:21:48Z",
-      "download_count": 1
+      "download_count": 2
     },
     "KaiVideo__1.18.0__KaiVideo.nro": {
       "asset_name": "KaiVideo__1.18.0__KaiVideo.nro",
@@ -309,7 +310,7 @@
       "source_url": "https://github.com/mizuiroame/kaivideo/releases/download/v1.18.0/KaiVideo.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiVideo__1.18.0__KaiVideo.nro",
       "created_at": "2026-12-03T18:21:50Z",
-      "download_count": 1
+      "download_count": 2
     },
     "MilkyTrackerNX2__1.0.0__MilkyTrackerNX2.nro": {
       "asset_name": "MilkyTrackerNX2__1.0.0__MilkyTrackerNX2.nro",
@@ -321,7 +322,7 @@
       "source_url": "https://github.com/Lucaspec72/MilkyTrackerNX2/releases/download/1.0.0/MilkyTrackerNX2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/MilkyTrackerNX2__1.0.0__MilkyTrackerNX2.nro",
       "created_at": "2026-12-03T18:22:34Z",
-      "download_count": 1
+      "download_count": 2
     },
     "Moader__4.0.0__Moader.nro": {
       "asset_name": "Moader__4.0.0__Moader.nro",
@@ -333,7 +334,7 @@
       "source_url": "https://github.com/H644b/Moader/releases/download/v4.0.0/Moader.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Moader__4.0.0__Moader.nro",
       "created_at": "2026-12-03T18:21:15Z",
-      "download_count": 1
+      "download_count": 2
     },
     "NFSHP2-Switch2__1.0__NFSHP2-Switch2.nro": {
       "asset_name": "NFSHP2-Switch2__1.0__NFSHP2-Switch2.nro",
@@ -345,7 +346,7 @@
       "source_url": "https://github.com/HDErick/NFSHP2_Switch_Port/releases/download/v1.0/NFSHP2-Switch2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/NFSHP2-Switch2__1.0__NFSHP2-Switch2.nro",
       "created_at": "2026-12-03T18:22:23Z",
-      "download_count": 1
+      "download_count": 2
     },
     "NXGallery-hen__2.0.0-switch2-1__NXGallery-hen.nro": {
       "asset_name": "NXGallery-hen__2.0.0-switch2-1__NXGallery-hen.nro",
@@ -357,7 +358,7 @@
       "source_url": "https://github.com/wowilookgood/NXGallery/releases/download/2.0.0-switch2-1/NXGallery-hen.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/NXGallery-hen__2.0.0-switch2-1__NXGallery-hen.nro",
       "created_at": "2026-12-03T18:21:52Z",
-      "download_count": 1
+      "download_count": 2
     },
     "PKSM-hen__10.4.0-switch2-1__PKSM-hen.nro": {
       "asset_name": "PKSM-hen__10.4.0-switch2-1__PKSM-hen.nro",
@@ -369,19 +370,7 @@
       "source_url": "https://github.com/wowilookgood/PKSM/releases/download/10.4.0-switch2-1/PKSM-hen.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/PKSM-hen__10.4.0-switch2-1__PKSM-hen.nro",
       "created_at": "2026-12-03T18:21:20Z",
-      "download_count": 1
-    },
-    "SW2Transfer__2.0.2__sw2transfer.nro": {
-      "asset_name": "SW2Transfer__2.0.2__sw2transfer.nro",
-      "name": "SW2Transfer",
-      "version": "2.0.2",
-      "sha256": "7738e3263b0396a182c9088d0ff4531702019d3c887d81a5e245b39c323e3854",
-      "size": 21380645,
-      "published": 1795886179,
-      "source_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.0.2/sw2transfer.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SW2Transfer__2.0.2__sw2transfer.nro",
-      "created_at": "2026-12-03T18:21:22Z",
-      "download_count": 1
+      "download_count": 2
     },
     "SW2Transfer__2.1.0__sw2transfer.nro": {
       "asset_name": "SW2Transfer__2.1.0__sw2transfer.nro",
@@ -393,6 +382,30 @@
       "source_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.1.0/sw2transfer.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SW2Transfer__2.1.0__sw2transfer.nro",
       "created_at": "2026-12-10T20:02:34Z",
+      "download_count": 0
+    },
+    "SW2Transfer__2.2.1__sw2transfer.nro": {
+      "asset_name": "SW2Transfer__2.2.1__sw2transfer.nro",
+      "name": "SW2Transfer",
+      "version": "2.2.1",
+      "sha256": "99c22631e1f8ef1e8fd293dcf74eca5ed9dd1d41a28ed51ae379c1337ec9c462",
+      "size": 22315125,
+      "published": 1796941157,
+      "source_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.1/sw2transfer.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SW2Transfer__2.2.1__sw2transfer.nro",
+      "created_at": "2026-12-11T10:30:04Z",
+      "download_count": 0
+    },
+    "Sons_of_Sparta_NX2__0.1.1__sons-of-sparta-nx2.nro": {
+      "asset_name": "Sons_of_Sparta_NX2__0.1.1__sons-of-sparta-nx2.nro",
+      "name": "Sons_of_Sparta_NX2",
+      "version": "0.1.1",
+      "sha256": "84a744e8e9e232433cd57364de44d69fa583f66b75dbc46a297d9eefdf03a269",
+      "size": 18476599,
+      "published": 1796907218,
+      "source_url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.1/sons-of-sparta-nx2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Sons_of_Sparta_NX2__0.1.1__sons-of-sparta-nx2.nro",
+      "created_at": "2026-12-11T10:30:15Z",
       "download_count": 0
     },
     "Switch2-HBmenu-Home__2.1.0__hbmenu.nro": {
@@ -417,7 +430,7 @@
       "source_url": "https://github.com/ImDella/Switch2-HBmenu-Home/releases/download/v2.2.1/hbmenu.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Switch2-HBmenu-Home__2.2.1__hbmenu.nro",
       "created_at": "2026-12-10T04:24:05Z",
-      "download_count": 0
+      "download_count": 1
     },
     "Switch_90DNS_tester__1.0.5-Ounce__Switch_90DNS_tester.nro": {
       "asset_name": "Switch_90DNS_tester__1.0.5-Ounce__Switch_90DNS_tester.nro",
@@ -429,7 +442,7 @@
       "source_url": "https://github.com/souldbminerr/90DNS-Tester/releases/download/1.0.5-Ounce/Switch_90DNS_tester.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Switch_90DNS_tester__1.0.5-Ounce__Switch_90DNS_tester.nro",
       "created_at": "2026-12-03T18:22:07Z",
-      "download_count": 1
+      "download_count": 2
     },
     "abreloaded_nx__1.0.0-v4.8__abreloaded_nx.nro": {
       "asset_name": "abreloaded_nx__1.0.0-v4.8__abreloaded_nx.nro",
@@ -441,7 +454,7 @@
       "source_url": "https://github.com/githubuser77777/abreloaded_nx2/releases/download/1.0.0-v4.8/abreloaded_nx.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/abreloaded_nx__1.0.0-v4.8__abreloaded_nx.nro",
       "created_at": "2026-12-03T18:22:28Z",
-      "download_count": 1
+      "download_count": 2
     },
     "akira__1.0.5__akira.nro": {
       "asset_name": "akira__1.0.5__akira.nro",
@@ -454,6 +467,18 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/akira__1.0.5__akira.nro",
       "created_at": "2026-12-03T18:21:55Z",
       "download_count": 1
+    },
+    "akira__1.0.8__akira.nro": {
+      "asset_name": "akira__1.0.8__akira.nro",
+      "name": "akira",
+      "version": "1.0.8",
+      "sha256": "8d51274bf8534bc89aff09abdcfbe423acfcd04033e65d1a0fbd7a726eca0484",
+      "size": 23228428,
+      "published": 1796941665,
+      "source_url": "https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.8/akira.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/akira__1.0.8__akira.nro",
+      "created_at": "2026-12-11T10:30:10Z",
+      "download_count": 0
     },
     "allnrostore__3.0.4__allnrostore.nro": {
       "asset_name": "allnrostore__3.0.4__allnrostore.nro",
@@ -477,7 +502,7 @@
       "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v3.5/allnrostore.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__3.5__allnrostore.nro",
       "created_at": "2026-12-08T14:44:57Z",
-      "download_count": 0
+      "download_count": 1
     },
     "blacklist-tool-switch2__1.1.0__blacklist-tool-switch2.nro": {
       "asset_name": "blacklist-tool-switch2__1.1.0__blacklist-tool-switch2.nro",
@@ -489,7 +514,7 @@
       "source_url": "https://github.com/s8n/blacklist-tool/releases/download/v1.1.0/blacklist-tool-switch2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/blacklist-tool-switch2__1.1.0__blacklist-tool-switch2.nro",
       "created_at": "2026-12-03T18:21:02Z",
-      "download_count": 1
+      "download_count": 2
     },
     "brewstore__1.5.0__brewstore.nro": {
       "asset_name": "brewstore__1.5.0__brewstore.nro",
@@ -513,7 +538,7 @@
       "source_url": "https://github.com/HerXayah/brewstore/releases/download/1.5.2/brewstore.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.5.2__brewstore.nro",
       "created_at": "2026-12-09T01:22:45Z",
-      "download_count": 0
+      "download_count": 1
     },
     "dekopon-v0.9.1__0.9.1__dekopon.nro": {
       "asset_name": "dekopon-v0.9.1__0.9.1__dekopon.nro",
@@ -525,7 +550,7 @@
       "source_url": "https://github.com/Olmectron/dekopon/releases/download/v0.9.1/dekopon.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/dekopon-v0.9.1__0.9.1__dekopon.nro",
       "created_at": "2026-12-03T18:22:29Z",
-      "download_count": 1
+      "download_count": 2
     },
     "dkc2__0.0.5.1__dkc2-ounce.nro": {
       "asset_name": "dkc2__0.0.5.1__dkc2-ounce.nro",
@@ -537,7 +562,7 @@
       "source_url": "https://github.com/souldbminerr/DKC2Recomp-NX/releases/download/v0.0.5.1/dkc2-ounce.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/dkc2__0.0.5.1__dkc2-ounce.nro",
       "created_at": "2026-12-03T18:22:11Z",
-      "download_count": 1
+      "download_count": 2
     },
     "dkc3__0.0.5.1__dkc3-ounce.nro": {
       "asset_name": "dkc3__0.0.5.1__dkc3-ounce.nro",
@@ -549,7 +574,7 @@
       "source_url": "https://github.com/souldbminerr/DKC3Recomp-NX/releases/download/0.0.5.1/dkc3-ounce.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/dkc3__0.0.5.1__dkc3-ounce.nro",
       "created_at": "2026-12-03T18:22:13Z",
-      "download_count": 1
+      "download_count": 2
     },
     "doom__20261114__doom.nro": {
       "asset_name": "doom__20261114__doom.nro",
@@ -561,7 +586,7 @@
       "source_url": "https://github.com/kurumuz/chocolate-doom-nx/releases/download/20261114/doom.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/doom__20261114__doom.nro",
       "created_at": "2026-12-03T18:22:14Z",
-      "download_count": 1
+      "download_count": 2
     },
     "game-vault__0.4.5__game-vault-v045.nro": {
       "asset_name": "game-vault__0.4.5__game-vault-v045.nro",
@@ -573,7 +598,7 @@
       "source_url": "https://github.com/flex36ty/switch2-gamevault/releases/download/v0.4.5/game-vault-v045.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/game-vault__0.4.5__game-vault-v045.nro",
       "created_at": "2026-12-03T18:21:07Z",
-      "download_count": 1
+      "download_count": 2
     },
     "green-nx-switch2__1.0.31pre1-switch2__green-nx-switch2.nro": {
       "asset_name": "green-nx-switch2__1.0.31pre1-switch2__green-nx-switch2.nro",
@@ -585,7 +610,7 @@
       "source_url": "https://github.com/davidkalil10/green-nx_switch-2/releases/download/v1.0.31pre1-switch2/green-nx-switch2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/green-nx-switch2__1.0.31pre1-switch2__green-nx-switch2.nro",
       "created_at": "2026-12-03T18:21:58Z",
-      "download_count": 1
+      "download_count": 2
     },
     "iz2s-cheese__0.9.0__iz2s-cheese.nro": {
       "asset_name": "iz2s-cheese__0.9.0__iz2s-cheese.nro",
@@ -597,7 +622,7 @@
       "source_url": "https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.0/iz2s-cheese.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/iz2s-cheese__0.9.0__iz2s-cheese.nro",
       "created_at": "2026-12-03T18:21:09Z",
-      "download_count": 1
+      "download_count": 2
     },
     "kaicards__1.2.1__KaiCards.nro": {
       "asset_name": "kaicards__1.2.1__KaiCards.nro",
@@ -609,7 +634,7 @@
       "source_url": "https://github.com/mizuiroame/kaicards/releases/download/v1.2.1/KaiCards.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaicards__1.2.1__KaiCards.nro",
       "created_at": "2026-12-03T18:21:11Z",
-      "download_count": 1
+      "download_count": 2
     },
     "kaidump__1.1.1__KaiDump.nro": {
       "asset_name": "kaidump__1.1.1__KaiDump.nro",
@@ -621,7 +646,7 @@
       "source_url": "https://github.com/BlafKing/KaiDump/releases/download/1.1.1/KaiDump.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaidump__1.1.1__KaiDump.nro",
       "created_at": "2026-12-03T18:21:13Z",
-      "download_count": 1
+      "download_count": 2
     },
     "kaijam__0.2.0__KaiJam.nro": {
       "asset_name": "kaijam__0.2.0__KaiJam.nro",
@@ -645,7 +670,7 @@
       "source_url": "https://github.com/mizuiroame/kaijam/releases/download/v1.1.0/KaiJam.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaijam__1.1.0__KaiJam.nro",
       "created_at": "2026-12-04T09:46:13Z",
-      "download_count": 0
+      "download_count": 1
     },
     "kaiphotos__0.2.0__KaiPhotos.nro": {
       "asset_name": "kaiphotos__0.2.0__KaiPhotos.nro",
@@ -669,7 +694,7 @@
       "source_url": "https://github.com/mizuiroame/kaiphotos/releases/download/v1.1.0/KaiPhotos.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaiphotos__1.1.0__KaiPhotos.nro",
       "created_at": "2026-12-04T09:46:21Z",
-      "download_count": 0
+      "download_count": 1
     },
     "local-update-tool__1.1.0__local-update-tool.nro": {
       "asset_name": "local-update-tool__1.1.0__local-update-tool.nro",
@@ -681,7 +706,7 @@
       "source_url": "https://github.com/AlexTech01/local-update-tool/releases/download/1.1.0/local-update-tool.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/local-update-tool__1.1.0__local-update-tool.nro",
       "created_at": "2026-12-03T18:30:27Z",
-      "download_count": 0
+      "download_count": 1
     },
     "lswtcs-sx2__0.4.0__lswtcs-sx2.nro": {
       "asset_name": "lswtcs-sx2__0.4.0__lswtcs-sx2.nro",
@@ -693,7 +718,7 @@
       "source_url": "https://github.com/AlvaroEPena/lswtcs_sx2/releases/download/v0.4.0/lswtcs-sx2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/lswtcs-sx2__0.4.0__lswtcs-sx2.nro",
       "created_at": "2026-12-03T18:22:18Z",
-      "download_count": 1
+      "download_count": 2
     },
     "melee-switch2-port__0.9.5__melee-switch2-port.nro": {
       "asset_name": "melee-switch2-port__0.9.5__melee-switch2-port.nro",
@@ -705,7 +730,7 @@
       "source_url": "https://github.com/Prlxd/melee-switch2-port/releases/download/v0.9.5/melee-switch2-port.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/melee-switch2-port__0.9.5__melee-switch2-port.nro",
       "created_at": "2026-12-03T18:22:20Z",
-      "download_count": 1
+      "download_count": 2
     },
     "mgba__1.0.0__mgba.nro": {
       "asset_name": "mgba__1.0.0__mgba.nro",
@@ -717,7 +742,7 @@
       "source_url": "https://github.com/jackspence7/GBA-kaiHEN/releases/download/v1.0.0/mgba.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/mgba__1.0.0__mgba.nro",
       "created_at": "2026-12-03T18:21:29Z",
-      "download_count": 1
+      "download_count": 2
     },
     "n-launcher__0.0.44__n-launcher.nro": {
       "asset_name": "n-launcher__0.0.44__n-launcher.nro",
@@ -741,7 +766,7 @@
       "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.45/n-launcher.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.45__n-launcher.nro",
       "created_at": "2026-12-10T20:02:32Z",
-      "download_count": 0
+      "download_count": 1
     },
     "nces-switch2__release__nces-switch2.nro": {
       "asset_name": "nces-switch2__release__nces-switch2.nro",
@@ -753,7 +778,7 @@
       "source_url": "https://github.com/PennyLoafer5/nces-switch2/releases/download/release/nces-switch2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nces-switch2__release__nces-switch2.nro",
       "created_at": "2026-12-03T18:21:31Z",
-      "download_count": 1
+      "download_count": 2
     },
     "nhse__4.2.0__nhse.nro": {
       "asset_name": "nhse__4.2.0__nhse.nro",
@@ -765,7 +790,7 @@
       "source_url": "https://github.com/sh00kapic/nhse/releases/download/v4.2.0/nhse.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nhse__4.2.0__nhse.nro",
       "created_at": "2026-12-03T18:21:18Z",
-      "download_count": 1
+      "download_count": 2
     },
     "ns2-fwftp__1.2.0__ns2-fwftp.nro": {
       "asset_name": "ns2-fwftp__1.2.0__ns2-fwftp.nro",
@@ -777,7 +802,7 @@
       "source_url": "https://github.com/onijuiku-rgb/NS2-FWFTP/releases/download/v1.2.0/ns2-fwftp.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/ns2-fwftp__1.2.0__ns2-fwftp.nro",
       "created_at": "2026-12-03T18:22:02Z",
-      "download_count": 1
+      "download_count": 2
     },
     "nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro": {
       "asset_name": "nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
@@ -789,7 +814,7 @@
       "source_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "created_at": "2026-12-10T01:21:30Z",
-      "download_count": 1
+      "download_count": 2
     },
     "ouncemtp__1.0.0__ouncemtp.nro": {
       "asset_name": "ouncemtp__1.0.0__ouncemtp.nro",
@@ -801,7 +826,7 @@
       "source_url": "https://github.com/venustrikes/ouncemtp/releases/download/v1.0.0/ouncemtp.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/ouncemtp__1.0.0__ouncemtp.nro",
       "created_at": "2026-12-03T18:22:03Z",
-      "download_count": 1
+      "download_count": 2
     },
     "super-moonlight__1.0.0__super-moonlight-nx2.nro": {
       "asset_name": "super-moonlight__1.0.0__super-moonlight-nx2.nro",
@@ -813,7 +838,7 @@
       "source_url": "https://github.com/davidkalil10/super-moonlight-nx2/releases/download/v1.0.0/super-moonlight-nx2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/super-moonlight__1.0.0__super-moonlight-nx2.nro",
       "created_at": "2026-12-03T18:22:05Z",
-      "download_count": 1
+      "download_count": 2
     },
     "sw2-nro-forwarder__1.1.1__sw2-nro-forwarder.nro": {
       "asset_name": "sw2-nro-forwarder__1.1.1__sw2-nro-forwarder.nro",
@@ -825,7 +850,7 @@
       "source_url": "https://github.com/ImDella/sw2-nro-forwarder/releases/download/v1.1.1/sw2-nro-forwarder.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sw2-nro-forwarder__1.1.1__sw2-nro-forwarder.nro",
       "created_at": "2026-12-06T01:50:21Z",
-      "download_count": 0
+      "download_count": 1
     },
     "sw2nes__2.18.0__sw2nes.nro": {
       "asset_name": "sw2nes__2.18.0__sw2nes.nro",
@@ -897,7 +922,7 @@
       "source_url": "https://github.com/Olmectron/toronja/releases/download/v0.9.37/toronja-switch2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/toronja-switch2__0.9.37__toronja-switch2.nro",
       "created_at": "2026-12-03T18:21:39Z",
-      "download_count": 1
+      "download_count": 2
     },
     "uninstalled-ButtonBreakSwitch2__1.0__ButtonBreakSwitch2.nro": {
       "asset_name": "uninstalled-ButtonBreakSwitch2__1.0__ButtonBreakSwitch2.nro",
@@ -909,7 +934,7 @@
       "source_url": "https://github.com/StrongEnough295/ButtonBreakSwitch2/releases/download/v1.0/ButtonBreakSwitch2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-ButtonBreakSwitch2__1.0__ButtonBreakSwitch2.nro",
       "created_at": "2026-12-03T18:22:36Z",
-      "download_count": 1
+      "download_count": 2
     },
     "uninstalled-LIGH_IS_GREEN__1.0.6__Light_is_Green-v1.0.6.nro": {
       "asset_name": "uninstalled-LIGH_IS_GREEN__1.0.6__Light_is_Green-v1.0.6.nro",
@@ -921,7 +946,7 @@
       "source_url": "https://github.com/elzerdodata/LIGH_IS_GREEN/releases/download/v1.0.6/Light_is_Green-v1.0.6.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-LIGH_IS_GREEN__1.0.6__Light_is_Green-v1.0.6.nro",
       "created_at": "2026-12-03T18:22:25Z",
-      "download_count": 1
+      "download_count": 2
     },
     "uninstalled-melonds-nx2__1.1__melonDS-NX2.nro": {
       "asset_name": "uninstalled-melonds-nx2__1.1__melonDS-NX2.nro",
@@ -945,7 +970,7 @@
       "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.2/melonDS-NX2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__1.2__melonDS-NX2.nro",
       "created_at": "2026-12-09T01:22:49Z",
-      "download_count": 0
+      "download_count": 1
     },
     "uninstalled-mzmnx__nx-v1.4__mzmnx.nro": {
       "asset_name": "uninstalled-mzmnx__nx-v1.4__mzmnx.nro",
@@ -957,7 +982,7 @@
       "source_url": "https://github.com/JJTapiaXX/Metroid-Zero-Mission-NX/releases/download/nx-v1.4/mzmnx.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-mzmnx__nx-v1.4__mzmnx.nro",
       "created_at": "2026-12-03T18:22:37Z",
-      "download_count": 1
+      "download_count": 2
     }
   }
 }
