@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T10:30:18Z",
+  "updated_at": "2026-12-12T04:24:49Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,13 +8,11 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1042508094,
-  "cached_count": 67,
-  "catalog_count": 84,
+  "total_bytes": 1057735007,
+  "cached_count": 68,
+  "catalog_count": 85,
   "uploaded_now": [
-    "SW2Transfer__2.2.1__sw2transfer.nro",
-    "akira__1.0.8__akira.nro",
-    "Sons_of_Sparta_NX2__0.1.1__sons-of-sparta-nx2.nro"
+    "SW2Tide__0.7__sw2tide.nro"
   ],
   "skipped_large": [
     {
@@ -173,9 +171,7 @@
       "size": 45079301
     }
   ],
-  "pruned": [
-    "SW2Transfer__2.0.2__sw2transfer.nro"
-  ],
+  "pruned": [],
   "failures": [
     "uninstalled-ouncedash: HTTPError: HTTP Error 404: Not Found"
   ],
@@ -371,6 +367,18 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/PKSM-hen__10.4.0-switch2-1__PKSM-hen.nro",
       "created_at": "2026-12-03T18:21:20Z",
       "download_count": 2
+    },
+    "SW2Tide__0.7__sw2tide.nro": {
+      "asset_name": "SW2Tide__0.7__sw2tide.nro",
+      "name": "SW2Tide",
+      "version": "0.7",
+      "sha256": "3794d8e7f9aadc8a95b54fe772edf3090bea50740324dc3ffc423733982ac297",
+      "size": 15226913,
+      "published": 1797019608,
+      "source_url": "https://github.com/Rodpad/SW2Tide/releases/download/v0.7/sw2tide.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SW2Tide__0.7__sw2tide.nro",
+      "created_at": "2026-12-12T04:24:44Z",
+      "download_count": 0
     },
     "SW2Transfer__2.1.0__sw2transfer.nro": {
       "asset_name": "SW2Transfer__2.1.0__sw2transfer.nro",
@@ -814,7 +822,7 @@
       "source_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "created_at": "2026-12-10T01:21:30Z",
-      "download_count": 2
+      "download_count": 3
     },
     "ouncemtp__1.0.0__ouncemtp.nro": {
       "asset_name": "ouncemtp__1.0.0__ouncemtp.nro",
