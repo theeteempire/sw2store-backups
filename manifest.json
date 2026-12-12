@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T04:24:49Z",
+  "updated_at": "2026-12-12T19:59:37Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,11 +8,11 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1057735007,
+  "total_bytes": 1057826309,
   "cached_count": 68,
   "catalog_count": 85,
   "uploaded_now": [
-    "SW2Tide__0.7__sw2tide.nro"
+    "allnrostore__4.4.22__allnrostore.nro"
   ],
   "skipped_large": [
     {
@@ -171,7 +171,9 @@
       "size": 45079301
     }
   ],
-  "pruned": [],
+  "pruned": [
+    "allnrostore__3.0.4__allnrostore.nro"
+  ],
   "failures": [
     "uninstalled-ouncedash: HTTPError: HTTP Error 404: Not Found"
   ],
@@ -488,18 +490,6 @@
       "created_at": "2026-12-11T10:30:10Z",
       "download_count": 0
     },
-    "allnrostore__3.0.4__allnrostore.nro": {
-      "asset_name": "allnrostore__3.0.4__allnrostore.nro",
-      "name": "allnrostore",
-      "version": "3.0.4",
-      "sha256": "1fc6d065b450c299e47657e08a4151023b1d5d471cd01c8cec28efc9a3e927f0",
-      "size": 955161,
-      "published": 1796662675,
-      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v3.0.4/allnrostore.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__3.0.4__allnrostore.nro",
-      "created_at": "2026-12-08T02:25:48Z",
-      "download_count": 0
-    },
     "allnrostore__3.5__allnrostore.nro": {
       "asset_name": "allnrostore__3.5__allnrostore.nro",
       "name": "allnrostore",
@@ -511,6 +501,18 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__3.5__allnrostore.nro",
       "created_at": "2026-12-08T14:44:57Z",
       "download_count": 1
+    },
+    "allnrostore__4.4.22__allnrostore.nro": {
+      "asset_name": "allnrostore__4.4.22__allnrostore.nro",
+      "name": "allnrostore",
+      "version": "4.4.22",
+      "sha256": "17fc9705af12a886473bce4d70e962cca22883046b471f5421f35e18eab7ab7d",
+      "size": 1046463,
+      "published": 1797026506,
+      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v4.4.22/allnrostore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__4.4.22__allnrostore.nro",
+      "created_at": "2026-12-12T19:59:25Z",
+      "download_count": 0
     },
     "blacklist-tool-switch2__1.1.0__blacklist-tool-switch2.nro": {
       "asset_name": "blacklist-tool-switch2__1.1.0__blacklist-tool-switch2.nro",
