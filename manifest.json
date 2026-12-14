@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T01:13:40Z",
+  "updated_at": "2026-12-14T15:59:36Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,17 +8,13 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1460178964,
-  "cached_count": 107,
+  "total_bytes": 1487445651,
+  "cached_count": 108,
   "catalog_count": 114,
   "uploaded_now": [
-    "allnrostore__4.4.37__allnrostore.nro",
-    "brewstore__1.6.0__brewstore.nro",
-    "iz2s-cheese__0.9.6__iz2s-cheese.nro",
-    "uninstalled-melonds-nx2__3.0__melonDS-NX2.nro",
-    "SW2Tide__0.81__sw2tide.nro",
-    "kanso__0.2.9__kanso.nro",
-    "nx2-ps5-save-sync__0.10.1__ps5savesync.nro"
+    "allnrostore__4.4.40__allnrostore.nro",
+    "LunaNX__4.3.0__LunaNX-Switch2.nro",
+    "kanso__0.2.11__kanso.nro"
   ],
   "skipped_large": [
     {
@@ -123,8 +119,8 @@
     },
     {
       "name": "NxNow",
-      "version": "0.2.9",
-      "size": 37537439
+      "version": "0.2.10",
+      "size": 37574303
     },
     {
       "name": "punktfunk",
@@ -188,9 +184,8 @@
     }
   ],
   "pruned": [
-    "allnrostore__3.5__allnrostore.nro",
-    "brewstore__1.5.0__brewstore.nro",
-    "uninstalled-melonds-nx2__1.2__melonDS-NX2.nro"
+    "allnrostore__4.4.22__allnrostore.nro",
+    "kanso__0.2.5__kanso.nro"
   ],
   "failures": [],
   "nros": {
@@ -396,6 +391,18 @@
       "source_url": "https://github.com/kazar-root/LunaNX/releases/download/v4.2.0/LunaNX-Switch2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/LunaNX__4.2.0__LunaNX-Switch2.nro",
       "created_at": "2026-12-13T08:49:21Z",
+      "download_count": 0
+    },
+    "LunaNX__4.3.0__LunaNX-Switch2.nro": {
+      "asset_name": "LunaNX__4.3.0__LunaNX-Switch2.nro",
+      "name": "LunaNX",
+      "version": "4.3.0",
+      "sha256": "d1630ab0a5d199f8c9353b41e4ceef956acb7ae09099155dc6c9aeed4a20a4a4",
+      "size": 27250303,
+      "published": 1797235527,
+      "source_url": "https://github.com/kazar-root/LunaNX/releases/download/v4.3.0/LunaNX-Switch2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/LunaNX__4.3.0__LunaNX-Switch2.nro",
+      "created_at": "2026-12-14T15:59:27Z",
       "download_count": 0
     },
     "MilkyTrackerNX2__1.0.0__MilkyTrackerNX2.nro": {
@@ -710,18 +717,6 @@
       "created_at": "2026-12-11T10:30:10Z",
       "download_count": 0
     },
-    "allnrostore__4.4.22__allnrostore.nro": {
-      "asset_name": "allnrostore__4.4.22__allnrostore.nro",
-      "name": "allnrostore",
-      "version": "4.4.22",
-      "sha256": "17fc9705af12a886473bce4d70e962cca22883046b471f5421f35e18eab7ab7d",
-      "size": 1046463,
-      "published": 1797026506,
-      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v4.4.22/allnrostore.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__4.4.22__allnrostore.nro",
-      "created_at": "2026-12-12T19:59:25Z",
-      "download_count": 0
-    },
     "allnrostore__4.4.37__allnrostore.nro": {
       "asset_name": "allnrostore__4.4.37__allnrostore.nro",
       "name": "allnrostore",
@@ -732,6 +727,18 @@
       "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v4.4.37/allnrostore.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__4.4.37__allnrostore.nro",
       "created_at": "2026-12-14T01:13:12Z",
+      "download_count": 0
+    },
+    "allnrostore__4.4.40__allnrostore.nro": {
+      "asset_name": "allnrostore__4.4.40__allnrostore.nro",
+      "name": "allnrostore",
+      "version": "4.4.40",
+      "sha256": "dc0ba5ba373590a0378032146d6dd82e9bd8f411f11e1d579ac67945057fef6f",
+      "size": 1062847,
+      "published": 1797212610,
+      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v4.4.40/allnrostore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__4.4.40__allnrostore.nro",
+      "created_at": "2026-12-14T15:59:21Z",
       "download_count": 0
     },
     "aw-nx__0.3.3__aw-nx.nro": {
@@ -1034,16 +1041,16 @@
       "created_at": "2026-12-13T08:49:05Z",
       "download_count": 0
     },
-    "kanso__0.2.5__kanso.nro": {
-      "asset_name": "kanso__0.2.5__kanso.nro",
+    "kanso__0.2.11__kanso.nro": {
+      "asset_name": "kanso__0.2.11__kanso.nro",
       "name": "kanso",
-      "version": "0.2.5",
-      "sha256": "9d0a1735fc375e31d9be05aba8b0c67042a239046e17dde39efc41ceee0b4040",
+      "version": "0.2.11",
+      "sha256": "73c16e688e30612d5c191d832772758048a2768242cb9971f930e8bf37d239ee",
       "size": 18450717,
-      "published": 1797130200,
-      "source_url": "https://github.com/v0lumehi/kanso/releases/download/v0.2.5/kanso.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kanso__0.2.5__kanso.nro",
-      "created_at": "2026-12-13T08:49:45Z",
+      "published": 1797205817,
+      "source_url": "https://github.com/v0lumehi/kanso/releases/download/v0.2.11/kanso.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kanso__0.2.11__kanso.nro",
+      "created_at": "2026-12-14T15:59:32Z",
       "download_count": 0
     },
     "kanso__0.2.9__kanso.nro": {
