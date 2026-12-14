@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T08:49:56Z",
+  "updated_at": "2026-12-14T01:13:40Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,46 +8,17 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1422734222,
-  "cached_count": 103,
+  "total_bytes": 1460178964,
+  "cached_count": 107,
   "catalog_count": 114,
   "uploaded_now": [
-    "hbmenu-grid__1.0.1__hbmenu.nro",
-    "JKSV-NS2__1.0.2__JKSV-NS2-1.0.2.nro",
-    "KaiCheat__0.6.1__kaicheat-manager.nro",
-    "kaihen-updater__1.0.0__kaihen-updater.nro",
-    "kaiupdater__0.1.0__kaiupdater.nro",
-    "pokopia-save-editor__0.9.0__PokoEdit.nro",
-    "SaveTinker__0.2.1__SaveTinker-switch2.nro",
-    "SnaccMart__client-v0.2__homebrew-store.nro",
-    "VersionForge__2.3.0__VersionForge.nro",
-    "uninstalled-melonds-nx2__2.0__melonDS-NX2.nro",
-    "kaicanvas__1.1.0__KaiCanvas.nro",
-    "Chiral-FTP__1.3__chiral-ftp-switch2.nro",
-    "localsend-nx__0.1.0__localsend-switch2.nro",
-    "LunaNX__4.2.0__LunaNX-Switch2.nro",
-    "Moonlight-Switch__1.5.0__Moonlight-Switch.nro",
-    "NS2MCP__0.4.0__ns2mcp.nro",
-    "s2xfer__1.0__s2xfer.nro",
-    "sshd-switch2__1.0.0__sshd.nro",
-    "tsuki__1.1.0__tsuki.nro",
-    "aw-nx__0.3.3__aw-nx.nro",
-    "ounce-dash__1.0.0__ounce-dash.nro",
-    "SMO-Downgrader-NS2__V2.0.1__smo-downgrader-ns2.nro",
-    "UprisingRecompiled__0.4.1__uprising_nx.nro",
-    "CivSwitchChat__1.0.0__CivSwitchChat.nro",
-    "Greeny__1.0.5__greeny.nro",
-    "hozon-switch2__0.2.4__hozon.nro",
-    "kaihen-memkeeper__0.0.1__memkeeper-test.nro",
-    "kaijisho__1.1.0__KaiJisho.nro",
-    "kanso__0.2.5__kanso.nro",
-    "nx2-layered__0.3.3__nx2-layered-options.nro",
-    "nx2-ps5-save-sync__0.9.1__ps5savesync.nro",
-    "ounce-mtp__0.0.4__ounce-mtp.nro",
-    "OunceCake-kaiHEN-full__0.2.8__ouncecake-card.nro",
-    "OunceCord__0.2-beta__OunceCord.nro",
-    "plume-usb__0.1.7__plume-usb-0.1.7.nro",
-    "Ubuntu-Ounce__0.1.0__ubuntu-ounce-probe.nro"
+    "allnrostore__4.4.37__allnrostore.nro",
+    "brewstore__1.6.0__brewstore.nro",
+    "iz2s-cheese__0.9.6__iz2s-cheese.nro",
+    "uninstalled-melonds-nx2__3.0__melonDS-NX2.nro",
+    "SW2Tide__0.81__sw2tide.nro",
+    "kanso__0.2.9__kanso.nro",
+    "nx2-ps5-save-sync__0.10.1__ps5savesync.nro"
   ],
   "skipped_large": [
     {
@@ -192,8 +163,8 @@
     },
     {
       "name": "nx2-brerun",
-      "version": "0.99",
-      "size": 49258412
+      "version": "1.0.1",
+      "size": 49405868
     },
     {
       "name": "openrct2",
@@ -217,7 +188,9 @@
     }
   ],
   "pruned": [
-    "uninstalled-melonds-nx2__1.1__melonDS-NX2.nro"
+    "allnrostore__3.5__allnrostore.nro",
+    "brewstore__1.5.0__brewstore.nro",
+    "uninstalled-melonds-nx2__1.2__melonDS-NX2.nro"
   ],
   "failures": [],
   "nros": {
@@ -557,6 +530,18 @@
       "created_at": "2026-12-12T04:24:44Z",
       "download_count": 0
     },
+    "SW2Tide__0.81__sw2tide.nro": {
+      "asset_name": "SW2Tide__0.81__sw2tide.nro",
+      "name": "SW2Tide",
+      "version": "0.81",
+      "sha256": "4801c50a21da6891343f7756f8074bdea56410f7c3bc770777825dc49ec9bab0",
+      "size": 15378465,
+      "published": 1797187939,
+      "source_url": "https://github.com/Rodpad/SW2Tide/releases/download/v0.81/sw2tide.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SW2Tide__0.81__sw2tide.nro",
+      "created_at": "2026-12-14T01:13:25Z",
+      "download_count": 0
+    },
     "SW2Transfer__2.1.0__sw2transfer.nro": {
       "asset_name": "SW2Transfer__2.1.0__sw2transfer.nro",
       "name": "SW2Transfer",
@@ -725,18 +710,6 @@
       "created_at": "2026-12-11T10:30:10Z",
       "download_count": 0
     },
-    "allnrostore__3.5__allnrostore.nro": {
-      "asset_name": "allnrostore__3.5__allnrostore.nro",
-      "name": "allnrostore",
-      "version": "3.5",
-      "sha256": "f2b7d4d57d548788c8d9386d25a49315dbc47f4e47913f1d279a4f895f14a706",
-      "size": 1038271,
-      "published": 1796688132,
-      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v3.5/allnrostore.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__3.5__allnrostore.nro",
-      "created_at": "2026-12-08T14:44:57Z",
-      "download_count": 1
-    },
     "allnrostore__4.4.22__allnrostore.nro": {
       "asset_name": "allnrostore__4.4.22__allnrostore.nro",
       "name": "allnrostore",
@@ -747,6 +720,18 @@
       "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v4.4.22/allnrostore.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__4.4.22__allnrostore.nro",
       "created_at": "2026-12-12T19:59:25Z",
+      "download_count": 0
+    },
+    "allnrostore__4.4.37__allnrostore.nro": {
+      "asset_name": "allnrostore__4.4.37__allnrostore.nro",
+      "name": "allnrostore",
+      "version": "4.4.37",
+      "sha256": "5ffd5784eb72a1fbbdca9e69d1d7fcc392acc3bb10f08db90e281b0bbdb82096",
+      "size": 1062847,
+      "published": 1797159324,
+      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v4.4.37/allnrostore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__4.4.37__allnrostore.nro",
+      "created_at": "2026-12-14T01:13:12Z",
       "download_count": 0
     },
     "aw-nx__0.3.3__aw-nx.nro": {
@@ -773,18 +758,6 @@
       "created_at": "2026-12-03T18:21:02Z",
       "download_count": 2
     },
-    "brewstore__1.5.0__brewstore.nro": {
-      "asset_name": "brewstore__1.5.0__brewstore.nro",
-      "name": "brewstore",
-      "version": "1.5.0",
-      "sha256": "4d5806db8f052c04b5bd7af5af497aceaaf0450b3e642522f3c16c9fc550cb5c",
-      "size": 1037350,
-      "published": 1796684700,
-      "source_url": "https://github.com/HerXayah/brewstore/releases/download/1.5.0/brewstore.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.5.0__brewstore.nro",
-      "created_at": "2026-12-08T14:44:59Z",
-      "download_count": 0
-    },
     "brewstore__1.5.2__brewstore.nro": {
       "asset_name": "brewstore__1.5.2__brewstore.nro",
       "name": "brewstore",
@@ -796,6 +769,18 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.5.2__brewstore.nro",
       "created_at": "2026-12-09T01:22:45Z",
       "download_count": 1
+    },
+    "brewstore__1.6.0__brewstore.nro": {
+      "asset_name": "brewstore__1.6.0__brewstore.nro",
+      "name": "brewstore",
+      "version": "1.6.0",
+      "sha256": "b0563561489e58669e8d05ea2af28428f6c2700942975735ee87f3870acf0bea",
+      "size": 1045542,
+      "published": 1797170234,
+      "source_url": "https://github.com/HerXayah/brewstore/releases/download/1.6.0/brewstore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.6.0__brewstore.nro",
+      "created_at": "2026-12-14T01:13:13Z",
+      "download_count": 0
     },
     "dekopon-v0.9.1__0.9.1__dekopon.nro": {
       "asset_name": "dekopon-v0.9.1__0.9.1__dekopon.nro",
@@ -904,6 +889,18 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/iz2s-cheese__0.9.0__iz2s-cheese.nro",
       "created_at": "2026-12-03T18:21:09Z",
       "download_count": 2
+    },
+    "iz2s-cheese__0.9.6__iz2s-cheese.nro": {
+      "asset_name": "iz2s-cheese__0.9.6__iz2s-cheese.nro",
+      "name": "iz2s-cheese",
+      "version": "0.9.6",
+      "sha256": "d609a6802161d01a6bcfcb1c7bbf0f984e2aa8a84ac5d45f8dab13c8b441f5e3",
+      "size": 2142979,
+      "published": 1797161555,
+      "source_url": "https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.6/iz2s-cheese.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/iz2s-cheese__0.9.6__iz2s-cheese.nro",
+      "created_at": "2026-12-14T01:13:15Z",
+      "download_count": 0
     },
     "kaicanvas__1.1.0__KaiCanvas.nro": {
       "asset_name": "kaicanvas__1.1.0__KaiCanvas.nro",
@@ -1049,6 +1046,18 @@
       "created_at": "2026-12-13T08:49:45Z",
       "download_count": 0
     },
+    "kanso__0.2.9__kanso.nro": {
+      "asset_name": "kanso__0.2.9__kanso.nro",
+      "name": "kanso",
+      "version": "0.2.9",
+      "sha256": "4f75b386ef823ccaa53c6746c6f1f0493cdec4dd82fead0e9b0c37ca363d2240",
+      "size": 18450717,
+      "published": 1797171898,
+      "source_url": "https://github.com/v0lumehi/kanso/releases/download/v0.2.9/kanso.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kanso__0.2.9__kanso.nro",
+      "created_at": "2026-12-14T01:13:33Z",
+      "download_count": 0
+    },
     "local-update-tool__1.1.0__local-update-tool.nro": {
       "asset_name": "local-update-tool__1.1.0__local-update-tool.nro",
       "name": "local-update-tool",
@@ -1179,7 +1188,7 @@
       "source_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "created_at": "2026-12-10T01:21:30Z",
-      "download_count": 3
+      "download_count": 4
     },
     "nx2-layered__0.3.3__nx2-layered-options.nro": {
       "asset_name": "nx2-layered__0.3.3__nx2-layered-options.nro",
@@ -1191,6 +1200,18 @@
       "source_url": "https://github.com/Olmectron/nx2-layered/releases/download/v0.3.3/nx2-layered-options.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-layered__0.3.3__nx2-layered-options.nro",
       "created_at": "2026-12-13T08:49:46Z",
+      "download_count": 0
+    },
+    "nx2-ps5-save-sync__0.10.1__ps5savesync.nro": {
+      "asset_name": "nx2-ps5-save-sync__0.10.1__ps5savesync.nro",
+      "name": "nx2-ps5-save-sync",
+      "version": "0.10.1",
+      "sha256": "2ae65f3d2b5cfd434950d8488a708f691b245ac3448d9a3f549eabc5f633116c",
+      "size": 1140805,
+      "published": 1797164273,
+      "source_url": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/download/v0.10.1/ps5savesync.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-ps5-save-sync__0.10.1__ps5savesync.nro",
+      "created_at": "2026-12-14T01:13:35Z",
       "download_count": 0
     },
     "nx2-ps5-save-sync__0.9.1__ps5savesync.nro": {
@@ -1421,18 +1442,6 @@
       "created_at": "2026-12-03T18:22:25Z",
       "download_count": 2
     },
-    "uninstalled-melonds-nx2__1.2__melonDS-NX2.nro": {
-      "asset_name": "uninstalled-melonds-nx2__1.2__melonDS-NX2.nro",
-      "name": "uninstalled-melonds-nx2",
-      "version": "1.2",
-      "sha256": "946e8b13bc836229c53102037745234832c676c1c2b4ae31a519b0a30fe2e6f8",
-      "size": 21231142,
-      "published": 1796742652,
-      "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.2/melonDS-NX2.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__1.2__melonDS-NX2.nro",
-      "created_at": "2026-12-09T01:22:49Z",
-      "download_count": 1
-    },
     "uninstalled-melonds-nx2__2.0__melonDS-NX2.nro": {
       "asset_name": "uninstalled-melonds-nx2__2.0__melonDS-NX2.nro",
       "name": "uninstalled-melonds-nx2",
@@ -1443,6 +1452,18 @@
       "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v2.0/melonDS-NX2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__2.0__melonDS-NX2.nro",
       "created_at": "2026-12-13T08:49:14Z",
+      "download_count": 0
+    },
+    "uninstalled-melonds-nx2__3.0__melonDS-NX2.nro": {
+      "asset_name": "uninstalled-melonds-nx2__3.0__melonDS-NX2.nro",
+      "name": "uninstalled-melonds-nx2",
+      "version": "3.0",
+      "sha256": "7aa04f5fcd3e47bf7ed9c4091f3ed27fe46402b8ba42104cdc51b1ad94330d62",
+      "size": 21530150,
+      "published": 1797186256,
+      "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v3.0/melonDS-NX2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__3.0__melonDS-NX2.nro",
+      "created_at": "2026-12-14T01:13:21Z",
       "download_count": 0
     },
     "uninstalled-mzmnx__nx-v1.4__mzmnx.nro": {
