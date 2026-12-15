@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T15:59:36Z",
+  "updated_at": "2026-12-15T12:54:57Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,13 +8,13 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1487445651,
-  "cached_count": 108,
-  "catalog_count": 114,
+  "total_bytes": 1490062361,
+  "cached_count": 109,
+  "catalog_count": 115,
   "uploaded_now": [
-    "allnrostore__4.4.40__allnrostore.nro",
-    "LunaNX__4.3.0__LunaNX-Switch2.nro",
-    "kanso__0.2.11__kanso.nro"
+    "allnrostore__4.4.51__allnrostore.nro",
+    "seedswap__1.10.1__seedswap.nro",
+    "akira__1.0.9__akira.nro"
   ],
   "skipped_large": [
     {
@@ -119,8 +119,8 @@
     },
     {
       "name": "NxNow",
-      "version": "0.2.10",
-      "size": 37574303
+      "version": "0.3.1",
+      "size": 37607071
     },
     {
       "name": "punktfunk",
@@ -184,8 +184,8 @@
     }
   ],
   "pruned": [
-    "allnrostore__4.4.22__allnrostore.nro",
-    "kanso__0.2.5__kanso.nro"
+    "akira__1.0.5__akira.nro",
+    "allnrostore__4.4.37__allnrostore.nro"
   ],
   "failures": [],
   "nros": {
@@ -693,18 +693,6 @@
       "created_at": "2026-12-03T18:22:28Z",
       "download_count": 2
     },
-    "akira__1.0.5__akira.nro": {
-      "asset_name": "akira__1.0.5__akira.nro",
-      "name": "akira",
-      "version": "1.0.5",
-      "sha256": "3f7f27ffc6e86bda0fb11e8579710f1bbf016e8198681904d832794778a7625c",
-      "size": 23195068,
-      "published": 0,
-      "source_url": "https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.5/akira.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/akira__1.0.5__akira.nro",
-      "created_at": "2026-12-03T18:21:55Z",
-      "download_count": 1
-    },
     "akira__1.0.8__akira.nro": {
       "asset_name": "akira__1.0.8__akira.nro",
       "name": "akira",
@@ -717,16 +705,16 @@
       "created_at": "2026-12-11T10:30:10Z",
       "download_count": 0
     },
-    "allnrostore__4.4.37__allnrostore.nro": {
-      "asset_name": "allnrostore__4.4.37__allnrostore.nro",
-      "name": "allnrostore",
-      "version": "4.4.37",
-      "sha256": "5ffd5784eb72a1fbbdca9e69d1d7fcc392acc3bb10f08db90e281b0bbdb82096",
-      "size": 1062847,
-      "published": 1797159324,
-      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v4.4.37/allnrostore.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__4.4.37__allnrostore.nro",
-      "created_at": "2026-12-14T01:13:12Z",
+    "akira__1.0.9__akira.nro": {
+      "asset_name": "akira__1.0.9__akira.nro",
+      "name": "akira",
+      "version": "1.0.9",
+      "sha256": "0072adb5060f145304b8aa74123a09447e36f07e57cdfb0ed7ccdfde7beb1f27",
+      "size": 23479012,
+      "published": 1797246961,
+      "source_url": "https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.9/akira.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/akira__1.0.9__akira.nro",
+      "created_at": "2026-12-15T12:54:47Z",
       "download_count": 0
     },
     "allnrostore__4.4.40__allnrostore.nro": {
@@ -739,6 +727,18 @@
       "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v4.4.40/allnrostore.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__4.4.40__allnrostore.nro",
       "created_at": "2026-12-14T15:59:21Z",
+      "download_count": 0
+    },
+    "allnrostore__4.4.51__allnrostore.nro": {
+      "asset_name": "allnrostore__4.4.51__allnrostore.nro",
+      "name": "allnrostore",
+      "version": "4.4.51",
+      "sha256": "bc432f7318f9e0890e4bb78dd86e687ec857aaa2e2988d9a2c4944c8fbd75748",
+      "size": 1062847,
+      "published": 1797291018,
+      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v4.4.51/allnrostore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__4.4.51__allnrostore.nro",
+      "created_at": "2026-12-15T12:54:40Z",
       "download_count": 0
     },
     "aw-nx__0.3.3__aw-nx.nro": {
@@ -1303,6 +1303,18 @@
       "source_url": "https://github.com/imsynapse/s2xfer/releases/download/v1.0/s2xfer.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/s2xfer__1.0__s2xfer.nro",
       "created_at": "2026-12-13T08:49:26Z",
+      "download_count": 0
+    },
+    "seedswap__1.10.1__seedswap.nro": {
+      "asset_name": "seedswap__1.10.1__seedswap.nro",
+      "name": "seedswap",
+      "version": "1.10.1",
+      "sha256": "cc253cf5bd20d37ee75157e75819b25cd416be7a2284e3ee04f13c1200eba201",
+      "size": 2332766,
+      "published": 0,
+      "source_url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.10.1/seedswap.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/seedswap__1.10.1__seedswap.nro",
+      "created_at": "2026-12-15T12:54:42Z",
       "download_count": 0
     },
     "sshd-switch2__1.0.0__sshd.nro": {
