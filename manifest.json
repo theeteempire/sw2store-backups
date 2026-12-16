@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T06:43:56Z",
+  "updated_at": "2026-12-16T18:12:16Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,20 +8,13 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1571694177,
+  "total_bytes": 1572182877,
   "cached_count": 117,
   "catalog_count": 123,
   "uploaded_now": [
-    "brewstore__1.6.2__brewstore.nro",
-    "force-internal-speakers__v1.0.0-ounce__switch_internal_speakers_nro.nro",
-    "SaveTinker__0.4.0__SaveTinker-switch2.nro",
-    "LunaNX__5.0.0__LunaNX-Switch2.nro",
-    "donkey-kong-country-2-and-3__0.0.5.1__dkc2-ounce.nro",
-    "donkey-kong-country-3__0.0.5.1__dkc3-ounce.nro",
-    "KaiKart-0.4.1__0.5.2__KaiKart-0.5.2.nro",
-    "metroid-zero-mission-nx__nx-v1.4__mzmnx.nro",
-    "ouncedonut-and-bad-apple__v1.0__Donut.nro",
-    "OunceCake-kaiHEN-full__0.2.17__ouncecake-card.nro"
+    "SW2Transfer__2.2.2__sw2transfer.nro",
+    "KaiKart-0.4.1__0.5.3__KaiKart-0.5.3.nro",
+    "kanso__0.2.30__kanso.nro"
   ],
   "skipped_large": [
     {
@@ -206,8 +199,9 @@
     }
   ],
   "pruned": [
-    "brewstore__1.5.2__brewstore.nro",
-    "LunaNX__4.2.0__LunaNX-Switch2.nro"
+    "KaiKart-0.4.1__0.5.0__KaiKart-0.5.0.nro",
+    "kanso__0.2.9__kanso.nro",
+    "SW2Transfer__2.1.0__sw2transfer.nro"
   ],
   "failures": [],
   "nros": {
@@ -343,18 +337,6 @@
       "created_at": "2026-12-13T08:49:03Z",
       "download_count": 0
     },
-    "KaiKart-0.4.1__0.5.0__KaiKart-0.5.0.nro": {
-      "asset_name": "KaiKart-0.4.1__0.5.0__KaiKart-0.5.0.nro",
-      "name": "KaiKart-0.4.1",
-      "version": "0.5.0",
-      "sha256": "d4e605294be234463752cfb4b086ab7a789c72d943ffdb1fe0d49ff1462ab79c",
-      "size": 2349978,
-      "published": 0,
-      "source_url": "https://github.com/6rimson/KaiKart/releases/download/v0.5.0/KaiKart-0.5.0.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiKart-0.4.1__0.5.0__KaiKart-0.5.0.nro",
-      "created_at": "2026-12-03T18:22:17Z",
-      "download_count": 2
-    },
     "KaiKart-0.4.1__0.5.2__KaiKart-0.5.2.nro": {
       "asset_name": "KaiKart-0.4.1__0.5.2__KaiKart-0.5.2.nro",
       "name": "KaiKart-0.4.1",
@@ -365,6 +347,18 @@
       "source_url": "https://github.com/6rimson/KaiKart/releases/download/v0.5.2/KaiKart-0.5.2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiKart-0.4.1__0.5.2__KaiKart-0.5.2.nro",
       "created_at": "2026-12-16T06:43:46Z",
+      "download_count": 0
+    },
+    "KaiKart-0.4.1__0.5.3__KaiKart-0.5.3.nro": {
+      "asset_name": "KaiKart-0.4.1__0.5.3__KaiKart-0.5.3.nro",
+      "name": "KaiKart-0.4.1",
+      "version": "0.5.3",
+      "sha256": "59b1b557a73399adb203c840fe1153f1d0fdb393a68e9b6b73a5f4f532a3dc1b",
+      "size": 2349978,
+      "published": 1797399510,
+      "source_url": "https://github.com/6rimson/KaiKart/releases/download/v0.5.3/KaiKart-0.5.3.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiKart-0.4.1__0.5.3__KaiKart-0.5.3.nro",
+      "created_at": "2026-12-16T18:12:02Z",
       "download_count": 0
     },
     "KaiPlayer__1.8.0__KaiPlayer.nro": {
@@ -595,18 +589,6 @@
       "created_at": "2026-12-14T01:13:25Z",
       "download_count": 0
     },
-    "SW2Transfer__2.1.0__sw2transfer.nro": {
-      "asset_name": "SW2Transfer__2.1.0__sw2transfer.nro",
-      "name": "SW2Transfer",
-      "version": "2.1.0",
-      "sha256": "6951899afb369ad55a8bdd0bb5f305a3a1435cf3ecc05b9033e45f0b6acb53ae",
-      "size": 21884793,
-      "published": 1796897114,
-      "source_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.1.0/sw2transfer.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SW2Transfer__2.1.0__sw2transfer.nro",
-      "created_at": "2026-12-10T20:02:34Z",
-      "download_count": 0
-    },
     "SW2Transfer__2.2.1__sw2transfer.nro": {
       "asset_name": "SW2Transfer__2.2.1__sw2transfer.nro",
       "name": "SW2Transfer",
@@ -617,6 +599,18 @@
       "source_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.1/sw2transfer.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SW2Transfer__2.2.1__sw2transfer.nro",
       "created_at": "2026-12-11T10:30:04Z",
+      "download_count": 0
+    },
+    "SW2Transfer__2.2.2__sw2transfer.nro": {
+      "asset_name": "SW2Transfer__2.2.2__sw2transfer.nro",
+      "name": "SW2Transfer",
+      "version": "2.2.2",
+      "sha256": "970a3f876fc17b45c1164e82679a635225f2fc49ded02c2fa967c531de51d1c8",
+      "size": 22361205,
+      "published": 1797417815,
+      "source_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/sw2transfer.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SW2Transfer__2.2.2__sw2transfer.nro",
+      "created_at": "2026-12-16T18:11:42Z",
       "download_count": 0
     },
     "SaveTinker__0.2.1__SaveTinker-switch2.nro": {
@@ -1147,16 +1141,16 @@
       "created_at": "2026-12-14T15:59:32Z",
       "download_count": 0
     },
-    "kanso__0.2.9__kanso.nro": {
-      "asset_name": "kanso__0.2.9__kanso.nro",
+    "kanso__0.2.30__kanso.nro": {
+      "asset_name": "kanso__0.2.30__kanso.nro",
       "name": "kanso",
-      "version": "0.2.9",
-      "sha256": "4f75b386ef823ccaa53c6746c6f1f0493cdec4dd82fead0e9b0c37ca363d2240",
-      "size": 18450717,
-      "published": 1797171898,
-      "source_url": "https://github.com/v0lumehi/kanso/releases/download/v0.2.9/kanso.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kanso__0.2.9__kanso.nro",
-      "created_at": "2026-12-14T01:13:33Z",
+      "version": "0.2.30",
+      "sha256": "6ef27e98e92c74a8d7037461b7426213696841624ef0e486619bdcfbd0057c69",
+      "size": 18463005,
+      "published": 1797419519,
+      "source_url": "https://github.com/v0lumehi/kanso/releases/download/v0.2.30/kanso.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kanso__0.2.30__kanso.nro",
+      "created_at": "2026-12-16T18:12:08Z",
       "download_count": 0
     },
     "local-update-tool__1.1.0__local-update-tool.nro": {
