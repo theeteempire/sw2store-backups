@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T00:27:59Z",
+  "updated_at": "2026-12-17T07:31:11Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,10 +8,13 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1572182877,
+  "total_bytes": 1572506461,
   "cached_count": 117,
   "catalog_count": 123,
-  "uploaded_now": [],
+  "uploaded_now": [
+    "SaveTinker__0.5.0__SaveTinker-switch2.nro",
+    "kanso__0.2.31__kanso.nro"
+  ],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -194,7 +197,10 @@
       "size": 45079301
     }
   ],
-  "pruned": [],
+  "pruned": [
+    "kanso__0.2.11__kanso.nro",
+    "SaveTinker__0.2.1__SaveTinker-switch2.nro"
+  ],
   "failures": [],
   "nros": {
     "BeatsaberNS2__0.3.0__BeatsaberNS2.nro": {
@@ -605,18 +611,6 @@
       "created_at": "2026-12-16T18:11:42Z",
       "download_count": 0
     },
-    "SaveTinker__0.2.1__SaveTinker-switch2.nro": {
-      "asset_name": "SaveTinker__0.2.1__SaveTinker-switch2.nro",
-      "name": "SaveTinker",
-      "version": "0.2.1",
-      "sha256": "39eb817daf5dc107b9a844c4c053e04ee788f63f176ecd247d846440740c5368",
-      "size": 21194949,
-      "published": 1796428800,
-      "source_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.2.1/SaveTinker-switch2.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SaveTinker__0.2.1__SaveTinker-switch2.nro",
-      "created_at": "2026-12-13T08:49:09Z",
-      "download_count": 0
-    },
     "SaveTinker__0.4.0__SaveTinker-switch2.nro": {
       "asset_name": "SaveTinker__0.4.0__SaveTinker-switch2.nro",
       "name": "SaveTinker",
@@ -627,6 +621,18 @@
       "source_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.4.0/SaveTinker-switch2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SaveTinker__0.4.0__SaveTinker-switch2.nro",
       "created_at": "2026-12-16T06:43:29Z",
+      "download_count": 0
+    },
+    "SaveTinker__0.5.0__SaveTinker-switch2.nro": {
+      "asset_name": "SaveTinker__0.5.0__SaveTinker-switch2.nro",
+      "name": "SaveTinker",
+      "version": "0.5.0",
+      "sha256": "7c4104c3017ff17c7a747ca93fd5772d05063cef25f7ccf2ccbe0f68eac54f9c",
+      "size": 21498053,
+      "published": 1797461539,
+      "source_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.5.0/SaveTinker-switch2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SaveTinker__0.5.0__SaveTinker-switch2.nro",
+      "created_at": "2026-12-17T07:31:00Z",
       "download_count": 0
     },
     "SnaccMart__client-v0.2__homebrew-store.nro": {
@@ -1121,18 +1127,6 @@
       "created_at": "2026-12-13T08:49:05Z",
       "download_count": 0
     },
-    "kanso__0.2.11__kanso.nro": {
-      "asset_name": "kanso__0.2.11__kanso.nro",
-      "name": "kanso",
-      "version": "0.2.11",
-      "sha256": "73c16e688e30612d5c191d832772758048a2768242cb9971f930e8bf37d239ee",
-      "size": 18450717,
-      "published": 1797205817,
-      "source_url": "https://github.com/v0lumehi/kanso/releases/download/v0.2.11/kanso.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kanso__0.2.11__kanso.nro",
-      "created_at": "2026-12-14T15:59:32Z",
-      "download_count": 0
-    },
     "kanso__0.2.30__kanso.nro": {
       "asset_name": "kanso__0.2.30__kanso.nro",
       "name": "kanso",
@@ -1143,6 +1137,18 @@
       "source_url": "https://github.com/v0lumehi/kanso/releases/download/v0.2.30/kanso.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kanso__0.2.30__kanso.nro",
       "created_at": "2026-12-16T18:12:08Z",
+      "download_count": 0
+    },
+    "kanso__0.2.31__kanso.nro": {
+      "asset_name": "kanso__0.2.31__kanso.nro",
+      "name": "kanso",
+      "version": "0.2.31",
+      "sha256": "d6fbe84b7493784955f5d4b1508d582322900bb99341342440387aea4fe8fdfe",
+      "size": 18471197,
+      "published": 1797459110,
+      "source_url": "https://github.com/v0lumehi/kanso/releases/download/v0.2.31/kanso.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kanso__0.2.31__kanso.nro",
+      "created_at": "2026-12-17T07:31:07Z",
       "download_count": 0
     },
     "local-update-tool__1.1.0__local-update-tool.nro": {
