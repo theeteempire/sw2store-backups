@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T18:12:16Z",
+  "updated_at": "2026-12-17T00:27:59Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -11,11 +11,7 @@
   "total_bytes": 1572182877,
   "cached_count": 117,
   "catalog_count": 123,
-  "uploaded_now": [
-    "SW2Transfer__2.2.2__sw2transfer.nro",
-    "KaiKart-0.4.1__0.5.3__KaiKart-0.5.3.nro",
-    "kanso__0.2.30__kanso.nro"
-  ],
+  "uploaded_now": [],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -198,11 +194,7 @@
       "size": 45079301
     }
   ],
-  "pruned": [
-    "KaiKart-0.4.1__0.5.0__KaiKart-0.5.0.nro",
-    "kanso__0.2.9__kanso.nro",
-    "SW2Transfer__2.1.0__sw2transfer.nro"
-  ],
+  "pruned": [],
   "failures": [],
   "nros": {
     "BeatsaberNS2__0.3.0__BeatsaberNS2.nro": {
