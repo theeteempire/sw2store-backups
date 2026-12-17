@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:31:11Z",
+  "updated_at": "2026-12-17T15:16:15Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,12 +8,11 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1572506461,
-  "cached_count": 117,
+  "total_bytes": 1572995877,
+  "cached_count": 118,
   "catalog_count": 123,
   "uploaded_now": [
-    "SaveTinker__0.5.0__SaveTinker-switch2.nro",
-    "kanso__0.2.31__kanso.nro"
+    "ouncemtp__1.1.0__ouncemtp.nro"
   ],
   "skipped_large": [
     {
@@ -197,10 +196,7 @@
       "size": 45079301
     }
   ],
-  "pruned": [
-    "kanso__0.2.11__kanso.nro",
-    "SaveTinker__0.2.1__SaveTinker-switch2.nro"
-  ],
+  "pruned": [],
   "failures": [],
   "nros": {
     "BeatsaberNS2__0.3.0__BeatsaberNS2.nro": {
@@ -1378,6 +1374,18 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/ouncemtp__1.0.0__ouncemtp.nro",
       "created_at": "2026-12-03T18:22:03Z",
       "download_count": 2
+    },
+    "ouncemtp__1.1.0__ouncemtp.nro": {
+      "asset_name": "ouncemtp__1.1.0__ouncemtp.nro",
+      "name": "ouncemtp",
+      "version": "1.1.0",
+      "sha256": "924301187a8a6adc129cc1401cc440077cd35d036453a418bc46639260c596d8",
+      "size": 489416,
+      "published": 1797507985,
+      "source_url": "https://github.com/venustrikes/ouncemtp/releases/download/v1.1.0/ouncemtp.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/ouncemtp__1.1.0__ouncemtp.nro",
+      "created_at": "2026-12-17T15:16:09Z",
+      "download_count": 0
     },
     "plume-usb__0.1.7__plume-usb-0.1.7.nro": {
       "asset_name": "plume-usb__0.1.7__plume-usb-0.1.7.nro",
