@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T23:45:23Z",
+  "updated_at": "2026-12-18T05:43:03Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,11 +8,14 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1573004069,
-  "cached_count": 118,
+  "total_bytes": 1611493837,
+  "cached_count": 121,
   "catalog_count": 123,
   "uploaded_now": [
-    "kanso__0.2.32__kanso.nro"
+    "SaveTinker__0.5.1__SaveTinker-switch2.nro",
+    "seedswap__1.11.0__seedswap.nro",
+    "UprisingRecompiled__0.4.2__uprising_nx.nro",
+    "Greeny__1.0.6__greeny.nro"
   ],
   "skipped_large": [
     {
@@ -87,8 +90,8 @@
     },
     {
       "name": "Vita3K-NX2",
-      "version": "1.5.1",
-      "size": 89173616
+      "version": "1.5.2",
+      "size": 90418688
     },
     {
       "name": "KaiTube-beta0.0.2",
@@ -197,7 +200,7 @@
     }
   ],
   "pruned": [
-    "kanso__0.2.30__kanso.nro"
+    "SaveTinker__0.4.0__SaveTinker-switch2.nro"
   ],
   "failures": [],
   "nros": {
@@ -283,6 +286,18 @@
       "source_url": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.5/greeny.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Greeny__1.0.5__greeny.nro",
       "created_at": "2026-12-13T08:49:39Z",
+      "download_count": 0
+    },
+    "Greeny__1.0.6__greeny.nro": {
+      "asset_name": "Greeny__1.0.6__greeny.nro",
+      "name": "Greeny",
+      "version": "1.0.6",
+      "sha256": "9437f1a0501b6a11f18d2acd15f40a4b7a62dc1b28dc7d1c0fa3ee9c803e6534",
+      "size": 11920845,
+      "published": 1797556377,
+      "source_url": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.6/greeny.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Greeny__1.0.6__greeny.nro",
+      "created_at": "2026-12-18T05:43:00Z",
       "download_count": 0
     },
     "InternalSpeaker__1.0.0-ounce__switch_internal_speakers_nro.nro": {
@@ -609,18 +624,6 @@
       "created_at": "2026-12-16T18:11:42Z",
       "download_count": 0
     },
-    "SaveTinker__0.4.0__SaveTinker-switch2.nro": {
-      "asset_name": "SaveTinker__0.4.0__SaveTinker-switch2.nro",
-      "name": "SaveTinker",
-      "version": "0.4.0",
-      "sha256": "47a0e818183278042ec6a59369d04819b7aaff0853a064bbe7c583a35d28adbb",
-      "size": 21432517,
-      "published": 1797385370,
-      "source_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.4.0/SaveTinker-switch2.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SaveTinker__0.4.0__SaveTinker-switch2.nro",
-      "created_at": "2026-12-16T06:43:29Z",
-      "download_count": 0
-    },
     "SaveTinker__0.5.0__SaveTinker-switch2.nro": {
       "asset_name": "SaveTinker__0.5.0__SaveTinker-switch2.nro",
       "name": "SaveTinker",
@@ -631,6 +634,18 @@
       "source_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.5.0/SaveTinker-switch2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SaveTinker__0.5.0__SaveTinker-switch2.nro",
       "created_at": "2026-12-17T07:31:00Z",
+      "download_count": 0
+    },
+    "SaveTinker__0.5.1__SaveTinker-switch2.nro": {
+      "asset_name": "SaveTinker__0.5.1__SaveTinker-switch2.nro",
+      "name": "SaveTinker",
+      "version": "0.5.1",
+      "sha256": "60eda7c382b824c30a47aba6d98b24b77ee17c32d538b9fd0847aee60ee8f1f3",
+      "size": 21584069,
+      "published": 1797561331,
+      "source_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.5.1/SaveTinker-switch2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SaveTinker__0.5.1__SaveTinker-switch2.nro",
+      "created_at": "2026-12-18T05:42:48Z",
       "download_count": 0
     },
     "SnaccMart__client-v0.2__homebrew-store.nro": {
@@ -715,6 +730,18 @@
       "source_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.1/uprising_nx.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/UprisingRecompiled__0.4.1__uprising_nx.nro",
       "created_at": "2026-12-13T08:49:36Z",
+      "download_count": 0
+    },
+    "UprisingRecompiled__0.4.2__uprising_nx.nro": {
+      "asset_name": "UprisingRecompiled__0.4.2__uprising_nx.nro",
+      "name": "UprisingRecompiled",
+      "version": "0.4.2",
+      "sha256": "1b52b20d83758ef7fc893814d68fcbc44ba232770bcbe012a2a03b9e4d9584c7",
+      "size": 23855229,
+      "published": 1797554919,
+      "source_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.2/uprising_nx.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/UprisingRecompiled__0.4.2__uprising_nx.nro",
+      "created_at": "2026-12-18T05:42:58Z",
       "download_count": 0
     },
     "VersionForge__2.3.0__VersionForge.nro": {
@@ -1435,6 +1462,18 @@
       "source_url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.10.1/seedswap.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/seedswap__1.10.1__seedswap.nro",
       "created_at": "2026-12-15T12:54:42Z",
+      "download_count": 0
+    },
+    "seedswap__1.11.0__seedswap.nro": {
+      "asset_name": "seedswap__1.11.0__seedswap.nro",
+      "name": "seedswap",
+      "version": "1.11.0",
+      "sha256": "d1cd411b98cfc1a1b38c7980687e3b38478a66a3d579b3830f7981dfb59c087e",
+      "size": 2562142,
+      "published": 1797559121,
+      "source_url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.11.0/seedswap.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/seedswap__1.11.0__seedswap.nro",
+      "created_at": "2026-12-18T05:42:50Z",
       "download_count": 0
     },
     "sshd-switch2__1.0.0__sshd.nro": {
