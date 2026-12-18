@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T05:43:03Z",
+  "updated_at": "2026-12-18T13:09:38Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -11,12 +11,7 @@
   "total_bytes": 1611493837,
   "cached_count": 121,
   "catalog_count": 123,
-  "uploaded_now": [
-    "SaveTinker__0.5.1__SaveTinker-switch2.nro",
-    "seedswap__1.11.0__seedswap.nro",
-    "UprisingRecompiled__0.4.2__uprising_nx.nro",
-    "Greeny__1.0.6__greeny.nro"
-  ],
+  "uploaded_now": [],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -199,9 +194,7 @@
       "size": 45079301
     }
   ],
-  "pruned": [
-    "SaveTinker__0.4.0__SaveTinker-switch2.nro"
-  ],
+  "pruned": [],
   "failures": [],
   "nros": {
     "BeatsaberNS2__0.3.0__BeatsaberNS2.nro": {
