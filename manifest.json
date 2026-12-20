@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T08:31:45Z",
+  "updated_at": "2026-12-20T15:23:07Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,10 +8,12 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1656418635,
-  "cached_count": 122,
-  "catalog_count": 123,
-  "uploaded_now": [],
+  "total_bytes": 1656953360,
+  "cached_count": 123,
+  "catalog_count": 124,
+  "uploaded_now": [
+    "blacklist-manager__1.0__blacklist-manager.nro"
+  ],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -831,6 +833,18 @@
       "source_url": "https://github.com/yassinsolim/aw-nx/releases/download/v0.3.3/aw-nx.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/aw-nx__0.3.3__aw-nx.nro",
       "created_at": "2026-12-13T08:49:30Z",
+      "download_count": 0
+    },
+    "blacklist-manager__1.0__blacklist-manager.nro": {
+      "asset_name": "blacklist-manager__1.0__blacklist-manager.nro",
+      "name": "blacklist-manager",
+      "version": "1.0",
+      "sha256": "4a95d5cbeb7feab0b3b7ba07915e80a968fe6b53d6ae5fbbff8858189650649d",
+      "size": 534725,
+      "published": 0,
+      "source_url": "https://github.com/WolfThatMoos/blacklist-tool/releases/download/v1.0/blacklist-manager.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/blacklist-manager__1.0__blacklist-manager.nro",
+      "created_at": "2026-12-20T15:22:59Z",
       "download_count": 0
     },
     "blacklist-tool-switch2__1.1.0__blacklist-tool-switch2.nro": {
