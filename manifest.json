@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:25:41Z",
+  "updated_at": "2026-12-20T02:05:16Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,10 +8,13 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1626782301,
-  "cached_count": 121,
+  "total_bytes": 1656418635,
+  "cached_count": 122,
   "catalog_count": 123,
-  "uploaded_now": [],
+  "uploaded_now": [
+    "LunaNX__5.0.1__LunaNX-Switch2.nro",
+    "OunceCord__0.2.1-beta__OunceCord.nro"
+  ],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -194,7 +197,9 @@
       "size": 45079301
     }
   ],
-  "pruned": [],
+  "pruned": [
+    "LunaNX__4.3.0__LunaNX-Switch2.nro"
+  ],
   "failures": [],
   "nros": {
     "BeatsaberNS2__0.3.0__BeatsaberNS2.nro": {
@@ -413,18 +418,6 @@
       "created_at": "2026-12-03T18:21:50Z",
       "download_count": 2
     },
-    "LunaNX__4.3.0__LunaNX-Switch2.nro": {
-      "asset_name": "LunaNX__4.3.0__LunaNX-Switch2.nro",
-      "name": "LunaNX",
-      "version": "4.3.0",
-      "sha256": "d1630ab0a5d199f8c9353b41e4ceef956acb7ae09099155dc6c9aeed4a20a4a4",
-      "size": 27250303,
-      "published": 1797235527,
-      "source_url": "https://github.com/kazar-root/LunaNX/releases/download/v4.3.0/LunaNX-Switch2.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/LunaNX__4.3.0__LunaNX-Switch2.nro",
-      "created_at": "2026-12-14T15:59:27Z",
-      "download_count": 0
-    },
     "LunaNX__5.0.0__LunaNX-Switch2.nro": {
       "asset_name": "LunaNX__5.0.0__LunaNX-Switch2.nro",
       "name": "LunaNX",
@@ -435,6 +428,18 @@
       "source_url": "https://github.com/kazar-root/LunaNX/releases/download/v5.0.0/LunaNX-Switch2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/LunaNX__5.0.0__LunaNX-Switch2.nro",
       "created_at": "2026-12-16T06:43:37Z",
+      "download_count": 0
+    },
+    "LunaNX__5.0.1__LunaNX-Switch2.nro": {
+      "asset_name": "LunaNX__5.0.1__LunaNX-Switch2.nro",
+      "name": "LunaNX",
+      "version": "5.0.1",
+      "sha256": "25f527209c56c37014be7a3dff6b0a8767fdfff360d4347c87aafbac46489a20",
+      "size": 27292923,
+      "published": 1797720922,
+      "source_url": "https://github.com/kazar-root/LunaNX/releases/download/v5.0.1/LunaNX-Switch2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/LunaNX__5.0.1__LunaNX-Switch2.nro",
+      "created_at": "2026-12-20T02:05:07Z",
       "download_count": 0
     },
     "MilkyTrackerNX2__1.0.0__MilkyTrackerNX2.nro": {
@@ -543,6 +548,18 @@
       "source_url": "https://github.com/nyathea/OunceCord/releases/download/v0.2-beta/OunceCord.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/OunceCord__0.2-beta__OunceCord.nro",
       "created_at": "2026-12-13T08:49:50Z",
+      "download_count": 0
+    },
+    "OunceCord__0.2.1-beta__OunceCord.nro": {
+      "asset_name": "OunceCord__0.2.1-beta__OunceCord.nro",
+      "name": "OunceCord",
+      "version": "0.2.1-beta",
+      "sha256": "6c95b3f3bb23348e5927738ca5026f5c40b85ee3032b575ea83bc2103e0f5836",
+      "size": 29593714,
+      "published": 1797720807,
+      "source_url": "https://github.com/nyathea/OunceCord/releases/download/v0.2.1-beta/OunceCord.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/OunceCord__0.2.1-beta__OunceCord.nro",
+      "created_at": "2026-12-20T02:05:12Z",
       "download_count": 0
     },
     "PKSM-hen__10.4.0-switch2-1__PKSM-hen.nro": {
