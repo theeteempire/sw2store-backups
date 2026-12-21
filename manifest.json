@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T15:56:14Z",
+  "updated_at": "2026-12-21T23:10:59Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,12 +8,11 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1672502910,
+  "total_bytes": 1672744574,
   "cached_count": 124,
   "catalog_count": 124,
   "uploaded_now": [
-    "aw-nx__0.3.5__aw-nx.nro",
-    "nx2-ps5-save-sync__0.10.2__ps5savesync.nro"
+    "seedswap__1.12.0__seedswap.nro"
   ],
   "skipped_large": [
     {
@@ -198,7 +197,7 @@
     }
   ],
   "pruned": [
-    "nx2-ps5-save-sync__0.9.1__ps5savesync.nro"
+    "seedswap__1.10.1__seedswap.nro"
   ],
   "failures": [],
   "nros": {
@@ -1486,18 +1485,6 @@
       "created_at": "2026-12-13T08:49:26Z",
       "download_count": 0
     },
-    "seedswap__1.10.1__seedswap.nro": {
-      "asset_name": "seedswap__1.10.1__seedswap.nro",
-      "name": "seedswap",
-      "version": "1.10.1",
-      "sha256": "cc253cf5bd20d37ee75157e75819b25cd416be7a2284e3ee04f13c1200eba201",
-      "size": 2332766,
-      "published": 0,
-      "source_url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.10.1/seedswap.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/seedswap__1.10.1__seedswap.nro",
-      "created_at": "2026-12-15T12:54:42Z",
-      "download_count": 0
-    },
     "seedswap__1.11.0__seedswap.nro": {
       "asset_name": "seedswap__1.11.0__seedswap.nro",
       "name": "seedswap",
@@ -1508,6 +1495,18 @@
       "source_url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.11.0/seedswap.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/seedswap__1.11.0__seedswap.nro",
       "created_at": "2026-12-18T05:42:50Z",
+      "download_count": 0
+    },
+    "seedswap__1.12.0__seedswap.nro": {
+      "asset_name": "seedswap__1.12.0__seedswap.nro",
+      "name": "seedswap",
+      "version": "1.12.0",
+      "sha256": "25b82d888c113c8bbe7361bc2ede20569849465bd3bd09abe1db0d6052a79740",
+      "size": 2574430,
+      "published": 1797893259,
+      "source_url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.12.0/seedswap.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/seedswap__1.12.0__seedswap.nro",
+      "created_at": "2026-12-21T23:10:49Z",
       "download_count": 0
     },
     "sshd-switch2__1.0.0__sshd.nro": {
