@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:00:17Z",
+  "updated_at": "2026-12-21T15:56:14Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,10 +8,13 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1671987872,
-  "cached_count": 123,
+  "total_bytes": 1672502910,
+  "cached_count": 124,
   "catalog_count": 124,
-  "uploaded_now": [],
+  "uploaded_now": [
+    "aw-nx__0.3.5__aw-nx.nro",
+    "nx2-ps5-save-sync__0.10.2__ps5savesync.nro"
+  ],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -194,7 +197,9 @@
       "size": 45079301
     }
   ],
-  "pruned": [],
+  "pruned": [
+    "nx2-ps5-save-sync__0.9.1__ps5savesync.nro"
+  ],
   "failures": [],
   "nros": {
     "BeatsaberNS2__0.3.0__BeatsaberNS2.nro": {
@@ -833,6 +838,18 @@
       "created_at": "2026-12-13T08:49:30Z",
       "download_count": 0
     },
+    "aw-nx__0.3.5__aw-nx.nro": {
+      "asset_name": "aw-nx__0.3.5__aw-nx.nro",
+      "name": "aw-nx",
+      "version": "0.3.5",
+      "sha256": "b4758d1ab3cc76a20db0e90e9d83f2ebba57d87331ed29920e68cac99e0ec34e",
+      "size": 506846,
+      "published": 1797858126,
+      "source_url": "https://github.com/yassinsolim/aw-nx/releases/download/v0.3.5/aw-nx.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/aw-nx__0.3.5__aw-nx.nro",
+      "created_at": "2026-12-21T15:56:07Z",
+      "download_count": 0
+    },
     "blacklist-manager__1.0__blacklist-manager.nro": {
       "asset_name": "blacklist-manager__1.0__blacklist-manager.nro",
       "name": "blacklist-manager",
@@ -1361,16 +1378,16 @@
       "created_at": "2026-12-14T01:13:35Z",
       "download_count": 0
     },
-    "nx2-ps5-save-sync__0.9.1__ps5savesync.nro": {
-      "asset_name": "nx2-ps5-save-sync__0.9.1__ps5savesync.nro",
+    "nx2-ps5-save-sync__0.10.2__ps5savesync.nro": {
+      "asset_name": "nx2-ps5-save-sync__0.10.2__ps5savesync.nro",
       "name": "nx2-ps5-save-sync",
-      "version": "0.9.1",
-      "sha256": "693295f8b7d28394d6b84cbf42fbceefa32acb378cb1d1e4403a70834b63d3ad",
-      "size": 1132613,
-      "published": 1796947200,
-      "source_url": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/download/v0.9.1/ps5savesync.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-ps5-save-sync__0.9.1__ps5savesync.nro",
-      "created_at": "2026-12-13T08:49:47Z",
+      "version": "0.10.2",
+      "sha256": "1b2f231d0106339e59a95daf7629518ea5728be9c53b1877cdb6144daea46792",
+      "size": 1140805,
+      "published": 1797840308,
+      "source_url": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/download/v0.10.2/ps5savesync.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-ps5-save-sync__0.10.2__ps5savesync.nro",
+      "created_at": "2026-12-21T15:56:11Z",
       "download_count": 0
     },
     "ounce-dash__1.0.0__ounce-dash.nro": {
