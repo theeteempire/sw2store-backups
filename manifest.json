@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T04:02:17Z",
+  "updated_at": "2026-12-22T11:55:04Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -182,6 +182,11 @@
       "name": "UnleashedRecomp",
       "version": "1.0.0",
       "size": 84844494
+    },
+    {
+      "name": "OunceCord",
+      "version": "0.3-beta",
+      "size": 44789874
     },
     {
       "name": "Switch2Homebrew-Store",
