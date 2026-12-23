@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T00:37:41Z",
+  "updated_at": "2026-12-23T07:33:25Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -12,7 +12,7 @@
   "cached_count": 124,
   "catalog_count": 124,
   "uploaded_now": [
-    "allnrostore__5.0.6__allnrostore-v5.0.6.nro"
+    "allnrostore__5.0.7__allnrostore-v5.0.7.nro"
   ],
   "skipped_large": [
     {
@@ -202,7 +202,7 @@
     }
   ],
   "pruned": [
-    "allnrostore__4.4.51__allnrostore.nro"
+    "allnrostore__5.0.3__allnrostore-v5.0.3.nro"
   ],
   "failures": [],
   "nros": {
@@ -806,18 +806,6 @@
       "created_at": "2026-12-15T12:54:47Z",
       "download_count": 0
     },
-    "allnrostore__5.0.3__allnrostore-v5.0.3.nro": {
-      "asset_name": "allnrostore__5.0.3__allnrostore-v5.0.3.nro",
-      "name": "allnrostore",
-      "version": "5.0.3",
-      "sha256": "242e0e2ad7de9d6e7fa3296f896c582e53d984d4063968297afac5273877908b",
-      "size": 1062847,
-      "published": 0,
-      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v5.0.3/allnrostore-v5.0.3.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__5.0.3__allnrostore-v5.0.3.nro",
-      "created_at": "2026-12-20T23:44:51Z",
-      "download_count": 0
-    },
     "allnrostore__5.0.6__allnrostore-v5.0.6.nro": {
       "asset_name": "allnrostore__5.0.6__allnrostore-v5.0.6.nro",
       "name": "allnrostore",
@@ -828,6 +816,18 @@
       "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v5.0.6/allnrostore-v5.0.6.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__5.0.6__allnrostore-v5.0.6.nro",
       "created_at": "2026-12-23T00:37:27Z",
+      "download_count": 0
+    },
+    "allnrostore__5.0.7__allnrostore-v5.0.7.nro": {
+      "asset_name": "allnrostore__5.0.7__allnrostore-v5.0.7.nro",
+      "name": "allnrostore",
+      "version": "5.0.7",
+      "sha256": "bc432f7318f9e0890e4bb78dd86e687ec857aaa2e2988d9a2c4944c8fbd75748",
+      "size": 1062847,
+      "published": 0,
+      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v5.0.7/allnrostore-v5.0.7.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__5.0.7__allnrostore-v5.0.7.nro",
+      "created_at": "2026-12-23T07:33:11Z",
       "download_count": 0
     },
     "aw-nx__0.3.3__aw-nx.nro": {
