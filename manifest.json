@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T10:46:38Z",
+  "updated_at": "2026-12-24T17:52:09Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,11 +8,11 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1693078606,
+  "total_bytes": 1693295694,
   "cached_count": 125,
   "catalog_count": 124,
   "uploaded_now": [
-    "NFSHP2-Switch2__2.0__NFSHP2-Switch2.nro"
+    "UprisingRecompiled__0.4.3__uprising_nx.nro"
   ],
   "skipped_large": [
     {
@@ -201,7 +201,9 @@
       "size": 45079301
     }
   ],
-  "pruned": [],
+  "pruned": [
+    "UprisingRecompiled__0.4.1__uprising_nx.nro"
+  ],
   "failures": [],
   "nros": {
     "BeatsaberNS2__0.3.0__BeatsaberNS2.nro": {
@@ -744,18 +746,6 @@
       "created_at": "2026-12-13T08:49:53Z",
       "download_count": 0
     },
-    "UprisingRecompiled__0.4.1__uprising_nx.nro": {
-      "asset_name": "UprisingRecompiled__0.4.1__uprising_nx.nro",
-      "name": "UprisingRecompiled",
-      "version": "0.4.1",
-      "sha256": "cff2ad5ef64405898b81f2fa1931883b2dbcfed6563966976d9d0664f3de1993",
-      "size": 23679101,
-      "published": 1797033600,
-      "source_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.1/uprising_nx.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/UprisingRecompiled__0.4.1__uprising_nx.nro",
-      "created_at": "2026-12-13T08:49:36Z",
-      "download_count": 0
-    },
     "UprisingRecompiled__0.4.2__uprising_nx.nro": {
       "asset_name": "UprisingRecompiled__0.4.2__uprising_nx.nro",
       "name": "UprisingRecompiled",
@@ -766,6 +756,18 @@
       "source_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.2/uprising_nx.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/UprisingRecompiled__0.4.2__uprising_nx.nro",
       "created_at": "2026-12-18T05:42:58Z",
+      "download_count": 0
+    },
+    "UprisingRecompiled__0.4.3__uprising_nx.nro": {
+      "asset_name": "UprisingRecompiled__0.4.3__uprising_nx.nro",
+      "name": "UprisingRecompiled",
+      "version": "0.4.3",
+      "sha256": "3dda3ab6c8c90f663b0efd13e74aeff92bb71a1f857805fcc06452d8fefbc889",
+      "size": 23896189,
+      "published": 1798114262,
+      "source_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.3/uprising_nx.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/UprisingRecompiled__0.4.3__uprising_nx.nro",
+      "created_at": "2026-12-24T17:52:03Z",
       "download_count": 0
     },
     "VersionForge__2.3.0__VersionForge.nro": {
