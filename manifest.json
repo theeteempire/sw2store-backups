@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T02:50:48Z",
+  "updated_at": "2026-12-24T10:46:38Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,11 +8,11 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1681404614,
-  "cached_count": 124,
+  "total_bytes": 1693078606,
+  "cached_count": 125,
   "catalog_count": 124,
   "uploaded_now": [
-    "Greeny__1.0.7__greeny.nro"
+    "NFSHP2-Switch2__2.0__NFSHP2-Switch2.nro"
   ],
   "skipped_large": [
     {
@@ -201,9 +201,7 @@
       "size": 45079301
     }
   ],
-  "pruned": [
-    "Greeny__1.0.5__greeny.nro"
-  ],
+  "pruned": [],
   "failures": [],
   "nros": {
     "BeatsaberNS2__0.3.0__BeatsaberNS2.nro": {
@@ -493,6 +491,18 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/NFSHP2-Switch2__1.0__NFSHP2-Switch2.nro",
       "created_at": "2026-12-03T18:22:23Z",
       "download_count": 2
+    },
+    "NFSHP2-Switch2__2.0__NFSHP2-Switch2.nro": {
+      "asset_name": "NFSHP2-Switch2__2.0__NFSHP2-Switch2.nro",
+      "name": "NFSHP2-Switch2",
+      "version": "2.0",
+      "sha256": "607b0def1b0c8a38afd9a3e58c81ed7f3552cbddc0bc12e9d90e1936c4d9e1a4",
+      "size": 11673992,
+      "published": 1798081409,
+      "source_url": "https://github.com/HDErick/NFSHP2_Switch_Port/releases/download/v2.0/NFSHP2-Switch2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/NFSHP2-Switch2__2.0__NFSHP2-Switch2.nro",
+      "created_at": "2026-12-24T10:46:32Z",
+      "download_count": 0
     },
     "NS2MCP__0.4.0__ns2mcp.nro": {
       "asset_name": "NS2MCP__0.4.0__ns2mcp.nro",
