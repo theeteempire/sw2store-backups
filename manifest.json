@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T21:26:36Z",
+  "updated_at": "2026-12-24T02:50:48Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,10 +8,12 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1672905414,
+  "total_bytes": 1681404614,
   "cached_count": 124,
   "catalog_count": 124,
-  "uploaded_now": [],
+  "uploaded_now": [
+    "Greeny__1.0.7__greeny.nro"
+  ],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -199,7 +201,9 @@
       "size": 45079301
     }
   ],
-  "pruned": [],
+  "pruned": [
+    "Greeny__1.0.5__greeny.nro"
+  ],
   "failures": [],
   "nros": {
     "BeatsaberNS2__0.3.0__BeatsaberNS2.nro": {
@@ -274,18 +278,6 @@
       "created_at": "2026-12-03T18:22:32Z",
       "download_count": 2
     },
-    "Greeny__1.0.5__greeny.nro": {
-      "asset_name": "Greeny__1.0.5__greeny.nro",
-      "name": "Greeny",
-      "version": "1.0.5",
-      "sha256": "11182cca717ccb11e2029015842d1b43d886b69360d3007eeabce6472eaa4849",
-      "size": 11634125,
-      "published": 1796860800,
-      "source_url": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.5/greeny.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Greeny__1.0.5__greeny.nro",
-      "created_at": "2026-12-13T08:49:39Z",
-      "download_count": 0
-    },
     "Greeny__1.0.6__greeny.nro": {
       "asset_name": "Greeny__1.0.6__greeny.nro",
       "name": "Greeny",
@@ -296,6 +288,18 @@
       "source_url": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.6/greeny.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Greeny__1.0.6__greeny.nro",
       "created_at": "2026-12-18T05:43:00Z",
+      "download_count": 0
+    },
+    "Greeny__1.0.7__greeny.nro": {
+      "asset_name": "Greeny__1.0.7__greeny.nro",
+      "name": "Greeny",
+      "version": "1.0.7",
+      "sha256": "3683ac548284569f06a3ee35dfab407aa962688ce38e8844d30098f48707befb",
+      "size": 20133325,
+      "published": 1798074850,
+      "source_url": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.7/greeny.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Greeny__1.0.7__greeny.nro",
+      "created_at": "2026-12-24T02:50:44Z",
       "download_count": 0
     },
     "InternalSpeaker__1.0.0-ounce__switch_internal_speakers_nro.nro": {
