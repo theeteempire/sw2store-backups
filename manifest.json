@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T17:52:09Z",
+  "updated_at": "2026-12-25T03:17:04Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -11,9 +11,7 @@
   "total_bytes": 1693295694,
   "cached_count": 125,
   "catalog_count": 124,
-  "uploaded_now": [
-    "UprisingRecompiled__0.4.3__uprising_nx.nro"
-  ],
+  "uploaded_now": [],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -201,9 +199,7 @@
       "size": 45079301
     }
   ],
-  "pruned": [
-    "UprisingRecompiled__0.4.1__uprising_nx.nro"
-  ],
+  "pruned": [],
   "failures": [],
   "nros": {
     "BeatsaberNS2__0.3.0__BeatsaberNS2.nro": {
@@ -468,7 +464,7 @@
       "source_url": "https://github.com/H644b/Moader/releases/download/v4.0.0/Moader.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Moader__4.0.0__Moader.nro",
       "created_at": "2026-12-03T18:21:15Z",
-      "download_count": 2
+      "download_count": 3
     },
     "Moonlight-Switch__1.5.0__Moonlight-Switch.nro": {
       "asset_name": "Moonlight-Switch__1.5.0__Moonlight-Switch.nro",
@@ -1008,7 +1004,7 @@
       "source_url": "https://github.com/flex36ty/switch2-gamevault/releases/download/v0.4.5/game-vault-v045.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/game-vault__0.4.5__game-vault-v045.nro",
       "created_at": "2026-12-03T18:21:07Z",
-      "download_count": 2
+      "download_count": 3
     },
     "green-nx-switch2__1.0.31pre1-switch2__green-nx-switch2.nro": {
       "asset_name": "green-nx-switch2__1.0.31pre1-switch2__green-nx-switch2.nro",
@@ -1092,7 +1088,7 @@
       "source_url": "https://github.com/mizuiroame/kaicards/releases/download/v1.2.1/KaiCards.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaicards__1.2.1__KaiCards.nro",
       "created_at": "2026-12-03T18:21:11Z",
-      "download_count": 2
+      "download_count": 3
     },
     "kaidump__1.1.1__KaiDump.nro": {
       "asset_name": "kaidump__1.1.1__KaiDump.nro",
@@ -1104,7 +1100,7 @@
       "source_url": "https://github.com/BlafKing/KaiDump/releases/download/1.1.1/KaiDump.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaidump__1.1.1__KaiDump.nro",
       "created_at": "2026-12-03T18:21:13Z",
-      "download_count": 2
+      "download_count": 3
     },
     "kaihen-memkeeper__0.0.1__memkeeper-test.nro": {
       "asset_name": "kaihen-memkeeper__0.0.1__memkeeper-test.nro",
@@ -1344,7 +1340,7 @@
       "source_url": "https://github.com/sh00kapic/nhse/releases/download/v4.2.0/nhse.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nhse__4.2.0__nhse.nro",
       "created_at": "2026-12-03T18:21:18Z",
-      "download_count": 2
+      "download_count": 3
     },
     "ns2-fwftp__1.2.0__ns2-fwftp.nro": {
       "asset_name": "ns2-fwftp__1.2.0__ns2-fwftp.nro",
