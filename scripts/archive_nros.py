@@ -25,6 +25,8 @@ Environment:
 from __future__ import annotations
 
 import datetime as dt
+import random
+import time
 import hashlib
 import http.client
 import json
@@ -39,9 +41,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "manifest.json"
 MIRROR = ROOT / "catalog.json"
+CACHE = ROOT / "source-catalog-cache.json"
+DEFAULT_CATALOG = "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/catalog.json"
+LEGACY_CATALOG = "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/catalog.json"
+CATALOG_API = "https://api.github.com/repos/theeteempire/allnrostore-catalog/contents/catalog.json?ref=main"
+MAX_CATALOG_BYTES = 1 << 20
 CATALOG_URL = os.environ.get(
     "CATALOG_URL",
-    "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/catalog.json",
+    DEFAULT_CATALOG,
 )
 REPO = os.environ.get("ARCHIVE_REPO") or os.environ.get("GITHUB_REPOSITORY", "")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -74,6 +81,103 @@ def asset_name(package: dict) -> str:
     ))
 
 
+def read_retry(request, *, timeout=90, limit=MAX_CATALOG_BYTES):
+    """Retry safe reads only; never blindly repeat a release mutation."""
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                declared = response.headers.get("Content-Length")
+                if declared and limit and int(declared) > limit:
+                    raise ValueError("response exceeds size limit")
+                data = response.read(limit + 1) if limit else response.read()
+                if limit and len(data) > limit:
+                    raise ValueError("response exceeds size limit")
+                if declared and len(data) != int(declared):
+                    raise http.client.IncompleteRead(data, int(declared) - len(data))
+                return data
+        except (urllib.error.URLError, OSError, http.client.HTTPException) as exc:
+            if isinstance(exc, urllib.error.HTTPError):
+                if exc.code not in (408, 429, 500, 502, 503, 504):
+                    raise
+                retry_after = exc.headers.get("Retry-After", "") if exc.headers else ""
+            else:
+                retry_after = ""
+            if attempt == 4:
+                raise
+            delay = min(60, 2 ** attempt + random.random())
+            if retry_after.isdigit():
+                delay = min(60, max(delay, int(retry_after)))
+            print(f"RETRY read {attempt + 1}/4 in {delay:.1f}s", file=sys.stderr)
+            time.sleep(delay)
+
+
+def validate_catalog(data):
+    if not isinstance(data, dict) or data.get("schema_version") != 1:
+        raise ValueError("unsupported catalog schema")
+    packages = data.get("packages")
+    if (not isinstance(packages, list) or not packages
+            or data.get("count") != len(packages)
+            or not all(isinstance(p, dict) for p in packages)):
+        raise ValueError("invalid or empty catalog")
+    direct = current_packages(data)
+    if not direct:
+        raise ValueError("no direct NRO packages")
+    names = set()
+    for package in direct:
+        name = asset_name(package)
+        if name in names:
+            raise ValueError(f"archive asset name collision: {name}")
+        names.add(name)
+        if not re.fullmatch(r"[a-fA-F0-9]{64}", str(package.get("sha256") or "")):
+            raise ValueError(f"missing/invalid SHA-256 for {name}")
+        if urllib.parse.urlsplit(package["download_url"]).scheme != "https":
+            raise ValueError(f"non-HTTPS download for {name}")
+    return data
+
+
+def catalog_hash(catalog):
+    return hashlib.sha256(json.dumps(catalog, sort_keys=True, ensure_ascii=False,
+                                     separators=(",", ":")).encode()).hexdigest()
+
+
+def load_catalog():
+    sources = [(CATALOG_URL, UA)]
+    if CATALOG_URL in (DEFAULT_CATALOG, LEGACY_CATALOG):
+        sources = [(DEFAULT_CATALOG, UA),
+                   (CATALOG_API, {**UA, "Accept": "application/vnd.github.raw+json"})]
+    for url, headers in sources:
+        try:
+            catalog = validate_catalog(json.loads(read_retry(
+                urllib.request.Request(url, headers=headers))))
+            print("CATALOG source:", url)
+            return catalog, True
+        except (ValueError, OSError, http.client.HTTPException) as exc:
+            print(f"CATALOG unavailable: {type(exc).__name__}: {exc}", file=sys.stderr)
+    # A stale snapshot is for diagnostics only. Never prune, upload, or publish
+    # a mirror based on an unconfirmed source catalog.
+    try:
+        cached = json.loads(CACHE.read_text(encoding="utf-8"))
+        data = validate_catalog(cached["catalog"])
+        if cached["source"] != CATALOG_URL or cached["sha256"] != catalog_hash(data):
+            raise ValueError("cache source or checksum mismatch")
+        print(f"STALE CACHE {cached['fetched_at']}: {len(current_packages(data))} NROs", file=sys.stderr)
+        return data, False
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        print(f"No valid cache: {exc}", file=sys.stderr)
+        raise RuntimeError("No fresh catalog; archive left untouched") from None
+
+
+def verified_asset(asset, expected):
+    if asset.get("state") != "uploaded" or not asset.get("browser_download_url"):
+        return False
+    digest = str(asset.get("digest") or "").lower()
+    if digest:
+        return digest == "sha256:" + expected
+    # Older release assets can lack a server digest. Size alone proves nothing.
+    payload, size = download(str(asset["browser_download_url"]))
+    return size == int(asset.get("size") or 0) and hashlib.sha256(payload).hexdigest() == expected
+
+
 def api(method: str, url: str, payload: dict | None = None, ok=(200, 201, 204)):
     data = None
     headers = {"Accept": "application/vnd.github+json", "Authorization": f"Bearer {TOKEN}",
@@ -83,6 +187,9 @@ def api(method: str, url: str, payload: dict | None = None, ok=(200, 201, 204)):
         headers["Content-Type"] = "application/json"
     request = urllib.request.Request(url, data=data, headers=headers, method=method)
     try:
+        if method == "GET":
+            body = read_retry(request, limit=8 << 20)
+            return json.loads(body) if body.strip() else None
         with urllib.request.urlopen(request, timeout=90) as response:
             body = response.read()
             if response.status not in ok:
@@ -98,9 +205,9 @@ def paged(url: str) -> list[dict]:
     page = 1
     while True:
         sep = "&" if "?" in url else "?"
-        chunk = api("GET", f"{url}{sep}per_page=100&page={page}") or []
+        chunk = api("GET", f"{url}{sep}per_page=100&page={page}")
         if not isinstance(chunk, list):
-            break
+            raise RuntimeError("invalid asset listing")
         items.extend(chunk)
         if len(chunk) < 100:
             break
@@ -134,8 +241,7 @@ def ensure_release() -> dict:
 
 def download(url: str) -> tuple[bytes, int]:
     request = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(request, timeout=180) as response:
-        payload = response.read()
+    payload = read_retry(request, timeout=180, limit=MAX_ASSET_BYTES)
     return payload, len(payload)
 
 
@@ -172,8 +278,14 @@ def main() -> int:
         print("GITHUB_TOKEN and ARCHIVE_REPO/GITHUB_REPOSITORY are required", file=sys.stderr)
         return 2
 
-    with urllib.request.urlopen(urllib.request.Request(CATALOG_URL, headers=UA), timeout=90) as response:
-        catalog = json.loads(response.read().decode("utf-8"))
+    try:
+        catalog, fresh = load_catalog()
+    except RuntimeError as exc:
+        print(str(exc), file=sys.stderr)
+        return 1
+    if not fresh:
+        print("Stale cache: leaving releases, manifest and mirror unchanged", file=sys.stderr)
+        return 1
     packages = current_packages(catalog)
     release = ensure_release()
     release_id = int(release["id"])
@@ -185,19 +297,20 @@ def main() -> int:
     entries = manifest.get("nros") if isinstance(manifest.get("nros"), dict) else {}
     errors: list[str] = []
     uploaded: list[str] = []
+    verified: set[str] = set()
     skipped_large: list[dict] = []
 
     for package in packages:
         name = asset_name(package)
         expected = str(package.get("sha256") or "").lower()
         existing = by_name.get(name)
-        if existing is not None:
-            digest = str(existing.get("digest") or "").lower().removeprefix("sha256:")
-            size_ok = int(existing.get("size") or 0) == int(package.get("size") or existing.get("size") or 0)
-            if (digest and digest == expected) or (not digest and expected and size_ok):
-                entries[name] = record(package, existing, name)
-                continue
         try:
+            if existing is not None:
+                if not verified_asset(existing, expected):
+                    raise ValueError("existing asset mismatch; retained for manual review")
+                entries[name] = record(package, existing, name)
+                verified.add(name)
+                continue
             if MAX_ASSET_BYTES > 0:
                 try:
                     size = probe_size(str(package["download_url"]))
@@ -215,29 +328,38 @@ def main() -> int:
             digest = hashlib.sha256(payload).hexdigest()
             if expected and digest != expected:
                 raise ValueError(f"sha256 mismatch upstream: {digest}")
-            asset = existing if existing is not None else upload(release_id, name, payload)
+            asset = upload(release_id, name, payload)
+            if int(asset.get("size") or 0) != size or not verified_asset(asset, digest):
+                raise ValueError("uploaded asset failed verification; retained for manual review")
+            verified.add(name)
             entries[name] = record(package, asset, name)
             uploaded.append(name)
             by_name[name] = asset
             print(f"ARCHIVED {name} {size} bytes")
-        except (urllib.error.URLError, OSError, ValueError, RuntimeError) as exc:
+        except (urllib.error.URLError, OSError, ValueError, RuntimeError, http.client.HTTPException) as exc:
             errors.append(f"{package.get('name')}: {type(exc).__name__}: {exc}")
             print(f"FAIL {package.get('name')}: {exc}", file=sys.stderr)
 
     assets = paged(f"{API}/repos/{REPO}/releases/{release_id}/assets")
     protected = {asset_name(p) for p in packages}
-    pruned = prune(assets, protected)
+    # Also protect links from the previously published mirror until a new
+    # successful mirror has been committed; do not prune on a partial run.
+    if MIRROR.is_file():
+        prior = json.loads(MIRROR.read_text(encoding="utf-8"))
+        protected.update(asset_name(p) for p in prior.get("packages", []))
+    pruned = prune(assets, protected) if not errors else []
     for item in pruned:
         entries.pop(str(item.get("name")), None)
 
     live = {str(a.get("name")): a for a in paged(f"{API}/repos/{REPO}/releases/{release_id}/assets")}
+    entries = {name: entry for name, entry in entries.items() if name in live}
     mirrored = []
     for package in catalog.get("packages", []):
         if not isinstance(package, dict):
             continue
         name = asset_name(package)
         asset = live.get(name)
-        if asset is None or package.get("local_only") or package.get("member"):
+        if asset is None or name not in verified or package.get("local_only") or package.get("member"):
             continue
         clone = dict(package)
         clone["download_url"] = str(asset.get("browser_download_url"))
@@ -263,15 +385,22 @@ def main() -> int:
         "failures": errors,
         "nros": dict(sorted(entries.items())),
     })
-    write_json(MIRROR, {
-        "schema_version": 1,
-        "catalog_version": "backup-mirror-1.0",
-        "updated_at": now(),
-        "count": len(mirrored),
-        "description": ("SW2 Store mirror backed by this repository's release assets. "
-                        "Use it when an upstream .nro link no longer works."),
-        "packages": mirrored,
-    })
+    # Do not replace a known-good public mirror with an incomplete snapshot.
+    # Record partial failures in the manifest; retry on the next scheduled run.
+    if not errors or not MIRROR.is_file():
+        write_json(MIRROR, {
+            "schema_version": 1,
+            "catalog_version": "backup-mirror-1.0",
+            "updated_at": now(),
+            "count": len(mirrored),
+            "description": ("SW2 Store mirror backed by this repository's release assets. "
+                            "Use it when an upstream .nro link no longer works."),
+            "packages": mirrored,
+        })
+    if errors:
+        print("PARTIAL: previous mirror retained when present; pruning disabled", file=sys.stderr)
+    write_json(CACHE, {"source": CATALOG_URL, "fetched_at": now(),
+                       "sha256": catalog_hash(catalog), "catalog": catalog})
     print(f"CACHED {len(entries)} nros, mirrored={len(mirrored)}, uploaded={len(uploaded)}, "
           f"pruned={len(pruned)}")
     expected = len(packages) - len(skipped_large)
@@ -334,6 +463,8 @@ def prune(assets: list[dict], protected: set[str]) -> list[dict]:
         )
         for version, group in ordered[KEEP_VERSIONS:]:
             for asset in group:
+                if str(asset.get("name")) in protected:
+                    continue
                 delete_asset(asset)
                 removed.append(asset)
                 print(f"PRUNED old version {app} {version} -> {asset.get('name')}")
