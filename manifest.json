@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T10:55:37Z",
+  "updated_at": "2026-12-25T17:54:21Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,11 +8,12 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1693914190,
+  "total_bytes": 1696732606,
   "cached_count": 125,
   "catalog_count": 124,
   "uploaded_now": [
-    "n-launcher__0.0.49__n-launcher.nro"
+    "n-launcher__0.0.51__n-launcher.nro",
+    "akira__1.2.0__akira.nro"
   ],
   "skipped_large": [
     {
@@ -202,7 +203,8 @@
     }
   ],
   "pruned": [
-    "n-launcher__0.0.44__n-launcher.nro"
+    "akira__1.0.9__akira.nro",
+    "n-launcher__0.0.45__n-launcher.nro"
   ],
   "failures": [],
   "nros": {
@@ -468,7 +470,7 @@
       "source_url": "https://github.com/H644b/Moader/releases/download/v4.0.0/Moader.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Moader__4.0.0__Moader.nro",
       "created_at": "2026-12-03T18:21:15Z",
-      "download_count": 3
+      "download_count": 4
     },
     "Moonlight-Switch__1.5.0__Moonlight-Switch.nro": {
       "asset_name": "Moonlight-Switch__1.5.0__Moonlight-Switch.nro",
@@ -794,18 +796,6 @@
       "created_at": "2026-12-03T18:22:28Z",
       "download_count": 2
     },
-    "akira__1.0.9__akira.nro": {
-      "asset_name": "akira__1.0.9__akira.nro",
-      "name": "akira",
-      "version": "1.0.9",
-      "sha256": "0072adb5060f145304b8aa74123a09447e36f07e57cdfb0ed7ccdfde7beb1f27",
-      "size": 23479012,
-      "published": 1797246961,
-      "source_url": "https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.9/akira.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/akira__1.0.9__akira.nro",
-      "created_at": "2026-12-15T12:54:47Z",
-      "download_count": 0
-    },
     "akira__1.1.0__akira.nro": {
       "asset_name": "akira__1.1.0__akira.nro",
       "name": "akira",
@@ -816,6 +806,18 @@
       "source_url": "https://github.com/chiaki-ng/akira-ounce/releases/download/v1.1.0/akira.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/akira__1.1.0__akira.nro",
       "created_at": "2026-12-23T15:55:06Z",
+      "download_count": 0
+    },
+    "akira__1.2.0__akira.nro": {
+      "asset_name": "akira__1.2.0__akira.nro",
+      "name": "akira",
+      "version": "1.2.0",
+      "sha256": "2208e5e2f2fa12611c0c55e700a7c5078ecda5ace317d1046cf8082b0e0381c0",
+      "size": 23319636,
+      "published": 1798196179,
+      "source_url": "https://github.com/chiaki-ng/akira-ounce/releases/download/v1.2.0/akira.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/akira__1.2.0__akira.nro",
+      "created_at": "2026-12-25T17:54:01Z",
       "download_count": 0
     },
     "allnrostore__5.0.6__allnrostore-v5.0.6.nro": {
@@ -1008,7 +1010,7 @@
       "source_url": "https://github.com/flex36ty/switch2-gamevault/releases/download/v0.4.5/game-vault-v045.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/game-vault__0.4.5__game-vault-v045.nro",
       "created_at": "2026-12-03T18:21:07Z",
-      "download_count": 3
+      "download_count": 4
     },
     "green-nx-switch2__1.0.31pre1-switch2__green-nx-switch2.nro": {
       "asset_name": "green-nx-switch2__1.0.31pre1-switch2__green-nx-switch2.nro",
@@ -1092,7 +1094,7 @@
       "source_url": "https://github.com/mizuiroame/kaicards/releases/download/v1.2.1/KaiCards.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaicards__1.2.1__KaiCards.nro",
       "created_at": "2026-12-03T18:21:11Z",
-      "download_count": 3
+      "download_count": 4
     },
     "kaidump__1.1.1__KaiDump.nro": {
       "asset_name": "kaidump__1.1.1__KaiDump.nro",
@@ -1104,7 +1106,7 @@
       "source_url": "https://github.com/BlafKing/KaiDump/releases/download/1.1.1/KaiDump.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaidump__1.1.1__KaiDump.nro",
       "created_at": "2026-12-03T18:21:13Z",
-      "download_count": 3
+      "download_count": 4
     },
     "kaihen-memkeeper__0.0.1__memkeeper-test.nro": {
       "asset_name": "kaihen-memkeeper__0.0.1__memkeeper-test.nro",
@@ -1298,18 +1300,6 @@
       "created_at": "2026-12-03T18:21:29Z",
       "download_count": 2
     },
-    "n-launcher__0.0.45__n-launcher.nro": {
-      "asset_name": "n-launcher__0.0.45__n-launcher.nro",
-      "name": "n-launcher",
-      "version": "0.0.45",
-      "sha256": "0c02dbd0945dfe1ab8df57437f77d0d6aafcec5c41ff4cf212ec480e11ec0f1c",
-      "size": 20575431,
-      "published": 1796855976,
-      "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.45/n-launcher.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.45__n-launcher.nro",
-      "created_at": "2026-12-10T20:02:32Z",
-      "download_count": 1
-    },
     "n-launcher__0.0.49__n-launcher.nro": {
       "asset_name": "n-launcher__0.0.49__n-launcher.nro",
       "name": "n-launcher",
@@ -1320,6 +1310,18 @@
       "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.49/n-launcher.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.49__n-launcher.nro",
       "created_at": "2026-12-25T10:55:25Z",
+      "download_count": 0
+    },
+    "n-launcher__0.0.51__n-launcher.nro": {
+      "asset_name": "n-launcher__0.0.51__n-launcher.nro",
+      "name": "n-launcher",
+      "version": "0.0.51",
+      "sha256": "286e8b8b6f3ab53c175a1c8dadc7627c840ea0fa969ad99523a32deddbbc4997",
+      "size": 23553223,
+      "published": 1798217617,
+      "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.51/n-launcher.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.51__n-launcher.nro",
+      "created_at": "2026-12-25T17:53:37Z",
       "download_count": 0
     },
     "nces-switch2__release__nces-switch2.nro": {
@@ -1344,7 +1346,7 @@
       "source_url": "https://github.com/sh00kapic/nhse/releases/download/v4.2.0/nhse.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nhse__4.2.0__nhse.nro",
       "created_at": "2026-12-03T18:21:18Z",
-      "download_count": 3
+      "download_count": 4
     },
     "ns2-fwftp__1.2.0__ns2-fwftp.nro": {
       "asset_name": "ns2-fwftp__1.2.0__ns2-fwftp.nro",
