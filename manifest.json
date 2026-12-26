@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T03:13:50Z",
+  "updated_at": "2026-12-26T10:27:12Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -11,7 +11,9 @@
   "total_bytes": 1699333566,
   "cached_count": 125,
   "catalog_count": 124,
-  "uploaded_now": [],
+  "uploaded_now": [
+    "n-launcher__test-51820771963__n-launcher.nro"
+  ],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -199,7 +201,9 @@
       "size": 45079301
     }
   ],
-  "pruned": [],
+  "pruned": [
+    "n-launcher__0.0.51__n-launcher.nro"
+  ],
   "failures": [],
   "nros": {
     "BeatsaberNS2__0.3.0__BeatsaberNS2.nro": {
@@ -1294,18 +1298,6 @@
       "created_at": "2026-12-03T18:21:29Z",
       "download_count": 2
     },
-    "n-launcher__0.0.51__n-launcher.nro": {
-      "asset_name": "n-launcher__0.0.51__n-launcher.nro",
-      "name": "n-launcher",
-      "version": "0.0.51",
-      "sha256": "286e8b8b6f3ab53c175a1c8dadc7627c840ea0fa969ad99523a32deddbbc4997",
-      "size": 23553223,
-      "published": 1798217617,
-      "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.51/n-launcher.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.51__n-launcher.nro",
-      "created_at": "2026-12-25T17:53:37Z",
-      "download_count": 0
-    },
     "n-launcher__0.0.52__n-launcher.nro": {
       "asset_name": "n-launcher__0.0.52__n-launcher.nro",
       "name": "n-launcher",
@@ -1316,6 +1308,18 @@
       "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.52/n-launcher.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.52__n-launcher.nro",
       "created_at": "2026-12-25T23:07:06Z",
+      "download_count": 0
+    },
+    "n-launcher__test-51820771963__n-launcher.nro": {
+      "asset_name": "n-launcher__test-51820771963__n-launcher.nro",
+      "name": "n-launcher",
+      "version": "test-51820771963",
+      "sha256": "a46234a77247008427859a690aa340d076ff5e9e7df9c7d5bf870151d20b0b44",
+      "size": 23553223,
+      "published": 1798253710,
+      "source_url": "https://github.com/davidkalil10/n-launcher/releases/download/test-51820771963/n-launcher.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__test-51820771963__n-launcher.nro",
+      "created_at": "2026-12-26T10:27:03Z",
       "download_count": 0
     },
     "nces-switch2__release__nces-switch2.nro": {
