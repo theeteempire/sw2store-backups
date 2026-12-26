@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:27:12Z",
+  "updated_at": "2026-12-26T16:56:07Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,11 +8,12 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1699333566,
+  "total_bytes": 1699423678,
   "cached_count": 125,
   "catalog_count": 124,
   "uploaded_now": [
-    "n-launcher__test-51820771963__n-launcher.nro"
+    "uninstalled-melonds-nx2__4.1__melonDS-NX2.nro",
+    "aw-nx__0.3.6__aw-nx.nro"
   ],
   "skipped_large": [
     {
@@ -202,7 +203,8 @@
     }
   ],
   "pruned": [
-    "n-launcher__0.0.51__n-launcher.nro"
+    "aw-nx__0.3.3__aw-nx.nro",
+    "uninstalled-melonds-nx2__3.0__melonDS-NX2.nro"
   ],
   "failures": [],
   "nros": {
@@ -842,18 +844,6 @@
       "created_at": "2026-12-23T07:33:11Z",
       "download_count": 0
     },
-    "aw-nx__0.3.3__aw-nx.nro": {
-      "asset_name": "aw-nx__0.3.3__aw-nx.nro",
-      "name": "aw-nx",
-      "version": "0.3.3",
-      "sha256": "a0724b7178604b28da11953d8a65fac7eea61083ce6fea07fc9ae642332d695d",
-      "size": 502750,
-      "published": 1796947200,
-      "source_url": "https://github.com/yassinsolim/aw-nx/releases/download/v0.3.3/aw-nx.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/aw-nx__0.3.3__aw-nx.nro",
-      "created_at": "2026-12-13T08:49:30Z",
-      "download_count": 0
-    },
     "aw-nx__0.3.5__aw-nx.nro": {
       "asset_name": "aw-nx__0.3.5__aw-nx.nro",
       "name": "aw-nx",
@@ -864,6 +854,18 @@
       "source_url": "https://github.com/yassinsolim/aw-nx/releases/download/v0.3.5/aw-nx.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/aw-nx__0.3.5__aw-nx.nro",
       "created_at": "2026-12-21T15:56:07Z",
+      "download_count": 0
+    },
+    "aw-nx__0.3.6__aw-nx.nro": {
+      "asset_name": "aw-nx__0.3.6__aw-nx.nro",
+      "name": "aw-nx",
+      "version": "0.3.6",
+      "sha256": "a922842004df0290957c64531db9a6ff3d9b71ec64ee435ba82ea745e475e318",
+      "size": 506846,
+      "published": 1798289048,
+      "source_url": "https://github.com/yassinsolim/aw-nx/releases/download/v0.3.6/aw-nx.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/aw-nx__0.3.6__aw-nx.nro",
+      "created_at": "2026-12-26T16:56:00Z",
       "download_count": 0
     },
     "blacklist-manager__1.0__blacklist-manager.nro": {
@@ -1670,18 +1672,6 @@
       "created_at": "2026-12-03T18:22:25Z",
       "download_count": 2
     },
-    "uninstalled-melonds-nx2__3.0__melonDS-NX2.nro": {
-      "asset_name": "uninstalled-melonds-nx2__3.0__melonDS-NX2.nro",
-      "name": "uninstalled-melonds-nx2",
-      "version": "3.0",
-      "sha256": "7aa04f5fcd3e47bf7ed9c4091f3ed27fe46402b8ba42104cdc51b1ad94330d62",
-      "size": 21530150,
-      "published": 1797186256,
-      "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v3.0/melonDS-NX2.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__3.0__melonDS-NX2.nro",
-      "created_at": "2026-12-14T01:13:21Z",
-      "download_count": 0
-    },
     "uninstalled-melonds-nx2__4.0__melonDS-NX2.nro": {
       "asset_name": "uninstalled-melonds-nx2__4.0__melonDS-NX2.nro",
       "name": "uninstalled-melonds-nx2",
@@ -1692,6 +1682,18 @@
       "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v4.0/melonDS-NX2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__4.0__melonDS-NX2.nro",
       "created_at": "2026-12-25T23:07:10Z",
+      "download_count": 0
+    },
+    "uninstalled-melonds-nx2__4.1__melonDS-NX2.nro": {
+      "asset_name": "uninstalled-melonds-nx2__4.1__melonDS-NX2.nro",
+      "name": "uninstalled-melonds-nx2",
+      "version": "4.1",
+      "sha256": "2c249ccc6748cdfddd607560521454e52b6d655d536dffc3f353e2ee019ad6ca",
+      "size": 21616166,
+      "published": 1798285288,
+      "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v4.1/melonDS-NX2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__4.1__melonDS-NX2.nro",
+      "created_at": "2026-12-26T16:55:54Z",
       "download_count": 0
     },
     "uninstalled-mzmnx__nx-v1.4__mzmnx.nro": {
