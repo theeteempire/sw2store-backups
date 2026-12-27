@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T00:58:39Z",
+  "updated_at": "2026-12-27T07:31:32Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,11 +8,13 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1709077950,
-  "cached_count": 125,
+  "total_bytes": 1710464588,
+  "cached_count": 127,
   "catalog_count": 124,
   "uploaded_now": [
-    "allnrostore__5.2.0__allnrostore.nro"
+    "allnrostore__5.2.1__allnrostore.nro",
+    "sshd-switch2__1.0.1__sshd.nro",
+    "ounce-mtp__0.0.5__ounce-mtp.nro"
   ],
   "skipped_large": [
     {
@@ -202,7 +204,7 @@
     }
   ],
   "pruned": [
-    "allnrostore__5.0.6__allnrostore-v5.0.6.nro"
+    "allnrostore__5.0.7__allnrostore-v5.0.7.nro"
   ],
   "failures": [],
   "nros": {
@@ -818,18 +820,6 @@
       "created_at": "2026-12-25T17:54:01Z",
       "download_count": 0
     },
-    "allnrostore__5.0.7__allnrostore-v5.0.7.nro": {
-      "asset_name": "allnrostore__5.0.7__allnrostore-v5.0.7.nro",
-      "name": "allnrostore",
-      "version": "5.0.7",
-      "sha256": "bc432f7318f9e0890e4bb78dd86e687ec857aaa2e2988d9a2c4944c8fbd75748",
-      "size": 1062847,
-      "published": 0,
-      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v5.0.7/allnrostore-v5.0.7.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__5.0.7__allnrostore-v5.0.7.nro",
-      "created_at": "2026-12-23T07:33:11Z",
-      "download_count": 0
-    },
     "allnrostore__5.2.0__allnrostore.nro": {
       "asset_name": "allnrostore__5.2.0__allnrostore.nro",
       "name": "allnrostore",
@@ -840,6 +830,18 @@
       "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v5.2.0/allnrostore.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__5.2.0__allnrostore.nro",
       "created_at": "2026-12-27T00:58:31Z",
+      "download_count": 0
+    },
+    "allnrostore__5.2.1__allnrostore.nro": {
+      "asset_name": "allnrostore__5.2.1__allnrostore.nro",
+      "name": "allnrostore",
+      "version": "5.2.1",
+      "sha256": "411098a4fad72260df08c42f5c557a27fa30e56863c931fade1aa0b39ae0dc47",
+      "size": 1120191,
+      "published": 1798340149,
+      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v5.2.1/allnrostore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__5.2.1__allnrostore.nro",
+      "created_at": "2026-12-27T07:31:16Z",
       "download_count": 0
     },
     "aw-nx__0.3.5__aw-nx.nro": {
@@ -1430,6 +1432,18 @@
       "created_at": "2026-12-13T08:49:48Z",
       "download_count": 0
     },
+    "ounce-mtp__0.0.5__ounce-mtp.nro": {
+      "asset_name": "ounce-mtp__0.0.5__ounce-mtp.nro",
+      "name": "ounce-mtp",
+      "version": "0.0.5",
+      "sha256": "46a6bb67110c742e660b9b538f11f55c33f0ae23858d35d93f7ce59bb9a79abd",
+      "size": 540617,
+      "published": 1798338749,
+      "source_url": "https://github.com/asuasu/ounce-mtp/releases/download/0.0.5/ounce-mtp.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/ounce-mtp__0.0.5__ounce-mtp.nro",
+      "created_at": "2026-12-27T07:31:28Z",
+      "download_count": 0
+    },
     "ouncedonut-and-bad-apple__v1.0__Donut.nro": {
       "asset_name": "ouncedonut-and-bad-apple__v1.0__Donut.nro",
       "name": "ouncedonut-and-bad-apple",
@@ -1536,6 +1550,18 @@
       "source_url": "https://github.com/shubshub/sshd-switch2/releases/download/v1.0.0/sshd.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sshd-switch2__1.0.0__sshd.nro",
       "created_at": "2026-12-13T08:49:27Z",
+      "download_count": 0
+    },
+    "sshd-switch2__1.0.1__sshd.nro": {
+      "asset_name": "sshd-switch2__1.0.1__sshd.nro",
+      "name": "sshd-switch2",
+      "version": "1.0.1",
+      "sha256": "b6a5c92aec0b24de56da3c23dd922306cb14e3b34db7cfe07b9ffa39b9440490",
+      "size": 788677,
+      "published": 1798350082,
+      "source_url": "https://github.com/shubshub/sshd-switch2/releases/download/v1.0.1/sshd.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sshd-switch2__1.0.1__sshd.nro",
+      "created_at": "2026-12-27T07:31:24Z",
       "download_count": 0
     },
     "super-moonlight__1.0.0__super-moonlight-nx2.nro": {
