@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T20:58:39Z",
+  "updated_at": "2026-12-29T03:51:31Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -11,9 +11,7 @@
   "total_bytes": 1755631391,
   "cached_count": 131,
   "catalog_count": 132,
-  "uploaded_now": [
-    "iz2s-cheese__1.0__iz2s-cheese.nro"
-  ],
+  "uploaded_now": [],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -192,8 +190,8 @@
     },
     {
       "name": "nx2-brerun",
-      "version": "1.2",
-      "size": 41525164
+      "version": "1.3",
+      "size": 37801900
     },
     {
       "name": "openrct2",
@@ -221,9 +219,7 @@
       "size": 45079301
     }
   ],
-  "pruned": [
-    "iz2s-cheese__0.9.0__iz2s-cheese.nro"
-  ],
+  "pruned": [],
   "failures": [],
   "nros": {
     "90dns-tester-ounce__1.0.5-Ounce__Switch_90DNS_tester.nro": {
