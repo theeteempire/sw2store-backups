@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T20:54:24Z",
+  "updated_at": "2026-12-30T02:02:04Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,10 +8,15 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1755631391,
-  "cached_count": 131,
+  "total_bytes": 1768291765,
+  "cached_count": 132,
   "catalog_count": 132,
-  "uploaded_now": [],
+  "uploaded_now": [
+    "kaihen-updater__1.0.1__kaihen-updater.nro",
+    "Switch2-HBmenu-Home__3.0.0__hbmenu.nro",
+    "uninstalled-melonds-nx2__5.0__melonDS-NX2.nro",
+    "sshd-switch2__1.1.0__sshd.nro"
+  ],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -219,7 +224,11 @@
       "size": 45079301
     }
   ],
-  "pruned": [],
+  "pruned": [
+    "sshd-switch2__1.0.0__sshd.nro",
+    "Switch2-HBmenu-Home__2.1.0__hbmenu.nro",
+    "uninstalled-melonds-nx2__4.0__melonDS-NX2.nro"
+  ],
   "failures": [],
   "nros": {
     "90dns-tester-ounce__1.0.5-Ounce__Switch_90DNS_tester.nro": {
@@ -726,18 +735,6 @@
       "created_at": "2026-12-11T10:30:15Z",
       "download_count": 0
     },
-    "Switch2-HBmenu-Home__2.1.0__hbmenu.nro": {
-      "asset_name": "Switch2-HBmenu-Home__2.1.0__hbmenu.nro",
-      "name": "Switch2-HBmenu-Home",
-      "version": "2.1.0",
-      "sha256": "6736220b91d4e114a84c99f310a104949cf001cdb167c17d31e21b2bf61e8b83",
-      "size": 12221731,
-      "published": 0,
-      "source_url": "https://github.com/ImDella/Switch2-HBmenu-Home/releases/download/v2.1.0/hbmenu.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Switch2-HBmenu-Home__2.1.0__hbmenu.nro",
-      "created_at": "2026-12-03T18:21:24Z",
-      "download_count": 1
-    },
     "Switch2-HBmenu-Home__2.2.1__hbmenu.nro": {
       "asset_name": "Switch2-HBmenu-Home__2.2.1__hbmenu.nro",
       "name": "Switch2-HBmenu-Home",
@@ -749,6 +746,18 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Switch2-HBmenu-Home__2.2.1__hbmenu.nro",
       "created_at": "2026-12-10T04:24:05Z",
       "download_count": 1
+    },
+    "Switch2-HBmenu-Home__3.0.0__hbmenu.nro": {
+      "asset_name": "Switch2-HBmenu-Home__3.0.0__hbmenu.nro",
+      "name": "Switch2-HBmenu-Home",
+      "version": "3.0.0",
+      "sha256": "c87bf33c52dedf66e2259f33b8803addfea4ce40e3781f75a5525183d08b705f",
+      "size": 23248163,
+      "published": 1798594237,
+      "source_url": "https://github.com/ImDella/Switch2-HBmenu-Home/releases/download/v3.0.0/hbmenu.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Switch2-HBmenu-Home__3.0.0__hbmenu.nro",
+      "created_at": "2026-12-30T02:01:48Z",
+      "download_count": 0
     },
     "Switch_90DNS_tester__1.0.5-Ounce__Switch_90DNS_tester.nro": {
       "asset_name": "Switch_90DNS_tester__1.0.5-Ounce__Switch_90DNS_tester.nro",
@@ -1156,6 +1165,18 @@
       "source_url": "https://github.com/ouncebrew/kaihen-updater/releases/download/1.0.0/kaihen-updater.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaihen-updater__1.0.0__kaihen-updater.nro",
       "created_at": "2026-12-13T08:49:04Z",
+      "download_count": 0
+    },
+    "kaihen-updater__1.0.1__kaihen-updater.nro": {
+      "asset_name": "kaihen-updater__1.0.1__kaihen-updater.nro",
+      "name": "kaihen-updater",
+      "version": "1.0.1",
+      "sha256": "cf550245f81a3ac2ca1ec42a236342e2f65c3c38120412d4bb782c0ba670f2f8",
+      "size": 417430,
+      "published": 1798575411,
+      "source_url": "https://github.com/ouncebrew/kaihen-updater/releases/download/1.0.1/kaihen-updater.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaihen-updater__1.0.1__kaihen-updater.nro",
+      "created_at": "2026-12-30T02:01:45Z",
       "download_count": 0
     },
     "kaijam__0.2.0__KaiJam.nro": {
@@ -1602,18 +1623,6 @@
       "created_at": "2026-12-22T19:31:45Z",
       "download_count": 0
     },
-    "sshd-switch2__1.0.0__sshd.nro": {
-      "asset_name": "sshd-switch2__1.0.0__sshd.nro",
-      "name": "sshd-switch2",
-      "version": "1.0.0",
-      "sha256": "68f79a261dfdb3f1c1c0306f1a1b8b2e304596273ad7a9376aee3b55ee984677",
-      "size": 788677,
-      "published": 1795651200,
-      "source_url": "https://github.com/shubshub/sshd-switch2/releases/download/v1.0.0/sshd.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sshd-switch2__1.0.0__sshd.nro",
-      "created_at": "2026-12-13T08:49:27Z",
-      "download_count": 0
-    },
     "sshd-switch2__1.0.1__sshd.nro": {
       "asset_name": "sshd-switch2__1.0.1__sshd.nro",
       "name": "sshd-switch2",
@@ -1624,6 +1633,18 @@
       "source_url": "https://github.com/shubshub/sshd-switch2/releases/download/v1.0.1/sshd.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sshd-switch2__1.0.1__sshd.nro",
       "created_at": "2026-12-27T07:31:24Z",
+      "download_count": 0
+    },
+    "sshd-switch2__1.1.0__sshd.nro": {
+      "asset_name": "sshd-switch2__1.1.0__sshd.nro",
+      "name": "sshd-switch2",
+      "version": "1.1.0",
+      "sha256": "533c7976621d068316a18785e80bd1cdc8d575f6db1de691a7a3814d2aa7bce4",
+      "size": 829637,
+      "published": 1798582878,
+      "source_url": "https://github.com/shubshub/sshd-switch2/releases/download/v1.1.0/sshd.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sshd-switch2__1.1.0__sshd.nro",
+      "created_at": "2026-12-30T02:01:58Z",
       "download_count": 0
     },
     "super-moonlight__1.0.0__super-moonlight-nx2.nro": {
@@ -1758,18 +1779,6 @@
       "created_at": "2026-12-03T18:22:25Z",
       "download_count": 2
     },
-    "uninstalled-melonds-nx2__4.0__melonDS-NX2.nro": {
-      "asset_name": "uninstalled-melonds-nx2__4.0__melonDS-NX2.nro",
-      "name": "uninstalled-melonds-nx2",
-      "version": "4.0",
-      "sha256": "8c30236bebc2c4c6b06a18bc8941ddd13c2b90f20c3013f63c2d82ec569fd592",
-      "size": 21603878,
-      "published": 1798223997,
-      "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v4.0/melonDS-NX2.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__4.0__melonDS-NX2.nro",
-      "created_at": "2026-12-25T23:07:10Z",
-      "download_count": 0
-    },
     "uninstalled-melonds-nx2__4.1__melonDS-NX2.nro": {
       "asset_name": "uninstalled-melonds-nx2__4.1__melonDS-NX2.nro",
       "name": "uninstalled-melonds-nx2",
@@ -1780,6 +1789,18 @@
       "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v4.1/melonDS-NX2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__4.1__melonDS-NX2.nro",
       "created_at": "2026-12-26T16:55:54Z",
+      "download_count": 0
+    },
+    "uninstalled-melonds-nx2__5.0__melonDS-NX2.nro": {
+      "asset_name": "uninstalled-melonds-nx2__5.0__melonDS-NX2.nro",
+      "name": "uninstalled-melonds-nx2",
+      "version": "5.0",
+      "sha256": "21ac59f887693a8eb93ed85b9035ce85a809c565c5655125287acc48dda37371",
+      "size": 22779430,
+      "published": 1798555689,
+      "source_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v5.0/melonDS-NX2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-melonds-nx2__5.0__melonDS-NX2.nro",
+      "created_at": "2026-12-30T02:01:53Z",
       "download_count": 0
     },
     "uninstalled-mzmnx__nx-v1.4__mzmnx.nro": {
