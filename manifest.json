@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T17:52:52Z",
+  "updated_at": "2026-12-30T23:52:57Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,15 +8,11 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1851517627,
+  "total_bytes": 1851628219,
   "cached_count": 136,
   "catalog_count": 137,
   "uploaded_now": [
-    "allnrostore__6.1.0__allnrostore.nro",
-    "flashnx2__2.3.0__FlashNX2.nro",
-    "ouncechiaki__0.2.1__OunceChiaki.nro",
-    "parsec-direct__1.0.0__parsec-direct-1.0.0-native.nro",
-    "Mugen-NX2__1.28__Mugen-NX2.nro"
+    "SaveTinker__0.7.0__SaveTinker-switch2.nro"
   ],
   "skipped_large": [
     {
@@ -231,7 +227,7 @@
     }
   ],
   "pruned": [
-    "allnrostore__5.2.5__allnrostore.nro"
+    "SaveTinker__0.5.1__SaveTinker-switch2.nro"
   ],
   "failures": [],
   "nros": {
@@ -703,18 +699,6 @@
       "created_at": "2026-12-16T18:11:42Z",
       "download_count": 0
     },
-    "SaveTinker__0.5.1__SaveTinker-switch2.nro": {
-      "asset_name": "SaveTinker__0.5.1__SaveTinker-switch2.nro",
-      "name": "SaveTinker",
-      "version": "0.5.1",
-      "sha256": "60eda7c382b824c30a47aba6d98b24b77ee17c32d538b9fd0847aee60ee8f1f3",
-      "size": 21584069,
-      "published": 1797561331,
-      "source_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.5.1/SaveTinker-switch2.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SaveTinker__0.5.1__SaveTinker-switch2.nro",
-      "created_at": "2026-12-18T05:42:48Z",
-      "download_count": 0
-    },
     "SaveTinker__0.6.0__SaveTinker-switch2.nro": {
       "asset_name": "SaveTinker__0.6.0__SaveTinker-switch2.nro",
       "name": "SaveTinker",
@@ -725,6 +709,18 @@
       "source_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.6.0/SaveTinker-switch2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SaveTinker__0.6.0__SaveTinker-switch2.nro",
       "created_at": "2026-12-18T18:15:24Z",
+      "download_count": 0
+    },
+    "SaveTinker__0.7.0__SaveTinker-switch2.nro": {
+      "asset_name": "SaveTinker__0.7.0__SaveTinker-switch2.nro",
+      "name": "SaveTinker",
+      "version": "0.7.0",
+      "sha256": "2026fa43c04d9c102986ab082f9527825bc207809bc0255c8edb76307edd4e5f",
+      "size": 21694661,
+      "published": 1798655771,
+      "source_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.7.0/SaveTinker-switch2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SaveTinker__0.7.0__SaveTinker-switch2.nro",
+      "created_at": "2026-12-30T23:52:23Z",
       "download_count": 0
     },
     "SnaccMart__client-v0.2__homebrew-store.nro": {
@@ -1481,7 +1477,7 @@
       "source_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "created_at": "2026-12-10T01:21:30Z",
-      "download_count": 4
+      "download_count": 7
     },
     "nx2-layered__0.3.3__nx2-layered-options.nro": {
       "asset_name": "nx2-layered__0.3.3__nx2-layered-options.nro",
