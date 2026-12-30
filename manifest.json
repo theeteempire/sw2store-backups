@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T09:41:21Z",
+  "updated_at": "2026-12-30T17:52:52Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,12 +8,15 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1768320437,
-  "cached_count": 132,
-  "catalog_count": 132,
+  "total_bytes": 1851517627,
+  "cached_count": 136,
+  "catalog_count": 137,
   "uploaded_now": [
-    "n-launcher__0.0.53__n-launcher.nro",
-    "Switch2-HBmenu-Home__3.0.1__hbmenu.nro"
+    "allnrostore__6.1.0__allnrostore.nro",
+    "flashnx2__2.3.0__FlashNX2.nro",
+    "ouncechiaki__0.2.1__OunceChiaki.nro",
+    "parsec-direct__1.0.0__parsec-direct-1.0.0-native.nro",
+    "Mugen-NX2__1.28__Mugen-NX2.nro"
   ],
   "skipped_large": [
     {
@@ -110,6 +113,11 @@
       "name": "nx2-torrent-player",
       "version": "0.6.0",
       "size": 43724259
+    },
+    {
+      "name": "ouncefin",
+      "version": "1.0.0-ounce",
+      "size": 36618023
     },
     {
       "name": "SwitchfinNX2",
@@ -223,8 +231,7 @@
     }
   ],
   "pruned": [
-    "n-launcher__0.0.52__n-launcher.nro",
-    "Switch2-HBmenu-Home__2.2.1__hbmenu.nro"
+    "allnrostore__5.2.5__allnrostore.nro"
   ],
   "failures": [],
   "nros": {
@@ -514,6 +521,18 @@
       "source_url": "https://github.com/XITRIX/Moonlight-Switch/releases/download/v1.5.0/Moonlight-Switch.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Moonlight-Switch__1.5.0__Moonlight-Switch.nro",
       "created_at": "2026-12-13T08:49:23Z",
+      "download_count": 0
+    },
+    "Mugen-NX2__1.28__Mugen-NX2.nro": {
+      "asset_name": "Mugen-NX2__1.28__Mugen-NX2.nro",
+      "name": "Mugen-NX2",
+      "version": "1.28",
+      "sha256": "177b5a6d2b718c98288feaf2fda3704b770331755d907d3a167b9b8c0332d343",
+      "size": 17895873,
+      "published": 1798004745,
+      "source_url": "https://github.com/MEGASLAVMAN/Mugen-NX2/releases/download/v1.28/Mugen-NX2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Mugen-NX2__1.28__Mugen-NX2.nro",
+      "created_at": "2026-12-30T17:52:47Z",
       "download_count": 0
     },
     "NFSHP2-Switch2__1.0__NFSHP2-Switch2.nro": {
@@ -852,18 +871,6 @@
       "created_at": "2026-12-25T17:54:01Z",
       "download_count": 0
     },
-    "allnrostore__5.2.5__allnrostore.nro": {
-      "asset_name": "allnrostore__5.2.5__allnrostore.nro",
-      "name": "allnrostore",
-      "version": "5.2.5",
-      "sha256": "31bfea8b538d4a7ea90ebf4f2cfc0d47d7182106a76fdb00dafa3ee11bb822d9",
-      "size": 1132479,
-      "published": 1798404965,
-      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v5.2.5/allnrostore.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__5.2.5__allnrostore.nro",
-      "created_at": "2026-12-28T01:27:26Z",
-      "download_count": 0
-    },
     "allnrostore__6.0.1__allnrostore.nro": {
       "asset_name": "allnrostore__6.0.1__allnrostore.nro",
       "name": "allnrostore",
@@ -874,6 +881,18 @@
       "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v6.0.1/allnrostore.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__6.0.1__allnrostore.nro",
       "created_at": "2026-12-28T10:04:59Z",
+      "download_count": 0
+    },
+    "allnrostore__6.1.0__allnrostore.nro": {
+      "asset_name": "allnrostore__6.1.0__allnrostore.nro",
+      "name": "allnrostore",
+      "version": "6.1.0",
+      "sha256": "bf257a9eb8ac6892ffee7cb6d166f571f943dbca0aa182638023641ecdae68d8",
+      "size": 1276312,
+      "published": 1798631759,
+      "source_url": "https://github.com/theeteempire/allnrostore/releases/download/v6.1.0/allnrostore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__6.1.0__allnrostore.nro",
+      "created_at": "2026-12-30T17:52:15Z",
       "download_count": 0
     },
     "aw-nx__0.3.5__aw-nx.nro": {
@@ -1019,6 +1038,18 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/doom__20261114__doom.nro",
       "created_at": "2026-12-03T18:22:14Z",
       "download_count": 2
+    },
+    "flashnx2__2.3.0__FlashNX2.nro": {
+      "asset_name": "flashnx2__2.3.0__FlashNX2.nro",
+      "name": "flashnx2",
+      "version": "2.3.0",
+      "sha256": "d7519f5befe66e06c1abee6486749c96b7e96cc914b21e3f245b2d6d1ae63a26",
+      "size": 32078140,
+      "published": 1795664563,
+      "source_url": "https://github.com/Lucaspec72/FlashNX2/releases/download/v2.3.0/FlashNX2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/flashnx2__2.3.0__FlashNX2.nro",
+      "created_at": "2026-12-30T17:52:20Z",
+      "download_count": 0
     },
     "force-internal-speakers__v1.0.0-ounce__switch_internal_speakers_nro.nro": {
       "asset_name": "force-internal-speakers__v1.0.0-ounce__switch_internal_speakers_nro.nro",
@@ -1524,6 +1555,18 @@
       "created_at": "2026-12-27T07:31:28Z",
       "download_count": 0
     },
+    "ouncechiaki__0.2.1__OunceChiaki.nro": {
+      "asset_name": "ouncechiaki__0.2.1__OunceChiaki.nro",
+      "name": "ouncechiaki",
+      "version": "0.2.1",
+      "sha256": "8686c88fbf5c4c32dc91030398acf1f0a392d33d6cd7acb92b21b79a66a8b1b2",
+      "size": 13680409,
+      "published": 1795789905,
+      "source_url": "https://github.com/itsPLK/OunceChiaki/releases/download/v0.2.1/OunceChiaki.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/ouncechiaki__0.2.1__OunceChiaki.nro",
+      "created_at": "2026-12-30T17:52:28Z",
+      "download_count": 0
+    },
     "ouncedonut-and-bad-apple__v1.0__Donut.nro": {
       "asset_name": "ouncedonut-and-bad-apple__v1.0__Donut.nro",
       "name": "ouncedonut-and-bad-apple",
@@ -1558,6 +1601,18 @@
       "source_url": "https://github.com/venustrikes/ouncemtp/releases/download/v1.1.0/ouncemtp.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/ouncemtp__1.1.0__ouncemtp.nro",
       "created_at": "2026-12-17T15:16:09Z",
+      "download_count": 0
+    },
+    "parsec-direct__1.0.0__parsec-direct-1.0.0-native.nro": {
+      "asset_name": "parsec-direct__1.0.0__parsec-direct-1.0.0-native.nro",
+      "name": "parsec-direct",
+      "version": "1.0.0",
+      "sha256": "07a87b464d14dd1a49c4c2da1b38258b698063d0f4075f3e5fda5f5c1e41fe07",
+      "size": 19398935,
+      "published": 1796705045,
+      "source_url": "https://github.com/acronmd/parsec-direct/releases/download/v1.0.0/parsec-direct-1.0.0-native.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/parsec-direct__1.0.0__parsec-direct-1.0.0-native.nro",
+      "created_at": "2026-12-30T17:52:30Z",
       "download_count": 0
     },
     "plume-usb__0.1.7__plume-usb-0.1.7.nro": {
