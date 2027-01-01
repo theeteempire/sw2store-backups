@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T11:37:26Z",
+  "updated_at": "2027-01-01T20:13:46Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,10 +8,12 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1870456204,
+  "total_bytes": 1871892972,
   "cached_count": 137,
   "catalog_count": 137,
-  "uploaded_now": [],
+  "uploaded_now": [
+    "SW2Transfer__2.4.1__sw2transfer.nro"
+  ],
   "skipped_large": [
     {
       "name": "IZtwiNS2-0.11.0",
@@ -224,7 +226,9 @@
       "size": 45079301
     }
   ],
-  "pruned": [],
+  "pruned": [
+    "SW2Transfer__2.2.2__sw2transfer.nro"
+  ],
   "failures": [],
   "nros": {
     "90dns-tester-ounce__1.0.5-Ounce__Switch_90DNS_tester.nro": {
@@ -671,18 +675,6 @@
       "created_at": "2026-12-20T19:28:34Z",
       "download_count": 0
     },
-    "SW2Transfer__2.2.2__sw2transfer.nro": {
-      "asset_name": "SW2Transfer__2.2.2__sw2transfer.nro",
-      "name": "SW2Transfer",
-      "version": "2.2.2",
-      "sha256": "970a3f876fc17b45c1164e82679a635225f2fc49ded02c2fa967c531de51d1c8",
-      "size": 22361205,
-      "published": 1797417815,
-      "source_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/sw2transfer.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SW2Transfer__2.2.2__sw2transfer.nro",
-      "created_at": "2026-12-16T18:11:42Z",
-      "download_count": 0
-    },
     "SW2Transfer__2.3.0__sw2transfer.nro": {
       "asset_name": "SW2Transfer__2.3.0__sw2transfer.nro",
       "name": "SW2Transfer",
@@ -693,6 +685,18 @@
       "source_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.3.0/sw2transfer.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SW2Transfer__2.3.0__sw2transfer.nro",
       "created_at": "2026-12-31T15:34:13Z",
+      "download_count": 0
+    },
+    "SW2Transfer__2.4.1__sw2transfer.nro": {
+      "asset_name": "SW2Transfer__2.4.1__sw2transfer.nro",
+      "name": "SW2Transfer",
+      "version": "2.4.1",
+      "sha256": "801d568ebcdb2f86a26b1afecb1658157b26fd0f8304b89ac7c7dc7e3c6d6a66",
+      "size": 23797973,
+      "published": 1798811066,
+      "source_url": "https://github.com/Rodpad/SW2Transfer/releases/download/v2.4.1/sw2transfer.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SW2Transfer__2.4.1__sw2transfer.nro",
+      "created_at": "2027-01-01T20:13:31Z",
       "download_count": 0
     },
     "SaveTinker__0.6.0__SaveTinker-switch2.nro": {
@@ -1485,7 +1489,7 @@
       "source_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "created_at": "2026-12-10T01:21:30Z",
-      "download_count": 47
+      "download_count": 53
     },
     "nx2-layered__0.3.3__nx2-layered-options.nro": {
       "asset_name": "nx2-layered__0.3.3__nx2-layered-options.nro",
