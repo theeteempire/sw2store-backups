@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T22:01:42Z",
+  "updated_at": "2027-01-01T02:59:48Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,11 +8,11 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1870441586,
+  "total_bytes": 1870456204,
   "cached_count": 137,
   "catalog_count": 137,
   "uploaded_now": [
-    "Sons_of_Sparta_NX2__0.2.0__sons-of-sparta-nx2.nro"
+    "brewstore__1.6.3__brewstore.nro"
   ],
   "skipped_large": [
     {
@@ -226,7 +226,9 @@
       "size": 45079301
     }
   ],
-  "pruned": [],
+  "pruned": [
+    "brewstore__1.6.0__brewstore.nro"
+  ],
   "failures": [],
   "nros": {
     "90dns-tester-ounce__1.0.5-Ounce__Switch_90DNS_tester.nro": {
@@ -949,18 +951,6 @@
       "created_at": "2026-12-03T18:21:02Z",
       "download_count": 2
     },
-    "brewstore__1.6.0__brewstore.nro": {
-      "asset_name": "brewstore__1.6.0__brewstore.nro",
-      "name": "brewstore",
-      "version": "1.6.0",
-      "sha256": "b0563561489e58669e8d05ea2af28428f6c2700942975735ee87f3870acf0bea",
-      "size": 1045542,
-      "published": 1797170234,
-      "source_url": "https://github.com/HerXayah/brewstore/releases/download/1.6.0/brewstore.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.6.0__brewstore.nro",
-      "created_at": "2026-12-14T01:13:13Z",
-      "download_count": 0
-    },
     "brewstore__1.6.2__brewstore.nro": {
       "asset_name": "brewstore__1.6.2__brewstore.nro",
       "name": "brewstore",
@@ -971,6 +961,18 @@
       "source_url": "https://github.com/HerXayah/brewstore/releases/download/1.6.2/brewstore.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.6.2__brewstore.nro",
       "created_at": "2026-12-16T06:43:25Z",
+      "download_count": 0
+    },
+    "brewstore__1.6.3__brewstore.nro": {
+      "asset_name": "brewstore__1.6.3__brewstore.nro",
+      "name": "brewstore",
+      "version": "1.6.3",
+      "sha256": "d36b60e9d8f1f3b8bc9e9805770e66bd0d9eb252bfd42da86340e21b9de7ff87",
+      "size": 1060160,
+      "published": 1798762767,
+      "source_url": "https://github.com/HerXayah/brewstore/releases/download/1.6.3/brewstore.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.6.3__brewstore.nro",
+      "created_at": "2027-01-01T02:59:27Z",
       "download_count": 0
     },
     "dekopon-v0.9.1__0.9.1__dekopon.nro": {
@@ -1487,7 +1489,7 @@
       "source_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "created_at": "2026-12-10T01:21:30Z",
-      "download_count": 35
+      "download_count": 41
     },
     "nx2-layered__0.3.3__nx2-layered-options.nro": {
       "asset_name": "nx2-layered__0.3.3__nx2-layered-options.nro",
