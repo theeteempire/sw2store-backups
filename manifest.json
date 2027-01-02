@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T20:13:46Z",
+  "updated_at": "2027-01-02T01:25:15Z",
   "archive_repo": "theeteempire/sw2store-backups",
   "release_tag": "nro-archive",
   "release_url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive",
@@ -8,11 +8,11 @@
   "max_assets": 400,
   "max_asset_bytes": 33554432,
   "keep_versions": 2,
-  "total_bytes": 1871892972,
+  "total_bytes": 1872077292,
   "cached_count": 137,
-  "catalog_count": 137,
+  "catalog_count": 138,
   "uploaded_now": [
-    "SW2Transfer__2.4.1__sw2transfer.nro"
+    "Sons_of_Sparta_NX2__0.2.1__sons-of-sparta-nx2.nro"
   ],
   "skipped_large": [
     {
@@ -94,6 +94,11 @@
       "name": "sw2snes",
       "version": "1.6.2",
       "size": 43838656
+    },
+    {
+      "name": "SW2XBOX",
+      "version": "0.1.2",
+      "size": 51823804
     },
     {
       "name": "Vita3K-NX2",
@@ -227,7 +232,7 @@
     }
   ],
   "pruned": [
-    "SW2Transfer__2.2.2__sw2transfer.nro"
+    "Sons_of_Sparta_NX2__0.1.1__sons-of-sparta-nx2.nro"
   ],
   "failures": [],
   "nros": {
@@ -735,18 +740,6 @@
       "created_at": "2026-12-13T08:49:10Z",
       "download_count": 0
     },
-    "Sons_of_Sparta_NX2__0.1.1__sons-of-sparta-nx2.nro": {
-      "asset_name": "Sons_of_Sparta_NX2__0.1.1__sons-of-sparta-nx2.nro",
-      "name": "Sons_of_Sparta_NX2",
-      "version": "0.1.1",
-      "sha256": "84a744e8e9e232433cd57364de44d69fa583f66b75dbc46a297d9eefdf03a269",
-      "size": 18476599,
-      "published": 1796907218,
-      "source_url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.1/sons-of-sparta-nx2.nro",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Sons_of_Sparta_NX2__0.1.1__sons-of-sparta-nx2.nro",
-      "created_at": "2026-12-11T10:30:15Z",
-      "download_count": 0
-    },
     "Sons_of_Sparta_NX2__0.2.0__sons-of-sparta-nx2.nro": {
       "asset_name": "Sons_of_Sparta_NX2__0.2.0__sons-of-sparta-nx2.nro",
       "name": "Sons_of_Sparta_NX2",
@@ -757,6 +750,18 @@
       "source_url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.2.0/sons-of-sparta-nx2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Sons_of_Sparta_NX2__0.2.0__sons-of-sparta-nx2.nro",
       "created_at": "2026-12-31T22:01:38Z",
+      "download_count": 0
+    },
+    "Sons_of_Sparta_NX2__0.2.1__sons-of-sparta-nx2.nro": {
+      "asset_name": "Sons_of_Sparta_NX2__0.2.1__sons-of-sparta-nx2.nro",
+      "name": "Sons_of_Sparta_NX2",
+      "version": "0.2.1",
+      "sha256": "eafd34ad56eff9b3b1e58352db18b6b8ac9e9bc0381548a8a15cf9288d7b26e3",
+      "size": 18660919,
+      "published": 1798846490,
+      "source_url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.2.1/sons-of-sparta-nx2.nro",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Sons_of_Sparta_NX2__0.2.1__sons-of-sparta-nx2.nro",
+      "created_at": "2027-01-02T01:25:11Z",
       "download_count": 0
     },
     "Switch2-HBmenu-Home__3.0.0__hbmenu.nro": {
@@ -1489,7 +1494,7 @@
       "source_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
       "created_at": "2026-12-10T01:21:30Z",
-      "download_count": 53
+      "download_count": 60
     },
     "nx2-layered__0.3.3__nx2-layered-options.nro": {
       "asset_name": "nx2-layered__0.3.3__nx2-layered-options.nro",
